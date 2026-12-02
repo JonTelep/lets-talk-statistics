@@ -11,7 +11,7 @@
   "country_code": "IND",
   "country_name": "India",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-IND-BKWH.A, India. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-IND-BKWH.A, India. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "1982.5542662",
+      "value": "1941.0685933",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-IND-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "2051.784852148",
+      "value": "2039.269446148",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-IND-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "2062.0866538",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-IND-BKWH.A"
       }
     }

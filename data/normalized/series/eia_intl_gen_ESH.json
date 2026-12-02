@@ -11,7 +11,7 @@
   "country_code": "ESH",
   "country_name": "Western Sahara",
   "population_status": "no_world_bank_country",
-  "notes": "EIA bulk series INTL.2-12-ESH-BKWH.A, Western Sahara. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-ESH-BKWH.A, Western Sahara. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -370,6 +370,14 @@
       "value": "0",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-ESH-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "0",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-ESH-BKWH.A"
       }
     }

@@ -11,7 +11,7 @@
   "country_code": "BGR",
   "country_name": "Bulgaria",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-BGR-BKWH.A, Bulgaria. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-BGR-BKWH.A, Bulgaria. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "39.8349656",
+      "value": "39.15587",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-BGR-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "38.6342585",
+      "value": "37.5192792",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-BGR-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "39.2481193",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-BGR-BKWH.A"
       }
     }

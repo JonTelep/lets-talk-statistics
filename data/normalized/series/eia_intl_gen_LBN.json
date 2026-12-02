@@ -11,7 +11,7 @@
   "country_code": "LBN",
   "country_name": "Lebanon",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-LBN-BKWH.A, Lebanon. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-LBN-BKWH.A, Lebanon. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "6.274034",
+      "value": "6.235376",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-LBN-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "5.334786965",
+      "value": "5.429522",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-LBN-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "5.537388641",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-LBN-BKWH.A"
       }
     }

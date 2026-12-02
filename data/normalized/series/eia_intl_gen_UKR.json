@@ -11,7 +11,7 @@
   "country_code": "UKR",
   "country_name": "Ukraine",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-UKR-BKWH.A, Ukraine. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1992 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-UKR-BKWH.A, Ukraine. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1992 to 2025.",
   "points": [
     {
       "date": "1992",
@@ -263,7 +263,7 @@
     },
     {
       "date": "2023",
-      "value": "102.765056",
+      "value": "107.457578",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-UKR-BKWH.A"
@@ -271,9 +271,17 @@
     },
     {
       "date": "2024",
-      "value": "96.912049823",
+      "value": "103.342629",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-UKR-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "107.905454818",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-UKR-BKWH.A"
       }
     }

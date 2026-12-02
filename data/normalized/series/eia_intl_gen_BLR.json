@@ -11,7 +11,7 @@
   "country_code": "BLR",
   "country_name": "Belarus",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-BLR-BKWH.A, Belarus. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1992 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-BLR-BKWH.A, Belarus. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1992 to 2025.",
   "points": [
     {
       "date": "1992",
@@ -263,7 +263,7 @@
     },
     {
       "date": "2023",
-      "value": "41.752087673",
+      "value": "40.915578673",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-BLR-BKWH.A"
@@ -271,9 +271,17 @@
     },
     {
       "date": "2024",
-      "value": "45.832217345",
+      "value": "42.667473",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-BLR-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "47.211387518",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-BLR-BKWH.A"
       }
     }

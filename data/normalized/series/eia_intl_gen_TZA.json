@@ -11,7 +11,7 @@
   "country_code": "TZA",
   "country_name": "Tanzania",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-TZA-BKWH.A, Tanzania. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-TZA-BKWH.A, Tanzania. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "10.576809",
+      "value": "10.673346",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-TZA-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "8.849106426",
+      "value": "13.226108",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-TZA-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "14.685100444",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-TZA-BKWH.A"
       }
     }

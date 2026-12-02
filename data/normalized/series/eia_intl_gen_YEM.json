@@ -11,7 +11,7 @@
   "country_code": "YEM",
   "country_name": "Yemen",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-YEM-BKWH.A, Yemen. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-YEM-BKWH.A, Yemen. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "5.124702",
+      "value": "5.320103",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-YEM-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "5.256092301",
+      "value": "5.281179",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-YEM-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "5.280571887",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-YEM-BKWH.A"
       }
     }

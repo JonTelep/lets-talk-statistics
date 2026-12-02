@@ -19,7 +19,7 @@
     "eia_intl_gen_SOM",
     "wb_pop_SOM"
   ],
-  "notes": "INTL.2-12-SOM-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for SOM. Rounded half up to the nearest kilowatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "INTL.2-12-SOM-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for SOM. Rounded half up to the nearest kilowatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -379,6 +379,14 @@
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2024"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "22",
+      "locator": {
+        "formula": "billion kWh * 1000000000 / population",
+        "year": "2025"
       }
     }
   ]

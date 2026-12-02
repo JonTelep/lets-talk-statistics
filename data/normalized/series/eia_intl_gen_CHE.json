@@ -11,7 +11,7 @@
   "country_code": "CHE",
   "country_name": "Switzerland",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-CHE-BKWH.A, Switzerland. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-CHE-BKWH.A, Switzerland. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "68.368482467",
+      "value": "67.3459839",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-CHE-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "75.065891937",
+      "value": "76.1443664",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-CHE-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "62.359757",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-CHE-BKWH.A"
       }
     }

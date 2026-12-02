@@ -11,7 +11,7 @@
   "country_code": "PAK",
   "country_name": "Pakistan",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-PAK-BKWH.A, Pakistan. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-PAK-BKWH.A, Pakistan. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "145.905327",
+      "value": "148.530913",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-PAK-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "151.856842663",
+      "value": "148.544449",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-PAK-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "152.375807482",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-PAK-BKWH.A"
       }
     }

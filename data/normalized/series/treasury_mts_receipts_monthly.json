@@ -1309,8 +1309,8 @@
       "date": "2025-10",
       "value": "404371348973.70",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.1",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.1",
         "field": "current_month_gross_rcpt_amt"
       }
     },
@@ -1318,8 +1318,8 @@
       "date": "2025-11",
       "value": "336001720156.98",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.2",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.2",
         "field": "current_month_gross_rcpt_amt"
       }
     },
@@ -1327,8 +1327,8 @@
       "date": "2025-12",
       "value": "484384015539.25",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.3",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.3",
         "field": "current_month_gross_rcpt_amt"
       }
     },
@@ -1336,8 +1336,8 @@
       "date": "2026-01",
       "value": "560051900583.17",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.4",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.4",
         "field": "current_month_gross_rcpt_amt"
       }
     },
@@ -1345,8 +1345,8 @@
       "date": "2026-02",
       "value": "313121685246.84",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.5",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.5",
         "field": "current_month_gross_rcpt_amt"
       }
     },
@@ -1354,8 +1354,8 @@
       "date": "2026-03",
       "value": "384862602035.79",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.6",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.6",
         "field": "current_month_gross_rcpt_amt"
       }
     },
@@ -1363,8 +1363,8 @@
       "date": "2026-04",
       "value": "837342690993.51",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.7",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.7",
         "field": "current_month_gross_rcpt_amt"
       }
     },
@@ -1372,8 +1372,8 @@
       "date": "2026-05",
       "value": "335512183227.42",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.8",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.8",
         "field": "current_month_gross_rcpt_amt"
       }
     },
@@ -1381,8 +1381,8 @@
       "date": "2026-06",
       "value": "495761481568.70",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.9",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.9",
         "field": "current_month_gross_rcpt_amt"
       }
     },
@@ -1390,8 +1390,8 @@
       "date": "2026-07",
       "value": "334009875555.79",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.10",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.10",
         "field": "current_month_gross_rcpt_amt"
       }
     },
@@ -1399,17 +1399,26 @@
       "date": "2026-08",
       "value": "360032735841.42",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.11",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.11",
         "field": "current_month_gross_rcpt_amt"
       }
     },
     {
       "date": "2026-09",
-      "value": "557874519238.24",
+      "value": "557875665871.01",
       "locator": {
-        "record_date": "2026-09-30",
-        "sequence_number_cd": "2.12",
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "1.12",
+        "field": "current_month_gross_rcpt_amt"
+      }
+    },
+    {
+      "date": "2026-10",
+      "value": "368940118602.77",
+      "locator": {
+        "record_date": "2026-10-31",
+        "sequence_number_cd": "2.1",
         "field": "current_month_gross_rcpt_amt"
       }
     }

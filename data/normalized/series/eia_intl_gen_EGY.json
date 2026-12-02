@@ -11,7 +11,7 @@
   "country_code": "EGY",
   "country_name": "Egypt",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-EGY-BKWH.A, Egypt. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-EGY-BKWH.A, Egypt. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "213.457805",
+      "value": "220.315571",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-EGY-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "218.504167127",
+      "value": "226.126833",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-EGY-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "227.518461356",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-EGY-BKWH.A"
       }
     }

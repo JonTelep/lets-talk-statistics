@@ -11,7 +11,7 @@
   "country_code": "SRB",
   "country_name": "Serbia",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-SRB-BKWH.A, Serbia. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 2006 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-SRB-BKWH.A, Serbia. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 2006 to 2025.",
   "points": [
     {
       "date": "2006",
@@ -151,7 +151,7 @@
     },
     {
       "date": "2023",
-      "value": "39.7024198",
+      "value": "38.9373199",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-SRB-BKWH.A"
@@ -159,9 +159,17 @@
     },
     {
       "date": "2024",
-      "value": "36.992694724",
+      "value": "36.828531",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-SRB-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "36.1968802",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-SRB-BKWH.A"
       }
     }

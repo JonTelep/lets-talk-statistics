@@ -11,7 +11,7 @@
   "country_code": "SSD",
   "country_name": "South Sudan",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-SSD-BKWH.A, South Sudan. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 2012 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-SSD-BKWH.A, South Sudan. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 2012 to 2025.",
   "points": [
     {
       "date": "2012",
@@ -103,7 +103,7 @@
     },
     {
       "date": "2023",
-      "value": "0.55884",
+      "value": "0.669",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-SSD-BKWH.A"
@@ -111,9 +111,17 @@
     },
     {
       "date": "2024",
-      "value": "0.558108256",
+      "value": "0.64995",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-SSD-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "0.684779076",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-SSD-BKWH.A"
       }
     }

@@ -11,7 +11,7 @@
   "country_code": "BHR",
   "country_name": "Bahrain",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-BHR-BKWH.A, Bahrain. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-BHR-BKWH.A, Bahrain. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "37.477319",
+      "value": "37.874765",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-BHR-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "37.955757225",
+      "value": "38.992352",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-BHR-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "39.178229567",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-BHR-BKWH.A"
       }
     }

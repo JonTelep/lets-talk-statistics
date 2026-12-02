@@ -11,7 +11,7 @@
   "country_code": "DEU",
   "country_name": "Germany",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-DEU-BKWH.A, Germany. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1991 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-DEU-BKWH.A, Germany. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1991 to 2025.",
   "points": [
     {
       "date": "1991",
@@ -271,7 +271,7 @@
     },
     {
       "date": "2023",
-      "value": "494.366066829",
+      "value": "503.531878",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-DEU-BKWH.A"
@@ -279,9 +279,17 @@
     },
     {
       "date": "2024",
-      "value": "490.176993982",
+      "value": "490.9018045",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-DEU-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "498.421042",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-DEU-BKWH.A"
       }
     }

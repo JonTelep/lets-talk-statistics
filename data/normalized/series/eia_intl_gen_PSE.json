@@ -11,7 +11,7 @@
   "country_code": "PSE",
   "country_name": "Palestinian Territories",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-PSE-BKWH.A, Palestinian Territories. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1997 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-PSE-BKWH.A, Palestinian Territories. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1997 to 2025.",
   "points": [
     {
       "date": "1997",
@@ -223,7 +223,7 @@
     },
     {
       "date": "2023",
-      "value": "0.854421",
+      "value": "0.941421",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-PSE-BKWH.A"
@@ -231,9 +231,17 @@
     },
     {
       "date": "2024",
-      "value": "0.989231682",
+      "value": "0.454176",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-PSE-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "0.51813694",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-PSE-BKWH.A"
       }
     }

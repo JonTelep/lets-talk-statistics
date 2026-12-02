@@ -1781,6 +1781,15 @@
         "field": "month_expense_amt",
         "aggregate": "sum"
       }
+    },
+    {
+      "date": "2026-10",
+      "value": "115461243276.48",
+      "locator": {
+        "record_date": "2026-10-31",
+        "field": "month_expense_amt",
+        "aggregate": "sum"
+      }
     }
   ]
 }

@@ -11,7 +11,7 @@
   "country_code": "TLS",
   "country_name": "Timor-Leste",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-TLS-BKWH.A, Timor-Leste. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 2003 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-TLS-BKWH.A, Timor-Leste. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 2003 to 2025.",
   "points": [
     {
       "date": "2003",
@@ -175,7 +175,7 @@
     },
     {
       "date": "2023",
-      "value": "0.511",
+      "value": "0.510693",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-TLS-BKWH.A"
@@ -183,9 +183,17 @@
     },
     {
       "date": "2024",
-      "value": "0.511140562",
+      "value": "0.510715",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-TLS-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "0.580740742",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-TLS-BKWH.A"
       }
     }

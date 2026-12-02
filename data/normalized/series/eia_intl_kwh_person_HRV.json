@@ -19,7 +19,7 @@
     "eia_intl_gen_HRV",
     "wb_pop_HRV"
   ],
-  "notes": "INTL.2-12-HRV-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for HRV. Rounded half up to the nearest kilowatthour. Published years in this file run from 1992 to 2024.",
+  "notes": "INTL.2-12-HRV-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for HRV. Rounded half up to the nearest kilowatthour. Published years in this file run from 1992 to 2025.",
   "points": [
     {
       "date": "1992",
@@ -271,7 +271,7 @@
     },
     {
       "date": "2023",
-      "value": "4333",
+      "value": "4471",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2023"
@@ -279,10 +279,18 @@
     },
     {
       "date": "2024",
-      "value": "3801",
+      "value": "3882",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2024"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "3701",
+      "locator": {
+        "formula": "billion kWh * 1000000000 / population",
+        "year": "2025"
       }
     }
   ]

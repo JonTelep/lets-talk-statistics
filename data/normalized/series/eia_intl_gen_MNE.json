@@ -11,7 +11,7 @@
   "country_code": "MNE",
   "country_name": "Montenegro",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-MNE-BKWH.A, Montenegro. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 2006 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-MNE-BKWH.A, Montenegro. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 2006 to 2025.",
   "points": [
     {
       "date": "2006",
@@ -151,7 +151,7 @@
     },
     {
       "date": "2023",
-      "value": "4.1865",
+      "value": "4.1728999",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-MNE-BKWH.A"
@@ -159,9 +159,17 @@
     },
     {
       "date": "2024",
-      "value": "3.787298215",
+      "value": "3.5390999",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-MNE-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "2.419888",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-MNE-BKWH.A"
       }
     }

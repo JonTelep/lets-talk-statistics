@@ -11,7 +11,7 @@
   "country_code": "NER",
   "country_name": "Niger",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-NER-BKWH.A, Niger. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-NER-BKWH.A, Niger. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "0.971131",
+      "value": "1.250764",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-NER-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "0.949373491",
+      "value": "1.43589",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-NER-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "1.499963255",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-NER-BKWH.A"
       }
     }

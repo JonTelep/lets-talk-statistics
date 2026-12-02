@@ -11,7 +11,7 @@
   "country_code": "ETH",
   "country_name": "Ethiopia",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-ETH-BKWH.A, Ethiopia. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-ETH-BKWH.A, Ethiopia. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "17.76494968",
+      "value": "20.422688",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-ETH-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "16.644076497",
+      "value": "29.442195",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-ETH-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "32.318895025",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-ETH-BKWH.A"
       }
     }

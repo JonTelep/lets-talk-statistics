@@ -19,7 +19,7 @@
     "eia_intl_gen_SYC",
     "wb_pop_SYC"
   ],
-  "notes": "INTL.2-12-SYC-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for SYC. Rounded half up to the nearest kilowatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "INTL.2-12-SYC-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for SYC. Rounded half up to the nearest kilowatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -367,7 +367,7 @@
     },
     {
       "date": "2023",
-      "value": "5138",
+      "value": "4654",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2023"
@@ -375,10 +375,18 @@
     },
     {
       "date": "2024",
-      "value": "5162",
+      "value": "4590",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2024"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "4545",
+      "locator": {
+        "formula": "billion kWh * 1000000000 / population",
+        "year": "2025"
       }
     }
   ]

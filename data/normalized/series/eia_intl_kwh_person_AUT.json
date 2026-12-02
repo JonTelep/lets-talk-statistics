@@ -19,7 +19,7 @@
     "eia_intl_gen_AUT",
     "wb_pop_AUT"
   ],
-  "notes": "INTL.2-12-AUT-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for AUT. Rounded half up to the nearest kilowatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "INTL.2-12-AUT-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for AUT. Rounded half up to the nearest kilowatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -367,7 +367,7 @@
     },
     {
       "date": "2023",
-      "value": "7172",
+      "value": "7491",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2023"
@@ -375,10 +375,18 @@
     },
     {
       "date": "2024",
-      "value": "7793",
+      "value": "8404",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2024"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "7250",
+      "locator": {
+        "formula": "billion kWh * 1000000000 / population",
+        "year": "2025"
       }
     }
   ]

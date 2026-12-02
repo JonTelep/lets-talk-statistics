@@ -11,7 +11,7 @@
   "country_code": "BDI",
   "country_name": "Burundi",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-BDI-BKWH.A, Burundi. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-BDI-BKWH.A, Burundi. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "0.495990792",
+      "value": "0.507604792",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-BDI-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "0.488281124",
+      "value": "0.539",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-BDI-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "0.562591651",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-BDI-BKWH.A"
       }
     }

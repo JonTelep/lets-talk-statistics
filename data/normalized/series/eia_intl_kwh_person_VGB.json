@@ -19,7 +19,7 @@
     "eia_intl_gen_VGB",
     "wb_pop_VGB"
   ],
-  "notes": "INTL.2-12-VGB-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for VGB. Rounded half up to the nearest kilowatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "INTL.2-12-VGB-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for VGB. Rounded half up to the nearest kilowatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -367,7 +367,7 @@
     },
     {
       "date": "2023",
-      "value": "4463",
+      "value": "4488",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2023"
@@ -375,10 +375,18 @@
     },
     {
       "date": "2024",
-      "value": "4408",
+      "value": "4445",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2024"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "4419",
+      "locator": {
+        "formula": "billion kWh * 1000000000 / population",
+        "year": "2025"
       }
     }
   ]

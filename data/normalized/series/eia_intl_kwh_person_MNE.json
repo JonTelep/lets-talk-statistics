@@ -19,7 +19,7 @@
     "eia_intl_gen_MNE",
     "wb_pop_MNE"
   ],
-  "notes": "INTL.2-12-MNE-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for MNE. Rounded half up to the nearest kilowatthour. Published years in this file run from 2006 to 2024.",
+  "notes": "INTL.2-12-MNE-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for MNE. Rounded half up to the nearest kilowatthour. Published years in this file run from 2006 to 2025.",
   "points": [
     {
       "date": "2006",
@@ -159,7 +159,7 @@
     },
     {
       "date": "2023",
-      "value": "6714",
+      "value": "6692",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2023"
@@ -167,10 +167,18 @@
     },
     {
       "date": "2024",
-      "value": "6074",
+      "value": "5676",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2024"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "3883",
+      "locator": {
+        "formula": "billion kWh * 1000000000 / population",
+        "year": "2025"
       }
     }
   ]

@@ -11,7 +11,7 @@
   "country_code": "GBR",
   "country_name": "United Kingdom",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-GBR-BKWH.A, United Kingdom. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-GBR-BKWH.A, United Kingdom. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "266.660510177",
+      "value": "280.2621389",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-GBR-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "267.980273578",
+      "value": "268.141832678",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-GBR-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "280.0910898",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-GBR-BKWH.A"
       }
     }

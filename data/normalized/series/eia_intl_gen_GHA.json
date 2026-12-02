@@ -11,7 +11,7 @@
   "country_code": "GHA",
   "country_name": "Ghana",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-GHA-BKWH.A, Ghana. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-GHA-BKWH.A, Ghana. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "24.290253",
+      "value": "24.399094",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-GHA-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "24.270974318",
+      "value": "25.66769",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-GHA-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "28.049444604",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-GHA-BKWH.A"
       }
     }

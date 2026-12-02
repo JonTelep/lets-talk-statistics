@@ -19,7 +19,7 @@
     "eia_intl_gen_NOR",
     "wb_pop_NOR"
   ],
-  "notes": "INTL.2-12-NOR-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for NOR. Rounded half up to the nearest kilowatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "INTL.2-12-NOR-BKWH.A in billion kilowatthours, times 1,000,000,000, divided by World Bank SP.POP.TOTL for NOR. Rounded half up to the nearest kilowatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -367,7 +367,7 @@
     },
     {
       "date": "2023",
-      "value": "27555",
+      "value": "27808",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2023"
@@ -375,10 +375,18 @@
     },
     {
       "date": "2024",
-      "value": "27820",
+      "value": "28173",
       "locator": {
         "formula": "billion kWh * 1000000000 / population",
         "year": "2024"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "28743",
+      "locator": {
+        "formula": "billion kWh * 1000000000 / population",
+        "year": "2025"
       }
     }
   ]

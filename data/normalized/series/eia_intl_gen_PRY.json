@@ -11,7 +11,7 @@
   "country_code": "PRY",
   "country_name": "Paraguay",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-PRY-BKWH.A, Paraguay. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-PRY-BKWH.A, Paraguay. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "44.2441",
+      "value": "53.019557",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-PRY-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "53.244240562",
+      "value": "42.682991",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-PRY-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "42.680645211",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-PRY-BKWH.A"
       }
     }

@@ -11,7 +11,7 @@
   "country_code": "BRA",
   "country_name": "Brazil",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-BRA-BKWH.A, Brazil. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-BRA-BKWH.A, Brazil. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "701.0282869",
+      "value": "696.7625544",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-BRA-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "737.07547",
+      "value": "733.9705826",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-BRA-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "742.5644357",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-BRA-BKWH.A"
       }
     }

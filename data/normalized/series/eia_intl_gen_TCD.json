@@ -11,7 +11,7 @@
   "country_code": "TCD",
   "country_name": "Chad",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-TCD-BKWH.A, Chad. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-TCD-BKWH.A, Chad. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "0.361086755",
+      "value": "0.347993",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-TCD-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "0.372706441",
+      "value": "0.355655",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-TCD-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "0.357747681",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-TCD-BKWH.A"
       }
     }

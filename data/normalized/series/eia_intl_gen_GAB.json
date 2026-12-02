@@ -11,7 +11,7 @@
   "country_code": "GAB",
   "country_name": "Gabon",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-GAB-BKWH.A, Gabon. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-GAB-BKWH.A, Gabon. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "2.596886",
+      "value": "3.010982",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-GAB-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "2.605895154",
+      "value": "3.171263",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-GAB-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "3.199940034",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-GAB-BKWH.A"
       }
     }

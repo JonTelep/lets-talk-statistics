@@ -11,7 +11,7 @@
   "country_code": "AZE",
   "country_name": "Azerbaijan",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-AZE-BKWH.A, Azerbaijan. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1992 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-AZE-BKWH.A, Azerbaijan. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1992 to 2025.",
   "points": [
     {
       "date": "1992",
@@ -263,7 +263,7 @@
     },
     {
       "date": "2023",
-      "value": "29.087652886",
+      "value": "29.3038",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-AZE-BKWH.A"
@@ -271,9 +271,17 @@
     },
     {
       "date": "2024",
-      "value": "27.831769802",
+      "value": "28.41275",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-AZE-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "28.541244444",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-AZE-BKWH.A"
       }
     }

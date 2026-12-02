@@ -11,7 +11,7 @@
   "country_code": "NAM",
   "country_name": "Namibia",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-NAM-BKWH.A, Namibia. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1990 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-NAM-BKWH.A, Namibia. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1990 to 2025.",
   "points": [
     {
       "date": "1990",
@@ -279,7 +279,7 @@
     },
     {
       "date": "2023",
-      "value": "1.89",
+      "value": "1.893242",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-NAM-BKWH.A"
@@ -287,9 +287,17 @@
     },
     {
       "date": "2024",
-      "value": "1.651546118",
+      "value": "2.646",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-NAM-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "2.804159279",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-NAM-BKWH.A"
       }
     }

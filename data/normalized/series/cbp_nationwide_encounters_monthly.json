@@ -5,9 +5,9 @@
   "adjustment": "as published",
   "nominal_or_real": "count",
   "frequency": "monthly",
-  "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+  "source_id": "cbp_nationwide_encounters_fy25_fy26",
   "series_url": "https://www.cbp.gov/document/stats/cbp-data-download-portal-library",
-  "notes": "Sum of the Encounter Count column for each fiscal year and month. Workbooks: Nationwide Encounters - FY26TD August; Nationwide Encounters - FY25; Nationwide Encounters - FY23-FY24; Nationwide Encounters - FY16-FY22; Nationwide Encounters - FY05-FY15. October of a fiscal year is October of the previous calendar year. Repeated rows stay in the sum.",
+  "notes": "Sum of the Encounter Count column for each fiscal year and month. Workbooks: Nationwide Encounters - FY25 - FY26; Nationwide Encounters - FY23-FY24; Nationwide Encounters - FY16-FY22; Nationwide Encounters - FY05-FY15. October of a fiscal year is October of the previous calendar year. Repeated rows stay in the sum.",
   "points": [
     {
       "date": "2004-10",
@@ -2893,7 +2893,7 @@
       "date": "2024-10",
       "value": "142742",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -2905,7 +2905,7 @@
       "date": "2024-11",
       "value": "124972",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -2917,7 +2917,7 @@
       "date": "2024-12",
       "value": "124482",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -2929,7 +2929,7 @@
       "date": "2025-01",
       "value": "81479",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -2941,7 +2941,7 @@
       "date": "2025-02",
       "value": "28613",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -2953,7 +2953,7 @@
       "date": "2025-03",
       "value": "29013",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -2965,7 +2965,7 @@
       "date": "2025-04",
       "value": "29197",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -2977,7 +2977,7 @@
       "date": "2025-05",
       "value": "29470",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -2989,7 +2989,7 @@
       "date": "2025-06",
       "value": "25185",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3001,7 +3001,7 @@
       "date": "2025-07",
       "value": "24589",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3013,7 +3013,7 @@
       "date": "2025-08",
       "value": "26162",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3025,7 +3025,7 @@
       "date": "2025-09",
       "value": "26002",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy25_1",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3035,9 +3035,9 @@
     },
     {
       "date": "2025-10",
-      "value": "30636",
+      "value": "30944",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3047,9 +3047,9 @@
     },
     {
       "date": "2025-11",
-      "value": "30423",
+      "value": "30726",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3059,9 +3059,9 @@
     },
     {
       "date": "2025-12",
-      "value": "30714",
+      "value": "30988",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3071,9 +3071,9 @@
     },
     {
       "date": "2026-01",
-      "value": "34632",
+      "value": "34972",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3083,9 +3083,9 @@
     },
     {
       "date": "2026-02",
-      "value": "26980",
+      "value": "27232",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3095,9 +3095,9 @@
     },
     {
       "date": "2026-03",
-      "value": "31462",
+      "value": "31784",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3107,9 +3107,9 @@
     },
     {
       "date": "2026-04",
-      "value": "31358",
+      "value": "31631",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3119,9 +3119,9 @@
     },
     {
       "date": "2026-05",
-      "value": "32825",
+      "value": "33198",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3131,9 +3131,9 @@
     },
     {
       "date": "2026-06",
-      "value": "31620",
+      "value": "31985",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3143,9 +3143,9 @@
     },
     {
       "date": "2026-07",
-      "value": "33788",
+      "value": "34234",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
@@ -3155,14 +3155,26 @@
     },
     {
       "date": "2026-08",
-      "value": "34428",
+      "value": "34841",
       "locator": {
-        "source_id": "cbp_nationwide_encounters_fy26_aug_3",
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
         "sheet": "Data",
         "aggregate": "sum_column",
         "field": "Encounter Count",
         "fiscal_year": "2026",
         "month": "AUG"
+      }
+    },
+    {
+      "date": "2026-09",
+      "value": "29955",
+      "locator": {
+        "source_id": "cbp_nationwide_encounters_fy25_fy26",
+        "sheet": "Data",
+        "aggregate": "sum_column",
+        "field": "Encounter Count",
+        "fiscal_year": "2026",
+        "month": "SEP"
       }
     }
   ]

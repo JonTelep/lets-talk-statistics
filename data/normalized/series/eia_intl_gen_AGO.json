@@ -11,7 +11,7 @@
   "country_code": "AGO",
   "country_name": "Angola",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-AGO-BKWH.A, Angola. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-AGO-BKWH.A, Angola. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "15.743173355",
+      "value": "15.942028",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-AGO-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "15.59639754",
+      "value": "15.265453",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-AGO-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "15.729218436",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-AGO-BKWH.A"
       }
     }

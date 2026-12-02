@@ -11,7 +11,7 @@
   "country_code": "SAU",
   "country_name": "Saudi Arabia",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-SAU-BKWH.A, Saudi Arabia. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-SAU-BKWH.A, Saudi Arabia. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "441.564665",
+      "value": "444.984665",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-SAU-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "445.756921713",
+      "value": "464.945333",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-SAU-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "467.310625018",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-SAU-BKWH.A"
       }
     }

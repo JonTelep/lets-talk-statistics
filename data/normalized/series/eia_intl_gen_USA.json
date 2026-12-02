@@ -11,7 +11,7 @@
   "country_code": "USA",
   "country_name": "United States",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-USA-BKWH.A, United States. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-USA-BKWH.A, United States. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -199,7 +199,7 @@
     },
     {
       "date": "2003",
-      "value": "3883.359741489",
+      "value": "3883.359741859",
       "locator": {
         "year": "2003",
         "series_id": "INTL.2-12-USA-BKWH.A"
@@ -335,7 +335,7 @@
     },
     {
       "date": "2020",
-      "value": "4051.28922584",
+      "value": "4051.28922585",
       "locator": {
         "year": "2020",
         "series_id": "INTL.2-12-USA-BKWH.A"
@@ -370,6 +370,14 @@
       "value": "4392.55234623",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-USA-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "4522.6500808",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-USA-BKWH.A"
       }
     }

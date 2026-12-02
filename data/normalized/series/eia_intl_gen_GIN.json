@@ -11,7 +11,7 @@
   "country_code": "GIN",
   "country_name": "Guinea",
   "population_status": "matched",
-  "notes": "EIA bulk series INTL.2-12-GIN-BKWH.A, Guinea. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2024.",
+  "notes": "EIA bulk series INTL.2-12-GIN-BKWH.A, Guinea. Annual. Billion kilowatthours. 1 billion kilowatthours = 1 terawatthour. Published years in this file run from 1980 to 2025.",
   "points": [
     {
       "date": "1980",
@@ -359,7 +359,7 @@
     },
     {
       "date": "2023",
-      "value": "3.99491916",
+      "value": "3.99592516",
       "locator": {
         "year": "2023",
         "series_id": "INTL.2-12-GIN-BKWH.A"
@@ -367,9 +367,17 @@
     },
     {
       "date": "2024",
-      "value": "4.028514053",
+      "value": "4.026",
       "locator": {
         "year": "2024",
+        "series_id": "INTL.2-12-GIN-BKWH.A"
+      }
+    },
+    {
+      "date": "2025",
+      "value": "4.065538459",
+      "locator": {
+        "year": "2025",
         "series_id": "INTL.2-12-GIN-BKWH.A"
       }
     }
