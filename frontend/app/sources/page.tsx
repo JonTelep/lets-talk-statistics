@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import cadence from '@/data/cadence.json';
+import dataCenters from '@/data/data_centers.json';
 import energy from '@/data/energy.json';
 import Freshness from '@/components/layout/Freshness';
 import { formatRetrieved } from '@/lib/format';
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 const PAGE_ORDER = ['prices', 'budget', 'economy', 'energy', 'immigration', 'crime'] as const;
 
 const GAPS = [
-  'No official count of U.S. data center projects or planned builds.',
+  'No official federal count of U.S. data center projects or planned builds exists.',
   'Little first-party information on SpaceX chips.',
   'The OpenAI chip codename is unconfirmed. Only its Broadcom custom accelerator partnership is confirmed.',
   'OpenRouter stats cover only OpenRouter traffic.',
@@ -125,6 +126,51 @@ export default function SourcesPage() {
           </section>
         );
       })}
+
+      <section className="section-gap">
+        <h2>{cadence.pages['data-centers'].title}</h2>
+        <p className="mt-4 max-w-3xl text-sm">{dataCenters.gap}</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[760px] text-left text-sm">
+            <thead className="text-fg-muted">
+              <tr>
+                <th className="py-2 pr-4 font-medium">Source</th>
+                <th className="py-2 pr-4 font-medium">Publisher</th>
+                <th className="py-2 pr-4 font-medium">Series or table</th>
+                <th className="py-2 font-medium">Use</th>
+              </tr>
+            </thead>
+            <tbody>
+              {dataCenters.sources.map((source) => {
+                const series =
+                  'series_ids' in source && source.series_ids
+                    ? source.series_ids.join(', ')
+                    : 'report_number' in source && source.report_number
+                      ? `${source.report_number}${source.vintage ? `, ${source.vintage}` : ''}`
+                      : 'series' in source && source.series
+                        ? `${source.series}${'table' in source && source.table ? `, ${source.table}` : ''}`
+                        : 'Announcement';
+                const vintage = 'vintage' in source && source.vintage ? `Data vintage: ${source.vintage}. ` : '';
+                return (
+                  <tr key={source.id} className="border-t border-border align-top">
+                    <td className="py-3 pr-4">
+                      <a className="text-accent hover:underline" href={source.url}>
+                        {source.title}
+                      </a>
+                      <span className="mt-1 block text-xs text-fg-muted">
+                        {vintage}Retrieved {formatRetrieved(source.retrieved_at)}.
+                      </span>
+                    </td>
+                    <td className="py-3 pr-4">{source.publisher}</td>
+                    <td className="py-3 pr-4">{series}</td>
+                    <td className="py-3">{source.use}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       <section className="section-gap">
         <h2>Known gaps</h2>

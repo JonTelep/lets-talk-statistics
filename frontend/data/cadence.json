@@ -16,6 +16,10 @@
       "title": "Energy",
       "next_update": "monthly, after the EIA Monthly Energy Review and the EIA-860M inventory. The energy page uses the dates stored in the energy snapshot."
     },
+    "data-centers": {
+      "title": "Data centers",
+      "next_update": "monthly, with the Census Bureau Construction Spending release. The data centers page uses the next release date stored in the data centers snapshot."
+    },
     "immigration": {
       "title": "Immigration",
       "next_update": "monthly for CBP nationwide encounters. The DHS Yearbook updates annually."

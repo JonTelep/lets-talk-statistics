@@ -1,4 +1,5 @@
 import cadence from '@/data/cadence.json';
+import dataCenters from '@/data/data_centers.json';
 import energy from '@/data/energy.json';
 import { formatRetrieved } from '@/lib/format';
 import { seriesFor, site, sourcesFor, type Series } from '@/lib/site';
@@ -16,16 +17,24 @@ function latestRetrieved(dates: string[]): string | undefined {
 export function freshnessFor(page: string, retrievedAt?: string): FreshnessCopy {
   const pages = cadence.pages as Record<string, { next_update: string }>;
   const entry = pages[page];
-  const nextUpdate = page === 'energy' ? energy.snapshot.next_update : entry?.next_update ?? '';
+  const nextUpdate =
+    page === 'energy'
+      ? energy.snapshot.next_update
+      : page === 'data-centers'
+        ? dataCenters.snapshot.next_update
+        : entry?.next_update ?? '';
   if (retrievedAt) {
     return { lastUpdated: formatRetrieved(retrievedAt), nextUpdate };
   }
   if (page === 'energy') {
     return { lastUpdated: energy.snapshot.last_updated, nextUpdate };
   }
+  if (page === 'data-centers') {
+    return { lastUpdated: dataCenters.snapshot.last_updated, nextUpdate };
+  }
   if (page === 'sources' || page === 'updates') {
-    const dates = [formatRetrieved(site.generated_at), energy.snapshot.last_updated].sort();
-    return { lastUpdated: dates.at(-1) ?? energy.snapshot.last_updated, nextUpdate };
+    const dates = [formatRetrieved(site.generated_at), energy.snapshot.last_updated, dataCenters.snapshot.last_updated].sort();
+    return { lastUpdated: dates.at(-1) ?? dataCenters.snapshot.last_updated, nextUpdate };
   }
   const ids = Object.entries(cadence.sources)
     .filter(([, item]) => item.page === page)

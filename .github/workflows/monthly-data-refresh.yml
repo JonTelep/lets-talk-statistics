@@ -37,8 +37,11 @@ jobs:
       - name: Refresh the energy snapshot
         run: python -m scripts.fetch.energy_analytics
 
+      - name: Refresh the data centers snapshot
+        run: python -m scripts.fetch.data_centers
+
       - name: Check chart values against saved files
-        run: python -m pytest tests/test_data_integrity.py tests/test_copy.py tests/test_energy_analytics.py
+        run: python -m pytest tests/test_data_integrity.py tests/test_copy.py tests/test_energy_analytics.py tests/test_data_centers.py
 
       - name: Render chart images
         run: python scripts/render_charts.py
