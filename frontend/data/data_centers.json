@@ -1,0 +1,2570 @@
+{
+  "snapshot": {
+    "fetched_at": "2026-12-18T18:24:25Z",
+    "last_updated": "2026-12-18",
+    "next_update": "January 4, 2027, 10:00 a.m., for the November 2026 reporting period"
+  },
+  "gap": "No official federal count of U.S. data center projects or planned builds exists.",
+  "sources": [
+    {
+      "id": "census_c30_private_data_center_sa",
+      "publisher": "U.S. Census Bureau",
+      "title": "Value of Private Construction Put in Place, seasonally adjusted annual rate",
+      "url": "https://www.census.gov/construction/c30/xlsx/privsatime.xlsx",
+      "page_url": "https://www.census.gov/construction/c30/historical_data.html",
+      "release_pdf": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
+      "series": "Data center",
+      "parent": "Office",
+      "table": "Value of Private Construction Put in Place, Seasonally Adjusted Annual Rate",
+      "sheet": "Private SA",
+      "column": "Data center",
+      "units": "Millions of dollars",
+      "adjustment": "Seasonally adjusted annual rate",
+      "vintage": "December 1, 2026",
+      "source_line": "Source: U.S. Census Bureau, Construction Spending, December 1, 2026. Additional information on the survey methodology may be found at www.census.gov/construction/c30/meth.html",
+      "drb": "CBDRB-FY26-0231",
+      "path": "data/raw/census/c30/privsatime.xlsx",
+      "sha256": "909d4d485e2cda72d871fc33690950c9a92af56b7b231a6ec2f6773f51abb3c3",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "use": "Private data center construction spending, seasonally adjusted annual rate, millions of dollars.",
+      "kind": "census"
+    },
+    {
+      "id": "census_c30_private_data_center_nsa",
+      "publisher": "U.S. Census Bureau",
+      "title": "Value of Private Construction Put in Place, not seasonally adjusted",
+      "url": "https://www.census.gov/construction/c30/xlsx/privtime.xlsx",
+      "page_url": "https://www.census.gov/construction/c30/historical_data.html",
+      "release_pdf": "https://www.census.gov/construction/c30/pdf/priv.pdf",
+      "series": "Data center",
+      "parent": "Office",
+      "table": "Value of Private Construction Put in Place, Not Seasonally Adjusted",
+      "sheet": "Private NSA",
+      "column": "Data center",
+      "units": "Millions of dollars",
+      "adjustment": "Not seasonally adjusted",
+      "vintage": "December 1, 2026",
+      "source_line": "Source: U.S. Census Bureau, Construction Spending, December 1, 2026. Additional information on the survey methodology may be found at www.census.gov/construction/c30/meth.html",
+      "drb": "CBDRB-FY26-0231",
+      "path": "data/raw/census/c30/privtime.xlsx",
+      "sha256": "b573aa39d70d2fe122ce11332fb247c2d57be4a87c54b66b63368a265f600511",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "use": "Private data center construction spending, not seasonally adjusted, millions of dollars.",
+      "kind": "census"
+    },
+    {
+      "id": "lbnl_2024_data_center_energy",
+      "publisher": "Lawrence Berkeley National Laboratory",
+      "title": "2024 United States Data Center Energy Usage Report",
+      "url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf",
+      "page_url": "https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
+      "doi": "https://doi.org/10.71468/P1WC7Q",
+      "report_number": "LBNL-2001637",
+      "vintage": "December 2024",
+      "path": "data/raw/lbnl/lbnl-2001637.pdf",
+      "sha256": "3a2257cdf4c350356062ffd8f75e886f099b13781b0a37af5605d65d5e46c2eb",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "use": "Published data center electricity figures from the executive summary. Projection ranges stay labeled as the report's projection range.",
+      "kind": "lbnl"
+    },
+    {
+      "id": "eia_aeo2026_table5",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Annual Energy Outlook 2026, Table 5. Commercial Sector Key Indicators and Consumption",
+      "url": "https://www.eia.gov/outlooks/aeo/excel/aeotab5.xlsx",
+      "page_url": "https://www.eia.gov/outlooks/aeo/tables_ref.php",
+      "table": "Table 5. Commercial Sector Key Indicators and Consumption",
+      "series_ids": [
+        "CKI000:ga_DataCtrServ",
+        "CKI000:la_DataCtrServ",
+        "CKI000:oa_DataCtrServ"
+      ],
+      "scenario": "Counterfactual Baseline",
+      "scenario_code": "cb2026",
+      "nems_run": "cb2026.d021826b",
+      "vintage": "April 2026",
+      "units": "Quadrillion Btu",
+      "path": "data/raw/eia/aeo2026_table5.xlsx",
+      "sha256": "c6c44413610a1496920c0c5e6b9fddc6c4ade7fbb770291cb5ffd9c79c634430",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "use": "Commercial Data Center Servers. Standalone data centers are not modeled as a distinct building type in this table. Values are the workbook cells for the listed case. They are the outlook's projections.",
+      "kind": "eia"
+    },
+    {
+      "id": "openai_stargate_2025_01_21",
+      "publisher": "OpenAI",
+      "title": "Announcing The Stargate Project",
+      "url": "https://openai.com/index/announcing-the-stargate-project/",
+      "page_url": "https://openai.com/index/announcing-the-stargate-project/",
+      "use": "Announced project row. Fields are limited to phrases on this page.",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "kind": "announcement"
+    },
+    {
+      "id": "google_virginia_2025_08_27",
+      "publisher": "Google",
+      "title": "Google investment in Virginia",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-virginia/",
+      "page_url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-virginia/",
+      "use": "Announced project row. Fields are limited to phrases on this page.",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "kind": "announcement"
+    },
+    {
+      "id": "microsoft_wisconsin_2025_09_18",
+      "publisher": "Microsoft",
+      "title": "Microsoft datacenter investment in Mount Pleasant, Wisconsin",
+      "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
+      "page_url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
+      "use": "Announced project row. Fields are limited to phrases on this page.",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "kind": "announcement"
+    },
+    {
+      "id": "google_arkansas_2025_10_02",
+      "publisher": "Google",
+      "title": "Google investment in Arkansas",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-arkansas/",
+      "page_url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-arkansas/",
+      "use": "Announced project row. Fields are limited to phrases on this page.",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "kind": "announcement"
+    },
+    {
+      "id": "amazon_mississippi_2025_11_20",
+      "publisher": "Amazon",
+      "title": "Amazon data center investment in Warren County, Mississippi",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+      "page_url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+      "use": "Announced project row. Fields are limited to phrases on this page.",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "kind": "announcement"
+    },
+    {
+      "id": "amazon_indiana_2025_11_24",
+      "publisher": "Amazon",
+      "title": "Amazon data center investment in Northern Indiana",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+      "page_url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+      "use": "Announced project row. Fields are limited to phrases on this page.",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "kind": "announcement"
+    },
+    {
+      "id": "meta_lebanon_2026_02_11",
+      "publisher": "Meta",
+      "title": "Meta data center in Lebanon, Indiana",
+      "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+      "page_url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+      "use": "Announced project row. Fields are limited to phrases on this page.",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "kind": "announcement"
+    },
+    {
+      "id": "meta_el_paso_2026_03_26",
+      "publisher": "Meta",
+      "title": "Meta data center in El Paso, Texas",
+      "url": "https://about.fb.com/news/2025/10/metas-new-ai-optimized-data-center-el-paso/",
+      "page_url": "https://about.fb.com/news/2025/10/metas-new-ai-optimized-data-center-el-paso/",
+      "use": "Announced project row. Fields are limited to phrases on this page.",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "kind": "announcement"
+    },
+    {
+      "id": "meta_richland_2026_07_13",
+      "publisher": "Meta",
+      "title": "Meta data center expansion in Richland Parish, Louisiana",
+      "url": "https://about.fb.com/news/2026/07/teachers-local-businesses-win-as-meta-expands-louisiana-data-center/",
+      "page_url": "https://about.fb.com/news/2026/07/teachers-local-businesses-win-as-meta-expands-louisiana-data-center/",
+      "use": "Announced project row. Fields are limited to phrases on this page.",
+      "retrieved_at": "2026-12-18T18:24:25Z",
+      "kind": "announcement"
+    }
+  ],
+  "construction": {
+    "survey": "Value of Construction Put in Place (C30)",
+    "index_url": "https://www.census.gov/construction/c30/c30index.html",
+    "schedule_url": "https://www.census.gov/construction/c30/release.html",
+    "saar": {
+      "source_id": "census_c30_private_data_center_sa",
+      "series": "Data center",
+      "parent": "Office",
+      "units": "Millions of dollars",
+      "adjustment": "Seasonally adjusted annual rate",
+      "points": [
+        {
+          "date": "2014-01",
+          "label": "January 2014",
+          "value": "1637",
+          "status": ""
+        },
+        {
+          "date": "2014-02",
+          "label": "February 2014",
+          "value": "1740",
+          "status": ""
+        },
+        {
+          "date": "2014-03",
+          "label": "March 2014",
+          "value": "1680",
+          "status": ""
+        },
+        {
+          "date": "2014-04",
+          "label": "April 2014",
+          "value": "1802",
+          "status": ""
+        },
+        {
+          "date": "2014-05",
+          "label": "May 2014",
+          "value": "1814",
+          "status": ""
+        },
+        {
+          "date": "2014-06",
+          "label": "June 2014",
+          "value": "1747",
+          "status": ""
+        },
+        {
+          "date": "2014-07",
+          "label": "July 2014",
+          "value": "1786",
+          "status": ""
+        },
+        {
+          "date": "2014-08",
+          "label": "August 2014",
+          "value": "1962",
+          "status": ""
+        },
+        {
+          "date": "2014-09",
+          "label": "September 2014",
+          "value": "1922",
+          "status": ""
+        },
+        {
+          "date": "2014-10",
+          "label": "October 2014",
+          "value": "1826",
+          "status": ""
+        },
+        {
+          "date": "2014-11",
+          "label": "November 2014",
+          "value": "1952",
+          "status": ""
+        },
+        {
+          "date": "2014-12",
+          "label": "December 2014",
+          "value": "1659",
+          "status": ""
+        },
+        {
+          "date": "2015-01",
+          "label": "January 2015",
+          "value": "1921",
+          "status": ""
+        },
+        {
+          "date": "2015-02",
+          "label": "February 2015",
+          "value": "1934",
+          "status": ""
+        },
+        {
+          "date": "2015-03",
+          "label": "March 2015",
+          "value": "2136",
+          "status": ""
+        },
+        {
+          "date": "2015-04",
+          "label": "April 2015",
+          "value": "2308",
+          "status": ""
+        },
+        {
+          "date": "2015-05",
+          "label": "May 2015",
+          "value": "3343",
+          "status": ""
+        },
+        {
+          "date": "2015-06",
+          "label": "June 2015",
+          "value": "3930",
+          "status": ""
+        },
+        {
+          "date": "2015-07",
+          "label": "July 2015",
+          "value": "2684",
+          "status": ""
+        },
+        {
+          "date": "2015-08",
+          "label": "August 2015",
+          "value": "2837",
+          "status": ""
+        },
+        {
+          "date": "2015-09",
+          "label": "September 2015",
+          "value": "2800",
+          "status": ""
+        },
+        {
+          "date": "2015-10",
+          "label": "October 2015",
+          "value": "2754",
+          "status": ""
+        },
+        {
+          "date": "2015-11",
+          "label": "November 2015",
+          "value": "2975",
+          "status": ""
+        },
+        {
+          "date": "2015-12",
+          "label": "December 2015",
+          "value": "3094",
+          "status": ""
+        },
+        {
+          "date": "2016-01",
+          "label": "January 2016",
+          "value": "3155",
+          "status": ""
+        },
+        {
+          "date": "2016-02",
+          "label": "February 2016",
+          "value": "3798",
+          "status": ""
+        },
+        {
+          "date": "2016-03",
+          "label": "March 2016",
+          "value": "4118",
+          "status": ""
+        },
+        {
+          "date": "2016-04",
+          "label": "April 2016",
+          "value": "4415",
+          "status": ""
+        },
+        {
+          "date": "2016-05",
+          "label": "May 2016",
+          "value": "4150",
+          "status": ""
+        },
+        {
+          "date": "2016-06",
+          "label": "June 2016",
+          "value": "4555",
+          "status": ""
+        },
+        {
+          "date": "2016-07",
+          "label": "July 2016",
+          "value": "4247",
+          "status": ""
+        },
+        {
+          "date": "2016-08",
+          "label": "August 2016",
+          "value": "4581",
+          "status": ""
+        },
+        {
+          "date": "2016-09",
+          "label": "September 2016",
+          "value": "4220",
+          "status": ""
+        },
+        {
+          "date": "2016-10",
+          "label": "October 2016",
+          "value": "3703",
+          "status": ""
+        },
+        {
+          "date": "2016-11",
+          "label": "November 2016",
+          "value": "3956",
+          "status": ""
+        },
+        {
+          "date": "2016-12",
+          "label": "December 2016",
+          "value": "4464",
+          "status": ""
+        },
+        {
+          "date": "2017-01",
+          "label": "January 2017",
+          "value": "3988",
+          "status": ""
+        },
+        {
+          "date": "2017-02",
+          "label": "February 2017",
+          "value": "4216",
+          "status": ""
+        },
+        {
+          "date": "2017-03",
+          "label": "March 2017",
+          "value": "3990",
+          "status": ""
+        },
+        {
+          "date": "2017-04",
+          "label": "April 2017",
+          "value": "4233",
+          "status": ""
+        },
+        {
+          "date": "2017-05",
+          "label": "May 2017",
+          "value": "5032",
+          "status": ""
+        },
+        {
+          "date": "2017-06",
+          "label": "June 2017",
+          "value": "4577",
+          "status": ""
+        },
+        {
+          "date": "2017-07",
+          "label": "July 2017",
+          "value": "4665",
+          "status": ""
+        },
+        {
+          "date": "2017-08",
+          "label": "August 2017",
+          "value": "4393",
+          "status": ""
+        },
+        {
+          "date": "2017-09",
+          "label": "September 2017",
+          "value": "4686",
+          "status": ""
+        },
+        {
+          "date": "2017-10",
+          "label": "October 2017",
+          "value": "4963",
+          "status": ""
+        },
+        {
+          "date": "2017-11",
+          "label": "November 2017",
+          "value": "5460",
+          "status": ""
+        },
+        {
+          "date": "2017-12",
+          "label": "December 2017",
+          "value": "5739",
+          "status": ""
+        },
+        {
+          "date": "2018-01",
+          "label": "January 2018",
+          "value": "6078",
+          "status": ""
+        },
+        {
+          "date": "2018-02",
+          "label": "February 2018",
+          "value": "6236",
+          "status": ""
+        },
+        {
+          "date": "2018-03",
+          "label": "March 2018",
+          "value": "6469",
+          "status": ""
+        },
+        {
+          "date": "2018-04",
+          "label": "April 2018",
+          "value": "6562",
+          "status": ""
+        },
+        {
+          "date": "2018-05",
+          "label": "May 2018",
+          "value": "6987",
+          "status": ""
+        },
+        {
+          "date": "2018-06",
+          "label": "June 2018",
+          "value": "7055",
+          "status": ""
+        },
+        {
+          "date": "2018-07",
+          "label": "July 2018",
+          "value": "7452",
+          "status": ""
+        },
+        {
+          "date": "2018-08",
+          "label": "August 2018",
+          "value": "7004",
+          "status": ""
+        },
+        {
+          "date": "2018-09",
+          "label": "September 2018",
+          "value": "6287",
+          "status": ""
+        },
+        {
+          "date": "2018-10",
+          "label": "October 2018",
+          "value": "7864",
+          "status": ""
+        },
+        {
+          "date": "2018-11",
+          "label": "November 2018",
+          "value": "7103",
+          "status": ""
+        },
+        {
+          "date": "2018-12",
+          "label": "December 2018",
+          "value": "8048",
+          "status": ""
+        },
+        {
+          "date": "2019-01",
+          "label": "January 2019",
+          "value": "8116",
+          "status": ""
+        },
+        {
+          "date": "2019-02",
+          "label": "February 2019",
+          "value": "8034",
+          "status": ""
+        },
+        {
+          "date": "2019-03",
+          "label": "March 2019",
+          "value": "7640",
+          "status": ""
+        },
+        {
+          "date": "2019-04",
+          "label": "April 2019",
+          "value": "7849",
+          "status": ""
+        },
+        {
+          "date": "2019-05",
+          "label": "May 2019",
+          "value": "8740",
+          "status": ""
+        },
+        {
+          "date": "2019-06",
+          "label": "June 2019",
+          "value": "8885",
+          "status": ""
+        },
+        {
+          "date": "2019-07",
+          "label": "July 2019",
+          "value": "8826",
+          "status": ""
+        },
+        {
+          "date": "2019-08",
+          "label": "August 2019",
+          "value": "8829",
+          "status": ""
+        },
+        {
+          "date": "2019-09",
+          "label": "September 2019",
+          "value": "8120",
+          "status": ""
+        },
+        {
+          "date": "2019-10",
+          "label": "October 2019",
+          "value": "9123",
+          "status": ""
+        },
+        {
+          "date": "2019-11",
+          "label": "November 2019",
+          "value": "9609",
+          "status": ""
+        },
+        {
+          "date": "2019-12",
+          "label": "December 2019",
+          "value": "7920",
+          "status": ""
+        },
+        {
+          "date": "2020-01",
+          "label": "January 2020",
+          "value": "9443",
+          "status": ""
+        },
+        {
+          "date": "2020-02",
+          "label": "February 2020",
+          "value": "9696",
+          "status": ""
+        },
+        {
+          "date": "2020-03",
+          "label": "March 2020",
+          "value": "9445",
+          "status": ""
+        },
+        {
+          "date": "2020-04",
+          "label": "April 2020",
+          "value": "8932",
+          "status": ""
+        },
+        {
+          "date": "2020-05",
+          "label": "May 2020",
+          "value": "8695",
+          "status": ""
+        },
+        {
+          "date": "2020-06",
+          "label": "June 2020",
+          "value": "8973",
+          "status": ""
+        },
+        {
+          "date": "2020-07",
+          "label": "July 2020",
+          "value": "8750",
+          "status": ""
+        },
+        {
+          "date": "2020-08",
+          "label": "August 2020",
+          "value": "9102",
+          "status": ""
+        },
+        {
+          "date": "2020-09",
+          "label": "September 2020",
+          "value": "10101",
+          "status": ""
+        },
+        {
+          "date": "2020-10",
+          "label": "October 2020",
+          "value": "9290",
+          "status": ""
+        },
+        {
+          "date": "2020-11",
+          "label": "November 2020",
+          "value": "9229",
+          "status": ""
+        },
+        {
+          "date": "2020-12",
+          "label": "December 2020",
+          "value": "9199",
+          "status": ""
+        },
+        {
+          "date": "2021-01",
+          "label": "January 2021",
+          "value": "9257",
+          "status": ""
+        },
+        {
+          "date": "2021-02",
+          "label": "February 2021",
+          "value": "9061",
+          "status": ""
+        },
+        {
+          "date": "2021-03",
+          "label": "March 2021",
+          "value": "10274",
+          "status": ""
+        },
+        {
+          "date": "2021-04",
+          "label": "April 2021",
+          "value": "9401",
+          "status": ""
+        },
+        {
+          "date": "2021-05",
+          "label": "May 2021",
+          "value": "9326",
+          "status": ""
+        },
+        {
+          "date": "2021-06",
+          "label": "June 2021",
+          "value": "9312",
+          "status": ""
+        },
+        {
+          "date": "2021-07",
+          "label": "July 2021",
+          "value": "9752",
+          "status": ""
+        },
+        {
+          "date": "2021-08",
+          "label": "August 2021",
+          "value": "10495",
+          "status": ""
+        },
+        {
+          "date": "2021-09",
+          "label": "September 2021",
+          "value": "10834",
+          "status": ""
+        },
+        {
+          "date": "2021-10",
+          "label": "October 2021",
+          "value": "9686",
+          "status": ""
+        },
+        {
+          "date": "2021-11",
+          "label": "November 2021",
+          "value": "10578",
+          "status": ""
+        },
+        {
+          "date": "2021-12",
+          "label": "December 2021",
+          "value": "11324",
+          "status": ""
+        },
+        {
+          "date": "2022-01",
+          "label": "January 2022",
+          "value": "10959",
+          "status": ""
+        },
+        {
+          "date": "2022-02",
+          "label": "February 2022",
+          "value": "10564",
+          "status": ""
+        },
+        {
+          "date": "2022-03",
+          "label": "March 2022",
+          "value": "11307",
+          "status": ""
+        },
+        {
+          "date": "2022-04",
+          "label": "April 2022",
+          "value": "12160",
+          "status": ""
+        },
+        {
+          "date": "2022-05",
+          "label": "May 2022",
+          "value": "12126",
+          "status": ""
+        },
+        {
+          "date": "2022-06",
+          "label": "June 2022",
+          "value": "12190",
+          "status": ""
+        },
+        {
+          "date": "2022-07",
+          "label": "July 2022",
+          "value": "12751",
+          "status": ""
+        },
+        {
+          "date": "2022-08",
+          "label": "August 2022",
+          "value": "13142",
+          "status": ""
+        },
+        {
+          "date": "2022-09",
+          "label": "September 2022",
+          "value": "14571",
+          "status": ""
+        },
+        {
+          "date": "2022-10",
+          "label": "October 2022",
+          "value": "12816",
+          "status": ""
+        },
+        {
+          "date": "2022-11",
+          "label": "November 2022",
+          "value": "13855",
+          "status": ""
+        },
+        {
+          "date": "2022-12",
+          "label": "December 2022",
+          "value": "14244",
+          "status": ""
+        },
+        {
+          "date": "2023-01",
+          "label": "January 2023",
+          "value": "15589",
+          "status": ""
+        },
+        {
+          "date": "2023-02",
+          "label": "February 2023",
+          "value": "17920",
+          "status": ""
+        },
+        {
+          "date": "2023-03",
+          "label": "March 2023",
+          "value": "18015",
+          "status": ""
+        },
+        {
+          "date": "2023-04",
+          "label": "April 2023",
+          "value": "17943",
+          "status": ""
+        },
+        {
+          "date": "2023-05",
+          "label": "May 2023",
+          "value": "18232",
+          "status": ""
+        },
+        {
+          "date": "2023-06",
+          "label": "June 2023",
+          "value": "18735",
+          "status": ""
+        },
+        {
+          "date": "2023-07",
+          "label": "July 2023",
+          "value": "19641",
+          "status": ""
+        },
+        {
+          "date": "2023-08",
+          "label": "August 2023",
+          "value": "20498",
+          "status": ""
+        },
+        {
+          "date": "2023-09",
+          "label": "September 2023",
+          "value": "21285",
+          "status": ""
+        },
+        {
+          "date": "2023-10",
+          "label": "October 2023",
+          "value": "23720",
+          "status": ""
+        },
+        {
+          "date": "2023-11",
+          "label": "November 2023",
+          "value": "23864",
+          "status": ""
+        },
+        {
+          "date": "2023-12",
+          "label": "December 2023",
+          "value": "24238",
+          "status": ""
+        },
+        {
+          "date": "2024-01",
+          "label": "January 2024",
+          "value": "26412",
+          "status": ""
+        },
+        {
+          "date": "2024-02",
+          "label": "February 2024",
+          "value": "28319",
+          "status": ""
+        },
+        {
+          "date": "2024-03",
+          "label": "March 2024",
+          "value": "30172",
+          "status": ""
+        },
+        {
+          "date": "2024-04",
+          "label": "April 2024",
+          "value": "28069",
+          "status": ""
+        },
+        {
+          "date": "2024-05",
+          "label": "May 2024",
+          "value": "32271",
+          "status": ""
+        },
+        {
+          "date": "2024-06",
+          "label": "June 2024",
+          "value": "35304",
+          "status": ""
+        },
+        {
+          "date": "2024-07",
+          "label": "July 2024",
+          "value": "36124",
+          "status": ""
+        },
+        {
+          "date": "2024-08",
+          "label": "August 2024",
+          "value": "36668",
+          "status": ""
+        },
+        {
+          "date": "2024-09",
+          "label": "September 2024",
+          "value": "37576",
+          "status": ""
+        },
+        {
+          "date": "2024-10",
+          "label": "October 2024",
+          "value": "40048",
+          "status": ""
+        },
+        {
+          "date": "2024-11",
+          "label": "November 2024",
+          "value": "40951",
+          "status": ""
+        },
+        {
+          "date": "2024-12",
+          "label": "December 2024",
+          "value": "44703",
+          "status": ""
+        },
+        {
+          "date": "2025-01",
+          "label": "January 2025",
+          "value": "45341",
+          "status": ""
+        },
+        {
+          "date": "2025-02",
+          "label": "February 2025",
+          "value": "46409",
+          "status": ""
+        },
+        {
+          "date": "2025-03",
+          "label": "March 2025",
+          "value": "46593",
+          "status": ""
+        },
+        {
+          "date": "2025-04",
+          "label": "April 2025",
+          "value": "52818",
+          "status": ""
+        },
+        {
+          "date": "2025-05",
+          "label": "May 2025",
+          "value": "48210",
+          "status": ""
+        },
+        {
+          "date": "2025-06",
+          "label": "June 2025",
+          "value": "46850",
+          "status": ""
+        },
+        {
+          "date": "2025-07",
+          "label": "July 2025",
+          "value": "47810",
+          "status": ""
+        },
+        {
+          "date": "2025-08",
+          "label": "August 2025",
+          "value": "49052",
+          "status": ""
+        },
+        {
+          "date": "2025-09",
+          "label": "September 2025",
+          "value": "50700",
+          "status": ""
+        },
+        {
+          "date": "2025-10",
+          "label": "October 2025",
+          "value": "54260",
+          "status": ""
+        },
+        {
+          "date": "2025-11",
+          "label": "November 2025",
+          "value": "53043",
+          "status": ""
+        },
+        {
+          "date": "2025-12",
+          "label": "December 2025",
+          "value": "55461",
+          "status": ""
+        },
+        {
+          "date": "2026-01",
+          "label": "January 2026",
+          "value": "56211",
+          "status": ""
+        },
+        {
+          "date": "2026-02",
+          "label": "February 2026",
+          "value": "57361",
+          "status": ""
+        },
+        {
+          "date": "2026-03",
+          "label": "March 2026",
+          "value": "58121",
+          "status": ""
+        },
+        {
+          "date": "2026-04",
+          "label": "April 2026",
+          "value": "61859",
+          "status": ""
+        },
+        {
+          "date": "2026-05",
+          "label": "May 2026",
+          "value": "65688",
+          "status": ""
+        },
+        {
+          "date": "2026-06",
+          "label": "June 2026",
+          "value": "72695",
+          "status": ""
+        },
+        {
+          "date": "2026-07",
+          "label": "July 2026",
+          "value": "80718",
+          "status": ""
+        },
+        {
+          "date": "2026-08",
+          "label": "August 2026",
+          "value": "89744",
+          "status": "revised"
+        },
+        {
+          "date": "2026-09",
+          "label": "September 2026",
+          "value": "97392",
+          "status": "revised"
+        },
+        {
+          "date": "2026-10",
+          "label": "October 2026",
+          "value": "105186",
+          "status": "preliminary"
+        }
+      ],
+      "latest": {
+        "date": "2026-10",
+        "label": "October 2026",
+        "value": "105186",
+        "status": "preliminary"
+      },
+      "first": {
+        "date": "2014-01",
+        "label": "January 2014",
+        "value": "1637",
+        "status": ""
+      }
+    },
+    "nsa": {
+      "source_id": "census_c30_private_data_center_nsa",
+      "series": "Data center",
+      "parent": "Office",
+      "units": "Millions of dollars",
+      "adjustment": "Not seasonally adjusted",
+      "points": [
+        {
+          "date": "2014-01",
+          "label": "January 2014",
+          "value": "124",
+          "status": ""
+        },
+        {
+          "date": "2014-02",
+          "label": "February 2014",
+          "value": "131",
+          "status": ""
+        },
+        {
+          "date": "2014-03",
+          "label": "March 2014",
+          "value": "134",
+          "status": ""
+        },
+        {
+          "date": "2014-04",
+          "label": "April 2014",
+          "value": "146",
+          "status": ""
+        },
+        {
+          "date": "2014-05",
+          "label": "May 2014",
+          "value": "154",
+          "status": ""
+        },
+        {
+          "date": "2014-06",
+          "label": "June 2014",
+          "value": "151",
+          "status": ""
+        },
+        {
+          "date": "2014-07",
+          "label": "July 2014",
+          "value": "154",
+          "status": ""
+        },
+        {
+          "date": "2014-08",
+          "label": "August 2014",
+          "value": "170",
+          "status": ""
+        },
+        {
+          "date": "2014-09",
+          "label": "September 2014",
+          "value": "171",
+          "status": ""
+        },
+        {
+          "date": "2014-10",
+          "label": "October 2014",
+          "value": "162",
+          "status": ""
+        },
+        {
+          "date": "2014-11",
+          "label": "November 2014",
+          "value": "166",
+          "status": ""
+        },
+        {
+          "date": "2014-12",
+          "label": "December 2014",
+          "value": "134",
+          "status": ""
+        },
+        {
+          "date": "2015-01",
+          "label": "January 2015",
+          "value": "146",
+          "status": ""
+        },
+        {
+          "date": "2015-02",
+          "label": "February 2015",
+          "value": "146",
+          "status": ""
+        },
+        {
+          "date": "2015-03",
+          "label": "March 2015",
+          "value": "170",
+          "status": ""
+        },
+        {
+          "date": "2015-04",
+          "label": "April 2015",
+          "value": "189",
+          "status": ""
+        },
+        {
+          "date": "2015-05",
+          "label": "May 2015",
+          "value": "283",
+          "status": ""
+        },
+        {
+          "date": "2015-06",
+          "label": "June 2015",
+          "value": "341",
+          "status": ""
+        },
+        {
+          "date": "2015-07",
+          "label": "July 2015",
+          "value": "231",
+          "status": ""
+        },
+        {
+          "date": "2015-08",
+          "label": "August 2015",
+          "value": "246",
+          "status": ""
+        },
+        {
+          "date": "2015-09",
+          "label": "September 2015",
+          "value": "249",
+          "status": ""
+        },
+        {
+          "date": "2015-10",
+          "label": "October 2015",
+          "value": "243",
+          "status": ""
+        },
+        {
+          "date": "2015-11",
+          "label": "November 2015",
+          "value": "252",
+          "status": ""
+        },
+        {
+          "date": "2015-12",
+          "label": "December 2015",
+          "value": "249",
+          "status": ""
+        },
+        {
+          "date": "2016-01",
+          "label": "January 2016",
+          "value": "241",
+          "status": ""
+        },
+        {
+          "date": "2016-02",
+          "label": "February 2016",
+          "value": "288",
+          "status": ""
+        },
+        {
+          "date": "2016-03",
+          "label": "March 2016",
+          "value": "328",
+          "status": ""
+        },
+        {
+          "date": "2016-04",
+          "label": "April 2016",
+          "value": "363",
+          "status": ""
+        },
+        {
+          "date": "2016-05",
+          "label": "May 2016",
+          "value": "352",
+          "status": ""
+        },
+        {
+          "date": "2016-06",
+          "label": "June 2016",
+          "value": "395",
+          "status": ""
+        },
+        {
+          "date": "2016-07",
+          "label": "July 2016",
+          "value": "367",
+          "status": ""
+        },
+        {
+          "date": "2016-08",
+          "label": "August 2016",
+          "value": "397",
+          "status": ""
+        },
+        {
+          "date": "2016-09",
+          "label": "September 2016",
+          "value": "373",
+          "status": ""
+        },
+        {
+          "date": "2016-10",
+          "label": "October 2016",
+          "value": "325",
+          "status": ""
+        },
+        {
+          "date": "2016-11",
+          "label": "November 2016",
+          "value": "335",
+          "status": ""
+        },
+        {
+          "date": "2016-12",
+          "label": "December 2016",
+          "value": "357",
+          "status": ""
+        },
+        {
+          "date": "2017-01",
+          "label": "January 2017",
+          "value": "303",
+          "status": ""
+        },
+        {
+          "date": "2017-02",
+          "label": "February 2017",
+          "value": "322",
+          "status": ""
+        },
+        {
+          "date": "2017-03",
+          "label": "March 2017",
+          "value": "316",
+          "status": ""
+        },
+        {
+          "date": "2017-04",
+          "label": "April 2017",
+          "value": "354",
+          "status": ""
+        },
+        {
+          "date": "2017-05",
+          "label": "May 2017",
+          "value": "441",
+          "status": ""
+        },
+        {
+          "date": "2017-06",
+          "label": "June 2017",
+          "value": "410",
+          "status": ""
+        },
+        {
+          "date": "2017-07",
+          "label": "July 2017",
+          "value": "409",
+          "status": ""
+        },
+        {
+          "date": "2017-08",
+          "label": "August 2017",
+          "value": "387",
+          "status": ""
+        },
+        {
+          "date": "2017-09",
+          "label": "September 2017",
+          "value": "416",
+          "status": ""
+        },
+        {
+          "date": "2017-10",
+          "label": "October 2017",
+          "value": "407",
+          "status": ""
+        },
+        {
+          "date": "2017-11",
+          "label": "November 2017",
+          "value": "441",
+          "status": ""
+        },
+        {
+          "date": "2017-12",
+          "label": "December 2017",
+          "value": "461",
+          "status": ""
+        },
+        {
+          "date": "2018-01",
+          "label": "January 2018",
+          "value": "462",
+          "status": ""
+        },
+        {
+          "date": "2018-02",
+          "label": "February 2018",
+          "value": "476",
+          "status": ""
+        },
+        {
+          "date": "2018-03",
+          "label": "March 2018",
+          "value": "515",
+          "status": ""
+        },
+        {
+          "date": "2018-04",
+          "label": "April 2018",
+          "value": "541",
+          "status": ""
+        },
+        {
+          "date": "2018-05",
+          "label": "May 2018",
+          "value": "620",
+          "status": ""
+        },
+        {
+          "date": "2018-06",
+          "label": "June 2018",
+          "value": "639",
+          "status": ""
+        },
+        {
+          "date": "2018-07",
+          "label": "July 2018",
+          "value": "654",
+          "status": ""
+        },
+        {
+          "date": "2018-08",
+          "label": "August 2018",
+          "value": "604",
+          "status": ""
+        },
+        {
+          "date": "2018-09",
+          "label": "September 2018",
+          "value": "553",
+          "status": ""
+        },
+        {
+          "date": "2018-10",
+          "label": "October 2018",
+          "value": "648",
+          "status": ""
+        },
+        {
+          "date": "2018-11",
+          "label": "November 2018",
+          "value": "574",
+          "status": ""
+        },
+        {
+          "date": "2018-12",
+          "label": "December 2018",
+          "value": "647",
+          "status": ""
+        },
+        {
+          "date": "2019-01",
+          "label": "January 2019",
+          "value": "631",
+          "status": ""
+        },
+        {
+          "date": "2019-02",
+          "label": "February 2019",
+          "value": "614",
+          "status": ""
+        },
+        {
+          "date": "2019-03",
+          "label": "March 2019",
+          "value": "613",
+          "status": ""
+        },
+        {
+          "date": "2019-04",
+          "label": "April 2019",
+          "value": "645",
+          "status": ""
+        },
+        {
+          "date": "2019-05",
+          "label": "May 2019",
+          "value": "769",
+          "status": ""
+        },
+        {
+          "date": "2019-06",
+          "label": "June 2019",
+          "value": "794",
+          "status": ""
+        },
+        {
+          "date": "2019-07",
+          "label": "July 2019",
+          "value": "773",
+          "status": ""
+        },
+        {
+          "date": "2019-08",
+          "label": "August 2019",
+          "value": "763",
+          "status": ""
+        },
+        {
+          "date": "2019-09",
+          "label": "September 2019",
+          "value": "711",
+          "status": ""
+        },
+        {
+          "date": "2019-10",
+          "label": "October 2019",
+          "value": "757",
+          "status": ""
+        },
+        {
+          "date": "2019-11",
+          "label": "November 2019",
+          "value": "774",
+          "status": ""
+        },
+        {
+          "date": "2019-12",
+          "label": "December 2019",
+          "value": "639",
+          "status": ""
+        },
+        {
+          "date": "2020-01",
+          "label": "January 2020",
+          "value": "747",
+          "status": ""
+        },
+        {
+          "date": "2020-02",
+          "label": "February 2020",
+          "value": "743",
+          "status": ""
+        },
+        {
+          "date": "2020-03",
+          "label": "March 2020",
+          "value": "759",
+          "status": ""
+        },
+        {
+          "date": "2020-04",
+          "label": "April 2020",
+          "value": "735",
+          "status": ""
+        },
+        {
+          "date": "2020-05",
+          "label": "May 2020",
+          "value": "757",
+          "status": ""
+        },
+        {
+          "date": "2020-06",
+          "label": "June 2020",
+          "value": "788",
+          "status": ""
+        },
+        {
+          "date": "2020-07",
+          "label": "July 2020",
+          "value": "765",
+          "status": ""
+        },
+        {
+          "date": "2020-08",
+          "label": "August 2020",
+          "value": "792",
+          "status": ""
+        },
+        {
+          "date": "2020-09",
+          "label": "September 2020",
+          "value": "883",
+          "status": ""
+        },
+        {
+          "date": "2020-10",
+          "label": "October 2020",
+          "value": "775",
+          "status": ""
+        },
+        {
+          "date": "2020-11",
+          "label": "November 2020",
+          "value": "743",
+          "status": ""
+        },
+        {
+          "date": "2020-12",
+          "label": "December 2020",
+          "value": "744",
+          "status": ""
+        },
+        {
+          "date": "2021-01",
+          "label": "January 2021",
+          "value": "739",
+          "status": ""
+        },
+        {
+          "date": "2021-02",
+          "label": "February 2021",
+          "value": "695",
+          "status": ""
+        },
+        {
+          "date": "2021-03",
+          "label": "March 2021",
+          "value": "827",
+          "status": ""
+        },
+        {
+          "date": "2021-04",
+          "label": "April 2021",
+          "value": "780",
+          "status": ""
+        },
+        {
+          "date": "2021-05",
+          "label": "May 2021",
+          "value": "800",
+          "status": ""
+        },
+        {
+          "date": "2021-06",
+          "label": "June 2021",
+          "value": "806",
+          "status": ""
+        },
+        {
+          "date": "2021-07",
+          "label": "July 2021",
+          "value": "851",
+          "status": ""
+        },
+        {
+          "date": "2021-08",
+          "label": "August 2021",
+          "value": "923",
+          "status": ""
+        },
+        {
+          "date": "2021-09",
+          "label": "September 2021",
+          "value": "947",
+          "status": ""
+        },
+        {
+          "date": "2021-10",
+          "label": "October 2021",
+          "value": "812",
+          "status": ""
+        },
+        {
+          "date": "2021-11",
+          "label": "November 2021",
+          "value": "851",
+          "status": ""
+        },
+        {
+          "date": "2021-12",
+          "label": "December 2021",
+          "value": "918",
+          "status": ""
+        },
+        {
+          "date": "2022-01",
+          "label": "January 2022",
+          "value": "877",
+          "status": ""
+        },
+        {
+          "date": "2022-02",
+          "label": "February 2022",
+          "value": "810",
+          "status": ""
+        },
+        {
+          "date": "2022-03",
+          "label": "March 2022",
+          "value": "912",
+          "status": ""
+        },
+        {
+          "date": "2022-04",
+          "label": "April 2022",
+          "value": "1017",
+          "status": ""
+        },
+        {
+          "date": "2022-05",
+          "label": "May 2022",
+          "value": "1030",
+          "status": ""
+        },
+        {
+          "date": "2022-06",
+          "label": "June 2022",
+          "value": "1043",
+          "status": ""
+        },
+        {
+          "date": "2022-07",
+          "label": "July 2022",
+          "value": "1109",
+          "status": ""
+        },
+        {
+          "date": "2022-08",
+          "label": "August 2022",
+          "value": "1162",
+          "status": ""
+        },
+        {
+          "date": "2022-09",
+          "label": "September 2022",
+          "value": "1274",
+          "status": ""
+        },
+        {
+          "date": "2022-10",
+          "label": "October 2022",
+          "value": "1076",
+          "status": ""
+        },
+        {
+          "date": "2022-11",
+          "label": "November 2022",
+          "value": "1120",
+          "status": ""
+        },
+        {
+          "date": "2022-12",
+          "label": "December 2022",
+          "value": "1153",
+          "status": ""
+        },
+        {
+          "date": "2023-01",
+          "label": "January 2023",
+          "value": "1246",
+          "status": ""
+        },
+        {
+          "date": "2023-02",
+          "label": "February 2023",
+          "value": "1374",
+          "status": ""
+        },
+        {
+          "date": "2023-03",
+          "label": "March 2023",
+          "value": "1458",
+          "status": ""
+        },
+        {
+          "date": "2023-04",
+          "label": "April 2023",
+          "value": "1509",
+          "status": ""
+        },
+        {
+          "date": "2023-05",
+          "label": "May 2023",
+          "value": "1543",
+          "status": ""
+        },
+        {
+          "date": "2023-06",
+          "label": "June 2023",
+          "value": "1595",
+          "status": ""
+        },
+        {
+          "date": "2023-07",
+          "label": "July 2023",
+          "value": "1701",
+          "status": ""
+        },
+        {
+          "date": "2023-08",
+          "label": "August 2023",
+          "value": "1814",
+          "status": ""
+        },
+        {
+          "date": "2023-09",
+          "label": "September 2023",
+          "value": "1862",
+          "status": ""
+        },
+        {
+          "date": "2023-10",
+          "label": "October 2023",
+          "value": "1995",
+          "status": ""
+        },
+        {
+          "date": "2023-11",
+          "label": "November 2023",
+          "value": "1935",
+          "status": ""
+        },
+        {
+          "date": "2023-12",
+          "label": "December 2023",
+          "value": "1963",
+          "status": ""
+        },
+        {
+          "date": "2024-01",
+          "label": "January 2024",
+          "value": "2104",
+          "status": ""
+        },
+        {
+          "date": "2024-02",
+          "label": "February 2024",
+          "value": "2170",
+          "status": ""
+        },
+        {
+          "date": "2024-03",
+          "label": "March 2024",
+          "value": "2447",
+          "status": ""
+        },
+        {
+          "date": "2024-04",
+          "label": "April 2024",
+          "value": "2359",
+          "status": ""
+        },
+        {
+          "date": "2024-05",
+          "label": "May 2024",
+          "value": "2740",
+          "status": ""
+        },
+        {
+          "date": "2024-06",
+          "label": "June 2024",
+          "value": "3007",
+          "status": ""
+        },
+        {
+          "date": "2024-07",
+          "label": "July 2024",
+          "value": "3123",
+          "status": ""
+        },
+        {
+          "date": "2024-08",
+          "label": "August 2024",
+          "value": "3235",
+          "status": ""
+        },
+        {
+          "date": "2024-09",
+          "label": "September 2024",
+          "value": "3287",
+          "status": ""
+        },
+        {
+          "date": "2024-10",
+          "label": "October 2024",
+          "value": "3370",
+          "status": ""
+        },
+        {
+          "date": "2024-11",
+          "label": "November 2024",
+          "value": "3333",
+          "status": ""
+        },
+        {
+          "date": "2024-12",
+          "label": "December 2024",
+          "value": "3622",
+          "status": ""
+        },
+        {
+          "date": "2025-01",
+          "label": "January 2025",
+          "value": "3592",
+          "status": ""
+        },
+        {
+          "date": "2025-02",
+          "label": "February 2025",
+          "value": "3554",
+          "status": ""
+        },
+        {
+          "date": "2025-03",
+          "label": "March 2025",
+          "value": "3784",
+          "status": ""
+        },
+        {
+          "date": "2025-04",
+          "label": "April 2025",
+          "value": "4422",
+          "status": ""
+        },
+        {
+          "date": "2025-05",
+          "label": "May 2025",
+          "value": "4110",
+          "status": ""
+        },
+        {
+          "date": "2025-06",
+          "label": "June 2025",
+          "value": "4013",
+          "status": ""
+        },
+        {
+          "date": "2025-07",
+          "label": "July 2025",
+          "value": "4133",
+          "status": ""
+        },
+        {
+          "date": "2025-08",
+          "label": "August 2025",
+          "value": "4312",
+          "status": ""
+        },
+        {
+          "date": "2025-09",
+          "label": "September 2025",
+          "value": "4430",
+          "status": ""
+        },
+        {
+          "date": "2025-10",
+          "label": "October 2025",
+          "value": "4573",
+          "status": ""
+        },
+        {
+          "date": "2025-11",
+          "label": "November 2025",
+          "value": "4326",
+          "status": ""
+        },
+        {
+          "date": "2025-12",
+          "label": "December 2025",
+          "value": "4488",
+          "status": ""
+        },
+        {
+          "date": "2026-01",
+          "label": "January 2026",
+          "value": "4477",
+          "status": ""
+        },
+        {
+          "date": "2026-02",
+          "label": "February 2026",
+          "value": "4466",
+          "status": ""
+        },
+        {
+          "date": "2026-03",
+          "label": "March 2026",
+          "value": "4781",
+          "status": ""
+        },
+        {
+          "date": "2026-04",
+          "label": "April 2026",
+          "value": "5198",
+          "status": ""
+        },
+        {
+          "date": "2026-05",
+          "label": "May 2026",
+          "value": "5627",
+          "status": ""
+        },
+        {
+          "date": "2026-06",
+          "label": "June 2026",
+          "value": "6244",
+          "status": ""
+        },
+        {
+          "date": "2026-07",
+          "label": "July 2026",
+          "value": "6988",
+          "status": ""
+        },
+        {
+          "date": "2026-08",
+          "label": "August 2026",
+          "value": "7906",
+          "status": "revised"
+        },
+        {
+          "date": "2026-09",
+          "label": "September 2026",
+          "value": "8592",
+          "status": "revised"
+        },
+        {
+          "date": "2026-10",
+          "label": "October 2026",
+          "value": "9128",
+          "status": "preliminary"
+        }
+      ],
+      "latest": {
+        "date": "2026-10",
+        "label": "October 2026",
+        "value": "9128",
+        "status": "preliminary"
+      },
+      "first": {
+        "date": "2014-01",
+        "label": "January 2014",
+        "value": "124",
+        "status": ""
+      }
+    }
+  },
+  "lbnl": {
+    "source_id": "lbnl_2024_data_center_energy",
+    "report_number": "LBNL-2001637",
+    "vintage": "December 2024",
+    "figures": [
+      {
+        "id": "lbnl_2014_2016",
+        "period": "2014 to 2016",
+        "kind": "Historical estimate in the report",
+        "value_as_published": "about 60 TWh",
+        "statement": "U.S. data center annual energy use remained stable between 2014 and 2016 at about 60 TWh.",
+        "locator": "Executive summary"
+      },
+      {
+        "id": "lbnl_2018",
+        "period": "2018",
+        "kind": "Historical estimate in the report",
+        "value_as_published": "about 76 TWh, 1.9% of total annual U.S. electricity consumption",
+        "statement": "By 2018 data centers consumed about 76 TWh, representing 1.9% of total annual U.S. electricity consumption.",
+        "locator": "Executive summary"
+      },
+      {
+        "id": "lbnl_2023",
+        "period": "2023",
+        "kind": "Historical estimate in the report",
+        "value_as_published": "176 TWh, 4.4% of total U.S. electricity consumption",
+        "statement": "U.S. data center energy use reached 176 TWh by 2023, representing 4.4% of total U.S. electricity consumption.",
+        "locator": "Executive summary"
+      },
+      {
+        "id": "lbnl_2028_twh",
+        "period": "2028",
+        "kind": "The report's projection range",
+        "value_as_published": "roughly 325 to 580 TWh, 6.7% to 12.0% of forecasted 2028 U.S. electricity consumption",
+        "statement": "The report's projection range has a low and high end of roughly 325 and 580 TWh in 2028, representing 6.7% to 12.0% of total U.S. electricity consumption forecasted for 2028.",
+        "locator": "Executive summary, Figure ES-1"
+      },
+      {
+        "id": "lbnl_2028_gw",
+        "period": "2028",
+        "kind": "The report's statement about that projection range",
+        "value_as_published": "74 to 132 GW at the report's assumed 50% capacity utilization",
+        "statement": "The report states that, assuming an average capacity utilization rate of 50%, the 2028 projection range would translate to a total power demand for data centers between 74 and 132 GW.",
+        "locator": "Executive summary"
+      }
+    ]
+  },
+  "eia": {
+    "source_id": "eia_aeo2026_table5",
+    "included": true,
+    "report": "Annual Energy Outlook 2026",
+    "table": "Table 5. Commercial Sector Key Indicators and Consumption",
+    "scenario": "Counterfactual Baseline",
+    "scenario_code": "cb2026",
+    "nems_run": "cb2026.d021826b",
+    "release": "April 2026",
+    "units": "Quadrillion Btu",
+    "scope": "Commercial Data Center Servers. Standalone data centers are not modeled as a distinct building type in this table. Values are the workbook cells for the listed case. They are the outlook's projections.",
+    "series": [
+      {
+        "series_id": "CKI000:ga_DataCtrServ",
+        "name": "Data Center Servers",
+        "section": "Energy Consumption by Fuel",
+        "group": "Electricity",
+        "units": "Quadrillion Btu",
+        "points": [
+          {
+            "date": "2025",
+            "value": "0.3576915264129639"
+          },
+          {
+            "date": "2026",
+            "value": "0.4036961495876312"
+          },
+          {
+            "date": "2027",
+            "value": "0.4529649317264557"
+          },
+          {
+            "date": "2028",
+            "value": "0.5038370490074158"
+          },
+          {
+            "date": "2029",
+            "value": "0.5556825995445251"
+          },
+          {
+            "date": "2030",
+            "value": "0.6078678369522095"
+          },
+          {
+            "date": "2031",
+            "value": "0.6600806713104248"
+          },
+          {
+            "date": "2032",
+            "value": "0.7135237455368042"
+          },
+          {
+            "date": "2033",
+            "value": "0.7682074308395386"
+          },
+          {
+            "date": "2034",
+            "value": "0.8241578936576843"
+          },
+          {
+            "date": "2035",
+            "value": "0.8810976147651672"
+          },
+          {
+            "date": "2036",
+            "value": "0.9383040070533752"
+          },
+          {
+            "date": "2037",
+            "value": "0.9954250454902649"
+          },
+          {
+            "date": "2038",
+            "value": "1.051186442375183"
+          },
+          {
+            "date": "2039",
+            "value": "1.106163859367371"
+          },
+          {
+            "date": "2040",
+            "value": "1.159751534461975"
+          },
+          {
+            "date": "2041",
+            "value": "1.211841583251953"
+          },
+          {
+            "date": "2042",
+            "value": "1.26110577583313"
+          },
+          {
+            "date": "2043",
+            "value": "1.307567358016968"
+          },
+          {
+            "date": "2044",
+            "value": "1.350487947463989"
+          },
+          {
+            "date": "2045",
+            "value": "1.389947175979614"
+          },
+          {
+            "date": "2046",
+            "value": "1.425127744674683"
+          },
+          {
+            "date": "2047",
+            "value": "1.455812573432922"
+          },
+          {
+            "date": "2048",
+            "value": "1.481615304946899"
+          },
+          {
+            "date": "2049",
+            "value": "1.502121806144714"
+          },
+          {
+            "date": "2050",
+            "value": "1.520461201667786"
+          }
+        ],
+        "chart": true
+      },
+      {
+        "series_id": "CKI000:la_DataCtrServ",
+        "name": "Data Center Servers",
+        "section": "Energy Consumption by End Use",
+        "group": "",
+        "units": "Quadrillion Btu",
+        "points": [
+          {
+            "date": "2025",
+            "value": "0.3576915264129639"
+          },
+          {
+            "date": "2026",
+            "value": "0.4036961495876312"
+          },
+          {
+            "date": "2027",
+            "value": "0.4529649317264557"
+          },
+          {
+            "date": "2028",
+            "value": "0.5038370490074158"
+          },
+          {
+            "date": "2029",
+            "value": "0.5556825995445251"
+          },
+          {
+            "date": "2030",
+            "value": "0.6078678369522095"
+          },
+          {
+            "date": "2031",
+            "value": "0.6600806713104248"
+          },
+          {
+            "date": "2032",
+            "value": "0.7135237455368042"
+          },
+          {
+            "date": "2033",
+            "value": "0.7682074308395386"
+          },
+          {
+            "date": "2034",
+            "value": "0.8241578936576843"
+          },
+          {
+            "date": "2035",
+            "value": "0.8810976147651672"
+          },
+          {
+            "date": "2036",
+            "value": "0.9383040070533752"
+          },
+          {
+            "date": "2037",
+            "value": "0.9954250454902649"
+          },
+          {
+            "date": "2038",
+            "value": "1.051186442375183"
+          },
+          {
+            "date": "2039",
+            "value": "1.106163859367371"
+          },
+          {
+            "date": "2040",
+            "value": "1.159751534461975"
+          },
+          {
+            "date": "2041",
+            "value": "1.211841583251953"
+          },
+          {
+            "date": "2042",
+            "value": "1.26110577583313"
+          },
+          {
+            "date": "2043",
+            "value": "1.307567358016968"
+          },
+          {
+            "date": "2044",
+            "value": "1.350487947463989"
+          },
+          {
+            "date": "2045",
+            "value": "1.389947175979614"
+          },
+          {
+            "date": "2046",
+            "value": "1.425127744674683"
+          },
+          {
+            "date": "2047",
+            "value": "1.455812573432922"
+          },
+          {
+            "date": "2048",
+            "value": "1.481615304946899"
+          },
+          {
+            "date": "2049",
+            "value": "1.502121806144714"
+          },
+          {
+            "date": "2050",
+            "value": "1.520461201667786"
+          }
+        ],
+        "chart": false,
+        "values_match_series_id": "CKI000:ga_DataCtrServ"
+      },
+      {
+        "series_id": "CKI000:oa_DataCtrServ",
+        "name": "Data Center Servers",
+        "section": "Total Energy Consumption by End Use",
+        "group": "",
+        "units": "Quadrillion Btu",
+        "points": [
+          {
+            "date": "2025",
+            "value": "0.8339481353759766"
+          },
+          {
+            "date": "2026",
+            "value": "0.934729814529419"
+          },
+          {
+            "date": "2027",
+            "value": "1.002403020858765"
+          },
+          {
+            "date": "2028",
+            "value": "1.08507251739502"
+          },
+          {
+            "date": "2029",
+            "value": "1.185235977172852"
+          },
+          {
+            "date": "2030",
+            "value": "1.281597852706909"
+          },
+          {
+            "date": "2031",
+            "value": "1.370873212814331"
+          },
+          {
+            "date": "2032",
+            "value": "1.421088218688965"
+          },
+          {
+            "date": "2033",
+            "value": "1.493092775344849"
+          },
+          {
+            "date": "2034",
+            "value": "1.580599665641785"
+          },
+          {
+            "date": "2035",
+            "value": "1.675537586212158"
+          },
+          {
+            "date": "2036",
+            "value": "1.781085729598999"
+          },
+          {
+            "date": "2037",
+            "value": "1.888198256492615"
+          },
+          {
+            "date": "2038",
+            "value": "1.983302593231201"
+          },
+          {
+            "date": "2039",
+            "value": "2.047361612319946"
+          },
+          {
+            "date": "2040",
+            "value": "2.133114814758301"
+          },
+          {
+            "date": "2041",
+            "value": "2.224455833435059"
+          },
+          {
+            "date": "2042",
+            "value": "2.307624340057373"
+          },
+          {
+            "date": "2043",
+            "value": "2.393408060073853"
+          },
+          {
+            "date": "2044",
+            "value": "2.459334135055542"
+          },
+          {
+            "date": "2045",
+            "value": "2.523058414459229"
+          },
+          {
+            "date": "2046",
+            "value": "2.583057880401611"
+          },
+          {
+            "date": "2047",
+            "value": "2.637154579162598"
+          },
+          {
+            "date": "2048",
+            "value": "2.685242891311646"
+          },
+          {
+            "date": "2049",
+            "value": "2.724610805511475"
+          },
+          {
+            "date": "2050",
+            "value": "2.755818843841553"
+          }
+        ],
+        "chart": true
+      }
+    ]
+  },
+  "announced_projects": {
+    "heading": "Announced projects (not a complete count)",
+    "note": "Each row is one company announcement. The rows are not added together.",
+    "rows": [
+      {
+        "id": "openai_stargate_2025_01_21",
+        "company": "OpenAI, SoftBank, Oracle, and MGX",
+        "location": "United States, starting in Texas",
+        "investment": "$500 billion over the next four years, with $100 billion to begin deploying immediately",
+        "capacity": "Not stated in this announcement",
+        "date": "January 21, 2025",
+        "url": "https://openai.com/index/announcing-the-stargate-project/"
+      },
+      {
+        "id": "google_virginia_2025_08_27",
+        "company": "Google",
+        "location": "Chesterfield County, Virginia",
+        "investment": "An additional $9 billion in Virginia through 2026 in cloud and AI infrastructure, including a new data center in Chesterfield County",
+        "capacity": "Not stated in this announcement",
+        "date": "August 27, 2025",
+        "url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-virginia/"
+      },
+      {
+        "id": "microsoft_wisconsin_2025_09_18",
+        "company": "Microsoft",
+        "location": "Mount Pleasant, Wisconsin",
+        "investment": "Initial $3.3 billion investment pledge, an additional $4 billion, and a total investment in Wisconsin of more than $7 billion",
+        "capacity": "Not stated in this announcement",
+        "date": "September 18, 2025",
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/"
+      },
+      {
+        "id": "google_arkansas_2025_10_02",
+        "company": "Google",
+        "location": "West Memphis, Arkansas",
+        "investment": "A new $4 billion investment in Arkansas through 2027, including the company's first data center in the state, in West Memphis",
+        "capacity": "Not stated in this announcement",
+        "date": "October 2, 2025",
+        "url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-arkansas/"
+      },
+      {
+        "id": "amazon_mississippi_2025_11_20",
+        "company": "Amazon",
+        "location": "Warren County, Mississippi",
+        "investment": "At least $3 billion",
+        "capacity": "Not stated in this announcement",
+        "date": "November 20, 2025",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment"
+      },
+      {
+        "id": "amazon_indiana_2025_11_24",
+        "company": "Amazon",
+        "location": "Northern Indiana",
+        "investment": "An estimated $15 billion",
+        "capacity": "2.4 gigawatts",
+        "date": "November 24, 2025",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers"
+      },
+      {
+        "id": "meta_lebanon_2026_02_11",
+        "company": "Meta",
+        "location": "Lebanon, Indiana",
+        "investment": "Over $10 billion",
+        "capacity": "1GW",
+        "date": "February 11, 2026",
+        "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/"
+      },
+      {
+        "id": "meta_el_paso_2026_03_26",
+        "company": "Meta",
+        "location": "El Paso, Texas",
+        "investment": "More than $10 billion, increased from an initial $1.5 billion",
+        "capacity": "1 gigawatt",
+        "date": "March 26, 2026",
+        "url": "https://about.fb.com/news/2025/10/metas-new-ai-optimized-data-center-el-paso/"
+      },
+      {
+        "id": "meta_richland_2026_07_13",
+        "company": "Meta",
+        "location": "Richland Parish, Louisiana",
+        "investment": "More than $50 billion",
+        "capacity": "5GW",
+        "date": "July 13, 2026",
+        "url": "https://about.fb.com/news/2026/07/teachers-local-businesses-win-as-meta-expands-louisiana-data-center/"
+      }
+    ]
+  }
+}

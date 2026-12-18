@@ -15,6 +15,7 @@ def test_no_em_or_en_dashes_in_copy():
         ROOT / "frontend" / "public" / "llms.txt",
         ROOT / "frontend" / "data" / "site.json",
         ROOT / "frontend" / "data" / "energy.json",
+        ROOT / "frontend" / "data" / "data_centers.json",
         ROOT / "frontend" / "data" / "cadence.json",
     ]
     paths += list((ROOT / "frontend" / "app").rglob("*"))

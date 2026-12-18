@@ -16,11 +16,6 @@ export const metadata: Metadata = {
 
 const PLANNED = [
   {
-    name: 'Data centers',
-    cadence: 'Monthly, once a dataset is on the site.',
-    note: 'There is no official count of U.S. data center projects or planned builds in this build.',
-  },
-  {
     name: 'Custom AI chips and fabs',
     cadence: 'Monthly, once a dataset is on the site.',
     note: 'Little first-party information on SpaceX chips is public. The OpenAI chip codename is unconfirmed. Only its Broadcom custom accelerator partnership is confirmed.',
@@ -28,12 +23,12 @@ const PLANNED = [
   {
     name: 'AI usage and benchmarks',
     cadence: 'Weekly, once a dataset is on the site.',
-    note: 'OpenRouter stats cover only OpenRouter traffic. No credible public source for total spend across AI providers is in this build.',
+    note: 'OpenRouter stats cover only OpenRouter traffic. No credible public source for total spend across AI providers is available yet.',
   },
 ];
 
 export default function UpdatesPage() {
-  const pages = ['prices', 'budget', 'economy', 'energy', 'immigration', 'crime'] as const;
+  const pages = ['prices', 'budget', 'economy', 'energy', 'data-centers', 'immigration', 'crime'] as const;
   const energyFresh = freshnessFor('energy');
 
   return (

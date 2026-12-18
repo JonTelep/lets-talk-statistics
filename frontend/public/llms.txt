@@ -11,6 +11,7 @@ Charts of official U.S. government statistics. Each chart lists the publisher, t
 - https://letstalkstatistics.com/budget
 - https://letstalkstatistics.com/economy
 - https://letstalkstatistics.com/energy
+- https://letstalkstatistics.com/data-centers
 - https://letstalkstatistics.com/crime
 - https://letstalkstatistics.com/immigration
 - https://letstalkstatistics.com/sources
@@ -18,4 +19,4 @@ Charts of official U.S. government statistics. Each chart lists the publisher, t
 
 ## Data
 
-Numbers come from frontend/data/site.json, produced by scripts/fetch from the files in data/raw. A chart is omitted when its source file was not fetched. The crime page states which FBI file was skipped. Immigration charts use DHS Yearbook Table 1 and the CBP nationwide encounters workbooks. Energy charts use the EIA Monthly Energy Review bulk file, the EIA-860M generator inventory, the EIA international bulk file, and World Bank population. See https://letstalkstatistics.com/sources for publishers, retrieval dates, and SHA-256 hashes.
+Numbers come from frontend/data/site.json, produced by scripts/fetch from the files in data/raw. A chart is omitted when its source file was not fetched. The crime page states which FBI file was skipped. Immigration charts use DHS Yearbook Table 1 and the CBP nationwide encounters workbooks. Energy charts use the EIA Monthly Energy Review bulk file, the EIA-860M generator inventory, the EIA international bulk file, and World Bank population. Data centers use Census C30 private construction spending, the 2024 Lawrence Berkeley National Laboratory data center energy report, EIA Annual Energy Outlook 2026 Table 5, and company announcements. No official federal count of U.S. data center projects or planned builds exists. See https://letstalkstatistics.com/sources for publishers, retrieval dates, and SHA-256 hashes.

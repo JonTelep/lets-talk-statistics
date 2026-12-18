@@ -126,7 +126,7 @@ def test_cadence_covers_every_saved_source():
     site = json.loads(SITE.read_text(encoding="utf-8"))
     cadence = json.loads(CADENCE.read_text(encoding="utf-8"))
     assert {item["id"] for item in site["sources"]} == set(cadence["sources"])
-    for page in ("prices", "budget", "economy", "energy", "immigration", "crime", "sources", "updates"):
+    for page in ("prices", "budget", "economy", "energy", "data-centers", "immigration", "crime", "sources", "updates"):
         assert cadence["pages"][page]["next_update"]
         for char in BANNED:
             assert char not in cadence["pages"][page]["next_update"]
