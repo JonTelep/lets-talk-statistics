@@ -35,8 +35,11 @@ jobs:
           FBI_API_KEY: ${{ secrets.FBI_API_KEY }}
         run: python -m scripts.fetch
 
+      - name: Refresh the energy snapshot
+        run: python -m scripts.fetch.energy_analytics
+
       - name: Check chart values against saved files
-        run: python -m pytest tests/test_data_integrity.py tests/test_copy.py
+        run: python -m pytest tests/test_data_integrity.py tests/test_copy.py tests/test_energy_analytics.py
 
       - name: Render chart images
         run: python scripts/render_charts.py

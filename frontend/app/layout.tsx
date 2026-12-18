@@ -20,7 +20,7 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ['400', '500', '600', '700'],
 });
 
-const description = 'Charts of official U.S. government statistics. Each figure links to the government table it came from.';
+const description = 'U.S. statistics from official and primary sources. Every number links to the source it came from.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://letstalkstatistics.com'),
@@ -84,7 +84,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" data-theme="dark" className={`${inter.variable} ${jetbrainsMono.variable}`}>
+    <html lang="en" data-theme="light" className={`${inter.variable} ${jetbrainsMono.variable}`}>
       <body className="font-sans flex min-h-screen flex-col antialiased">
         <ThemeProvider>
           <ShadeProvider>

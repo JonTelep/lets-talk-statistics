@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import ChartSection from '@/components/charts/ChartSection';
+import Freshness from '@/components/layout/Freshness';
 import ChartDatasets from '@/components/seo/ChartDatasets';
 import TodoList from '@/components/status/TodoList';
 import { chartsFor, site } from '@/lib/site';
@@ -24,9 +25,10 @@ export default function ImmigrationPage() {
   const charts = chartsFor('immigration');
   const items = site.todos.filter((item) => item.id === 'dhs' || item.id === 'cbp');
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+    <div className="page-wrap">
       <ChartDatasets charts={charts} />
       <h1>{title}</h1>
+      <Freshness page="immigration" />
       <p className="mt-4 max-w-3xl">
         {charts.length === 0
           ? 'No immigration count is shown on this page. The fetch records below are the reason.'

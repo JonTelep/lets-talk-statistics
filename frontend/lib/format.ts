@@ -26,6 +26,8 @@ const ADJUSTMENT_LABELS: Record<string, string> = {
   generation: 'Generation',
   share: 'Share',
   ratio: 'Ratio',
+  capacity: 'Nameplate capacity',
+  production: 'Production',
 };
 
 function shortName(name: string): string {

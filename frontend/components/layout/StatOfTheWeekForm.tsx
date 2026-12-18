@@ -55,7 +55,13 @@ function TurnstileField() {
   return <div ref={slot} className="mt-3" />;
 }
 
-export default function StatOfTheWeekForm() {
+export default function StatOfTheWeekForm({
+  idPrefix = 'footer',
+  placement = 'footer',
+}: {
+  idPrefix?: string;
+  placement?: string;
+}) {
   const [state, setState] = useState<'form' | 'sending' | 'done' | 'error'>('form');
   const [message, setMessage] = useState('');
 
@@ -96,24 +102,24 @@ export default function StatOfTheWeekForm() {
     <form action="/api/subscribe" method="post" onSubmit={onSubmit} className="max-w-xl">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
         <div className="grow">
-          <label htmlFor="stat-week-email" className="block text-sm text-surface-500">
+          <label htmlFor={`${idPrefix}-email`} className="block text-sm text-fg-muted">
             Email address
           </label>
           <input
-            id="stat-week-email"
+            id={`${idPrefix}-email`}
             name="email"
             type="email"
             required
             maxLength={254}
             autoComplete="email"
-            className="mt-2 w-full border border-border bg-transparent px-3 py-2 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-accent/40"
+            className="mt-2 w-full rounded-md border border-border bg-surface-900 px-3 py-2 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-accent"
           />
         </div>
-        <button type="submit" className="btn-secondary" disabled={state === 'sending'}>
+        <button type="submit" className="btn-primary" disabled={state === 'sending'}>
           {state === 'sending' ? 'Signing up' : 'Sign up'}
         </button>
       </div>
-      <input type="hidden" name="placement" value="footer" />
+      <input type="hidden" name="placement" value={placement} />
       <TurnstileField />
       <div className="absolute left-[-9999px] h-px w-px overflow-hidden" aria-hidden="true">
         <label>

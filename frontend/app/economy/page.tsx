@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import ChartSection from '@/components/charts/ChartSection';
+import Freshness from '@/components/layout/Freshness';
 import ChartDatasets from '@/components/seo/ChartDatasets';
 import { chartsFor } from '@/lib/site';
 
@@ -22,9 +23,10 @@ export const metadata: Metadata = {
 export default function EconomyPage() {
   const charts = chartsFor('economy');
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+    <div className="page-wrap">
       <ChartDatasets charts={charts} />
       <h1>{title}</h1>
+      <Freshness page="economy" />
       <p className="mt-4 max-w-3xl">
         Nominal and inflation-adjusted series are separate lines. The chart note states whether the adjustment is published by the source or calculated from CPI-U.
       </p>

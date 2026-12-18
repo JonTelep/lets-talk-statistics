@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Freshness from '@/components/layout/Freshness';
 import TodoList from '@/components/status/TodoList';
 import { site } from '@/lib/site';
 
@@ -15,8 +16,9 @@ export const metadata: Metadata = {
 export default function CrimePage() {
   const items = site.todos.filter((item) => item.id === 'fbi-ucr' || item.id.startsWith('fbi'));
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+    <div className="page-wrap">
       <h1>{title}</h1>
+      <Freshness page="crime" />
       <p className="mt-4 max-w-3xl">
         No crime rate is shown on this page. The fetch record below is the reason.
       </p>

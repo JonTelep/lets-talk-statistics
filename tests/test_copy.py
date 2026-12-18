@@ -10,7 +10,13 @@ BANNED = ("\u2013", "\u2014", "\u2015")
 
 
 def test_no_em_or_en_dashes_in_copy():
-    paths = [ROOT / "README.md", ROOT / "frontend" / "public" / "llms.txt", ROOT / "frontend" / "data" / "site.json"]
+    paths = [
+        ROOT / "README.md",
+        ROOT / "frontend" / "public" / "llms.txt",
+        ROOT / "frontend" / "data" / "site.json",
+        ROOT / "frontend" / "data" / "energy.json",
+        ROOT / "frontend" / "data" / "cadence.json",
+    ]
     paths += list((ROOT / "frontend" / "app").rglob("*"))
     paths += list((ROOT / "frontend" / "components").rglob("*"))
     paths += list((ROOT / "frontend" / "lib").rglob("*"))

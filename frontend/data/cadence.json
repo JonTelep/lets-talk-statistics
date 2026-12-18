@@ -1,0 +1,198 @@
+{
+  "pages": {
+    "prices": {
+      "title": "Prices and inflation",
+      "next_update": "monthly, with the BLS Consumer Price Index. Census new residential sales also update monthly."
+    },
+    "budget": {
+      "title": "Federal budget and debt",
+      "next_update": "each business day for Debt to the Penny. The Monthly Treasury Statement updates monthly. OMB Historical Tables update annually."
+    },
+    "economy": {
+      "title": "Economy and wages",
+      "next_update": "monthly, with the BLS Employment Situation. BEA gross domestic product updates quarterly. Census household income updates annually."
+    },
+    "energy": {
+      "title": "Energy",
+      "next_update": "monthly, after the EIA Monthly Energy Review and the EIA-860M inventory. The energy page uses the dates stored in the energy snapshot."
+    },
+    "immigration": {
+      "title": "Immigration",
+      "next_update": "monthly for CBP nationwide encounters. The DHS Yearbook updates annually."
+    },
+    "crime": {
+      "title": "Crime",
+      "next_update": "when an official FBI estimated-crimes file is fetched."
+    },
+    "sources": {
+      "title": "Sources",
+      "next_update": "when a source file is fetched again."
+    },
+    "updates": {
+      "title": "Updates",
+      "next_update": "on the schedule listed on this page."
+    }
+  },
+  "sources": {
+    "bls_cu_series": {
+      "page": "prices",
+      "use": "Identifies the CPI-U series used on the prices page.",
+      "cadence": "BLS updates the CPI time series files with the monthly Consumer Price Index release."
+    },
+    "bls_cuur0000sa0": {
+      "page": "prices",
+      "use": "CPI-U all items, U.S. city average, not seasonally adjusted.",
+      "cadence": "BLS releases the Consumer Price Index monthly."
+    },
+    "bls_cuur0000saf1": {
+      "page": "prices",
+      "use": "CPI-U food, U.S. city average, not seasonally adjusted. The chart uses the annual values.",
+      "cadence": "BLS releases the Consumer Price Index monthly."
+    },
+    "bls_cuur0000sah1": {
+      "page": "prices",
+      "use": "CPI-U shelter, U.S. city average, not seasonally adjusted. The chart uses the annual values.",
+      "cadence": "BLS releases the Consumer Price Index monthly."
+    },
+    "bls_cuur0000sa0e": {
+      "page": "prices",
+      "use": "CPI-U energy, U.S. city average, not seasonally adjusted. The chart uses the annual values.",
+      "cadence": "BLS releases the Consumer Price Index monthly."
+    },
+    "bls_cuur0000sam": {
+      "page": "prices",
+      "use": "CPI-U medical care, U.S. city average, not seasonally adjusted. The chart uses the annual values.",
+      "cadence": "BLS releases the Consumer Price Index monthly."
+    },
+    "bls_cuur0000sae1": {
+      "page": "prices",
+      "use": "CPI-U education, U.S. city average, not seasonally adjusted. The chart uses the annual values.",
+      "cadence": "BLS releases the Consumer Price Index monthly."
+    },
+    "census_new_home_prices": {
+      "page": "prices",
+      "use": "Median and average sales price of new privately owned houses sold. The chart uses the annual series.",
+      "cadence": "The Census Bureau releases new residential sales monthly."
+    },
+    "treasury_debt_to_penny": {
+      "page": "budget",
+      "use": "Total public debt outstanding. The chart uses a monthly point from the daily series.",
+      "cadence": "Treasury updates Debt to the Penny each business day."
+    },
+    "treasury_interest_expense": {
+      "page": "budget",
+      "use": "Interest expense on the debt outstanding.",
+      "cadence": "Treasury reports interest expense on the debt outstanding by month."
+    },
+    "treasury_mts_table_1": {
+      "page": "budget",
+      "use": "Monthly Treasury Statement Table 1, receipts, outlays, and the deficit.",
+      "cadence": "The Monthly Treasury Statement is released monthly."
+    },
+    "hist01z1": {
+      "page": "budget",
+      "use": "OMB Historical Table 1.1, receipts, outlays, and surplus or deficit, in millions of dollars.",
+      "cadence": "OMB updates Historical Tables annually with the budget."
+    },
+    "hist01z2": {
+      "page": "budget",
+      "use": "OMB Historical Table 1.2, receipts, outlays, and surplus or deficit as percentages of GDP.",
+      "cadence": "OMB updates Historical Tables annually with the budget."
+    },
+    "hist01z3": {
+      "page": "budget",
+      "use": "OMB Historical Table 1.3, receipts, outlays, and surplus or deficit in constant dollars.",
+      "cadence": "OMB updates Historical Tables annually with the budget."
+    },
+    "hist03z1": {
+      "page": "budget",
+      "use": "OMB Historical Table 3.1, outlays by superfunction and function.",
+      "cadence": "OMB updates Historical Tables annually with the budget."
+    },
+    "hist07z1": {
+      "page": "budget",
+      "use": "OMB Historical Table 7.1, federal debt at the end of the year.",
+      "cadence": "OMB updates Historical Tables annually with the budget."
+    },
+    "bls_ce_series": {
+      "page": "economy",
+      "use": "Identifies the average hourly earnings series.",
+      "cadence": "BLS updates the CES time series files with the monthly Employment Situation."
+    },
+    "bls_ce_data_05b_totalprivate_allemployeehoursandearnings": {
+      "page": "economy",
+      "use": "Average hourly earnings of all employees, total private. The chart uses the annual values.",
+      "cadence": "BLS releases the Employment Situation monthly."
+    },
+    "bls_ce_data_05c_totalprivate_productionemployeehoursandearnings": {
+      "page": "economy",
+      "use": "Average hourly earnings of production and nonsupervisory employees, total private. The chart uses the annual values.",
+      "cadence": "BLS releases the Employment Situation monthly."
+    },
+    "bls_ln_series": {
+      "page": "economy",
+      "use": "Identifies the unemployment rate series.",
+      "cadence": "BLS updates the labor force time series files with the monthly Employment Situation."
+    },
+    "bls_lns14000000": {
+      "page": "economy",
+      "use": "Unemployment rate, seasonally adjusted.",
+      "cadence": "BLS releases the Employment Situation monthly."
+    },
+    "bea_nipa_section1": {
+      "page": "economy",
+      "use": "Gross domestic product, NIPA Table 1.1.5 (current dollars) and Table 1.1.6 (chained dollars), annual.",
+      "cadence": "BEA updates gross domestic product quarterly, and the annual NIPA tables when it publishes the annual update."
+    },
+    "census_h05": {
+      "page": "economy",
+      "use": "Median household income, Historical Income Table H-5.",
+      "cadence": "The Census Bureau updates Historical Income Table H-5 annually."
+    },
+    "eia_total_bulk": {
+      "page": "energy",
+      "use": "Monthly Energy Review electricity net generation (Table 7.2a) and total primary energy production (Table 1.1).",
+      "cadence": "EIA releases the Monthly Energy Review monthly. A completed calendar year stays in the annual series until EIA revises it."
+    },
+    "eia_intl_bulk": {
+      "page": "energy",
+      "use": "Electricity net generation by country, annual, billion kilowatthours.",
+      "cadence": "EIA updates the international energy bulk file on its own schedule."
+    },
+    "worldbank_sp_pop_totl": {
+      "page": "energy",
+      "use": "Midyear population used to compute kilowatthours per person.",
+      "cadence": "The World Bank updates this population indicator annually."
+    },
+    "dhs_lpr_yearbook": {
+      "page": "immigration",
+      "use": "Persons obtaining lawful permanent resident status, Yearbook Table 1.",
+      "cadence": "The Office of Homeland Security Statistics updates the Yearbook annually."
+    },
+    "cbp_nationwide_encounters_fy26_aug_3": {
+      "page": "immigration",
+      "use": "CBP nationwide encounters, fiscal year 2026 through August.",
+      "cadence": "CBP updates nationwide encounters monthly."
+    },
+    "cbp_nationwide_encounters_fy25_1": {
+      "page": "immigration",
+      "use": "CBP nationwide encounters, fiscal year 2025.",
+      "cadence": "CBP updates nationwide encounters monthly. This file is a closed fiscal year."
+    },
+    "cbp_nationwide_encounters_fy23_fy24_1": {
+      "page": "immigration",
+      "use": "CBP nationwide encounters, fiscal years 2023 and 2024.",
+      "cadence": "CBP updates nationwide encounters monthly. This file is closed fiscal years."
+    },
+    "cbp_nationwide_encounters_fy16_fy22": {
+      "page": "immigration",
+      "use": "CBP nationwide encounters, fiscal years 2016 to 2022.",
+      "cadence": "CBP updates nationwide encounters monthly. This file is closed fiscal years."
+    },
+    "cbp_nationwide_encounters_fy05_fy15": {
+      "page": "immigration",
+      "use": "CBP nationwide encounters, fiscal years 2005 to 2015.",
+      "cadence": "CBP updates nationwide encounters monthly. This file is closed fiscal years."
+    }
+  }
+}

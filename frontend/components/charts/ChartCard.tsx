@@ -16,6 +16,7 @@ export default function ChartCard({
   presidentNote,
   sources,
   permalink = false,
+  catalogued = true,
 }: {
   chart: ChartSpec;
   series: Series[];
@@ -23,6 +24,7 @@ export default function ChartCard({
   presidentNote: string;
   sources: SourceRecord[];
   permalink?: boolean;
+  catalogued?: boolean;
 }) {
   const { enabled, toggle } = useShade();
   const [copied, setCopied] = useState(false);
@@ -68,7 +70,13 @@ export default function ChartCard({
 
       <div className="mt-4">
         {chart.type === 'stacked' ? (
-          <StackedShareChart series={series} shade={chart.shade} frequency={chart.frequency} terms={terms} />
+          <StackedShareChart
+            series={series}
+            shade={chart.shade}
+            frequency={chart.frequency}
+            terms={terms}
+            scale={chart.scale === 'absolute' ? 'absolute' : 'percent'}
+          />
         ) : (
           <TimeChart
             series={series}
@@ -83,8 +91,13 @@ export default function ChartCard({
       {showShade && <p className="mt-4 text-xs text-fg-muted">{presidentNote}</p>}
 
       <dl className="mt-4 space-y-3 text-sm">
-        {series.map((item) => {
+        {series.map((item, index) => {
           const itemSources = sourcesForSeries(item, sources);
+          const sourceKey = itemSources.map((source) => source.id).join('|');
+          const previousKey = index === 0
+            ? ''
+            : sourcesForSeries(series[index - 1], sources).map((source) => source.id).join('|');
+          const showSources = sourceKey !== previousKey;
           return (
             <div key={item.id} className="border-t border-border pt-3">
               <dt className="text-foreground">{lineLabel(item.name, item.units, series)}</dt>
@@ -93,9 +106,12 @@ export default function ChartCard({
                 {item.published_units ? ` Published units: ${item.published_units}.` : ''}
               </dd>
               {item.notes && <dd className="mt-1 text-fg-muted">{item.notes}</dd>}
-              {itemSources.map((source) => (
+              {showSources && itemSources.map((source) => (
                 <dd key={source.id} className="mt-1 text-fg-muted">
-                  Source: {source.publisher}, {source.title}. Retrieved {formatRetrieved(source.retrieved_at)}.
+                  Source: {source.publisher}, {source.title}.{' '}
+                  {source.vintage
+                    ? `Data vintage: ${source.vintage}. Retrieved ${formatRetrieved(source.retrieved_at)}.`
+                    : `Data vintage: retrieved ${formatRetrieved(source.retrieved_at)}.`}
                   {' '}
                   Series:{' '}
                   <a
@@ -113,19 +129,21 @@ export default function ChartCard({
         })}
       </dl>
 
-      <div className="mt-4 flex flex-wrap gap-2">
-        <button type="button" className="btn-secondary text-xs" onClick={copyLink}>
-          {copied ? 'Link copied' : 'Copy chart link'}
-        </button>
-        <a className="btn-secondary text-xs" href={`/charts/${chart.id}.png`} download={`${chart.id}.png`}>
-          Chart image
-        </a>
-        {!permalink && (
-          <Link className="btn-secondary text-xs" href={`/c/${chart.id}`}>
-            Permalink
-          </Link>
-        )}
-      </div>
+      {catalogued && (
+        <div className="mt-4 flex flex-wrap gap-2">
+          <button type="button" className="btn-secondary text-xs" onClick={copyLink}>
+            {copied ? 'Link copied' : 'Copy chart link'}
+          </button>
+          <a className="btn-secondary text-xs" href={`/charts/${chart.id}.png`} download={`${chart.id}.png`}>
+            Chart image
+          </a>
+          {!permalink && (
+            <Link className="btn-secondary text-xs" href={`/c/${chart.id}`}>
+              Permalink
+            </Link>
+          )}
+        </div>
+      )}
     </article>
   );
 }
