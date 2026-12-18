@@ -30,6 +30,11 @@ export default function ChartCard({
   const [copied, setCopied] = useState(false);
   const link = `https://letstalkstatistics.com/c/${chart.id}`;
   const showShade = chart.shade !== 'none';
+  const markerNote = presidentNote.startsWith('Background bands mark who was president.')
+    ? `Vertical rules mark the president in office.${presidentNote.slice('Background bands mark who was president.'.length)}`
+    : presidentNote;
+  const retrievedDates = sources.map((source) => formatRetrieved(source.retrieved_at)).filter(Boolean).sort();
+  const lastUpdated = retrievedDates.at(-1);
 
   const copyLink = async () => {
     try {
@@ -50,23 +55,10 @@ export default function ChartCard({
         </div>
         {showShade && (
           <button type="button" onClick={toggle} className="btn-secondary shrink-0 text-xs" aria-pressed={enabled}>
-            {enabled ? 'Hide president shading' : 'Show president shading'}
+            {enabled ? 'Hide president markers' : 'Show president markers'}
           </button>
         )}
       </div>
-
-      {showShade && enabled && (
-        <div className="mt-4 flex flex-wrap gap-4 text-xs text-fg-muted">
-          <span className="inline-flex items-center gap-2">
-            <span className="inline-block h-3 w-3 rounded-sm" style={{ background: 'rgba(37, 99, 235, 0.85)' }} />
-            Democratic
-          </span>
-          <span className="inline-flex items-center gap-2">
-            <span className="inline-block h-3 w-3 rounded-sm" style={{ background: 'rgba(220, 38, 38, 0.85)' }} />
-            Republican
-          </span>
-        </div>
-      )}
 
       <div className="mt-4">
         {chart.type === 'stacked' ? (
@@ -88,7 +80,7 @@ export default function ChartCard({
         )}
       </div>
 
-      {showShade && <p className="mt-4 text-xs text-fg-muted">{presidentNote}</p>}
+      {showShade && <p className="chart-meta">{markerNote}</p>}
 
       <dl className="mt-4 space-y-3 text-sm">
         {series.map((item, index) => {
@@ -105,9 +97,9 @@ export default function ChartCard({
                 Units: {item.units}. {adjustmentLabel(item.nominal_or_real)}. {item.adjustment}.
                 {item.published_units ? ` Published units: ${item.published_units}.` : ''}
               </dd>
-              {item.notes && <dd className="mt-1 text-fg-muted">{item.notes}</dd>}
+              {item.notes && <dd className="chart-meta">{item.notes}</dd>}
               {showSources && itemSources.map((source) => (
-                <dd key={source.id} className="mt-1 text-fg-muted">
+                <dd key={source.id} className="chart-meta">
                   Source: {source.publisher}, {source.title}.{' '}
                   {source.vintage
                     ? `Data vintage: ${source.vintage}. Retrieved ${formatRetrieved(source.retrieved_at)}.`
@@ -128,6 +120,8 @@ export default function ChartCard({
           );
         })}
       </dl>
+
+      {lastUpdated ? <p className="chart-meta">Last updated {lastUpdated}.</p> : null}
 
       {catalogued && (
         <div className="mt-4 flex flex-wrap gap-2">

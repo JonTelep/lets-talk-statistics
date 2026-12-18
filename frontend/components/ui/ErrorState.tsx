@@ -47,10 +47,10 @@ export function ErrorState({
 
   return (
     <div className={`flex flex-col items-center justify-center p-8 ${className}`}>
-      <div className={`inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-800 mb-4`}>
+      <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-[2px] bg-surface-100">
         <Icon className={`h-6 w-6 ${config.iconColor}`} />
       </div>
-      <h3 className="text-lg font-semibold text-foreground mb-1">{displayTitle}</h3>
+      <h3 className="mb-1 text-lg text-foreground">{displayTitle}</h3>
       <p className="text-surface-400 text-center max-w-sm mb-4">{displayMessage}</p>
       {showRetry && onRetry && (
         <button

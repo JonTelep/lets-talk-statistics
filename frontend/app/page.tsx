@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import LatestUpdate from '@/components/home/LatestUpdate';
+import SectionList from '@/components/home/SectionList';
 import StatOfTheWeekForm from '@/components/layout/StatOfTheWeekForm';
 
 const description = 'U.S. statistics from official and primary sources. Every number links to the source it came from.';
@@ -22,19 +23,6 @@ export const metadata: Metadata = {
   },
 };
 
-const AVAILABLE = [
-  { href: '/prices', name: 'Prices and inflation', text: 'CPI-U and the sales price of new houses.' },
-  { href: '/budget', name: 'Federal budget and debt', text: 'Treasury debt, the monthly statement, and OMB historical tables.' },
-  { href: '/economy', name: 'Economy and wages', text: 'Unemployment, hourly earnings, household income, and GDP.' },
-  { href: '/energy', name: 'Energy', text: 'Electricity generation, primary energy production, capacity, and planned generators.' },
-  { href: '/immigration', name: 'Immigration', text: 'Lawful permanent residents and CBP nationwide encounters.' },
-  { href: '/crime', name: 'Crime', text: 'No crime rate is shown until an official FBI file is fetched.' },
-  { href: '/sources', name: 'Sources', text: 'Every file, the publisher, what it is used for, and how often it updates.' },
-  { href: '/updates', name: 'Updates', text: 'What is planned, and when each dataset updates.' },
-];
-
-const PLANNED = ['Data centers', 'Custom AI chips and fabs', 'AI usage and benchmarks'];
-
 export default function HomePage() {
   const website = {
     '@context': 'https://schema.org',
@@ -47,33 +35,18 @@ export default function HomePage() {
   return (
     <div className="page-wrap">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }} />
-      <h1 className="max-w-3xl text-4xl font-normal tracking-tight sm:text-5xl">Let&apos;s Talk Statistics</h1>
+      <p className="kicker">Official sources</p>
+      <h1 className="mt-4 max-w-3xl text-[2.5rem] leading-[1.2] tracking-[-0.02em] sm:text-5xl">
+        Let&apos;s Talk Statistics
+      </h1>
       <p className="mt-6 max-w-2xl text-base sm:text-lg">
         U.S. statistics from official and primary sources. Every number on a data page links to the source it came from.
       </p>
 
-      <section className="mt-16 sm:mt-24">
-        <h2>Available now</h2>
-        <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {AVAILABLE.map((page) => (
-            <Link key={page.href} href={page.href} className="card card-hover p-6">
-              <h3 className="text-xl font-normal">{page.name}</h3>
-              <p className="mt-2 text-sm">{page.text}</p>
-            </Link>
-          ))}
-        </div>
-      </section>
+      <LatestUpdate />
+      <SectionList />
 
-      <section className="mt-16 sm:mt-24">
-        <h2>Being worked on</h2>
-        <ul className="mt-6 space-y-2 text-base">
-          {PLANNED.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="mt-16 border-t border-border pt-10 sm:mt-24">
+      <section className="section-gap border-t border-border pt-10">
         <h2>Stat of the week</h2>
         <p className="mt-3 max-w-xl text-sm">One official figure and the government source it comes from, once a week.</p>
         <div className="mt-6">

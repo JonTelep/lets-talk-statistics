@@ -151,7 +151,7 @@ export function YearOverYearComparison() {
           <div className="mb-6">
             <rc.ResponsiveContainer width="100%" height={300}>
               <rc.BarChart data={[...comparisons].reverse()} margin={{ top: 5, right: 30, left: 20, bottom: 5 }}>
-                <rc.CartesianGrid {...gridStyle} />
+                <rc.CartesianGrid {...gridStyle} vertical={false} />
                 <rc.XAxis dataKey="year" {...axisStyle} />
                 <rc.YAxis {...axisStyle} tickFormatter={(v: number) => `${v.toFixed(1)}%`} />
                 <rc.Tooltip
@@ -164,11 +164,11 @@ export function YearOverYearComparison() {
                   }}
                   labelFormatter={(year: number) => `Year ${year}`}
                 />
-                <rc.Bar dataKey="percentChange" radius={[4, 4, 0, 0]}>
-                  {comparisons.map((entry, index) => (
-                    <rc.Cell 
-                      key={`cell-${index}`} 
-                      fill={entry.percentChange > 0 ? '#ef4444' : '#10b981'} 
+                <rc.Bar dataKey="percentChange" radius={[2, 2, 0, 0]} isAnimationActive={false}>
+                  {comparisons.map((_entry, index) => (
+                    <rc.Cell
+                      key={`cell-${index}`}
+                      fill="var(--series-1)"
                     />
                   ))}
                 </rc.Bar>

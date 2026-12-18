@@ -38,13 +38,14 @@ export default function UpdatesPage() {
 
   return (
     <div className="page-wrap">
-      <h1>{title}</h1>
+      <p className="kicker">Release cadence</p>
+      <h1 className="mt-4">{title}</h1>
       <Freshness page="updates" />
       <p className="mt-4 max-w-3xl">
         Cadence is the publisher&apos;s release schedule. A date is shown only when the publisher listed the next release in the file we fetched.
       </p>
 
-      <section className="mt-16 sm:mt-24">
+      <section className="section-gap">
         <h2>Datasets on the site</h2>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[680px] text-left text-sm">
@@ -82,7 +83,7 @@ export default function UpdatesPage() {
         </p>
       </section>
 
-      <section className="mt-16 sm:mt-24">
+      <section className="section-gap">
         <h2>Planned</h2>
         <div className="mt-4 space-y-4">
           {PLANNED.map((item) => (

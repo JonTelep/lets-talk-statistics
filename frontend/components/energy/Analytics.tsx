@@ -203,7 +203,7 @@ export default function EnergyAnalytics() {
   const partial = new Set(inventory.partial_years);
 
   return (
-    <div className="mt-16 space-y-16 sm:mt-24 sm:space-y-24">
+    <div className="section-gap space-y-12 sm:space-y-20">
       <section>
         <h2>Electricity net generation, {latest}</h2>
         <p className="mt-4 max-w-3xl text-sm">

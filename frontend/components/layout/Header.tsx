@@ -21,11 +21,11 @@ export default function Header() {
   const { theme, toggleTheme } = useTheme();
 
   return (
-    <header className="bg-surface/80 backdrop-blur-md border-b border-border sticky top-0 z-50">
+    <header className="sticky top-0 z-50 border-b border-border bg-surface">
       <nav className="shell" aria-label="Top">
         <div className="flex w-full items-center justify-between h-16">
           <Link href="/" className="flex items-center gap-2 group">
-            <span className="text-lg font-semibold tracking-tight" style={{ color: 'var(--text-primary)' }}>
+            <span className="font-serif text-lg tracking-[-0.02em] text-foreground">
               Let&apos;s Talk Statistics
             </span>
           </Link>
@@ -36,14 +36,14 @@ export default function Header() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="px-2.5 py-2 text-sm text-fg-secondary hover:text-foreground"
+                className="px-2.5 py-2 font-sans text-sm text-fg-secondary hover:text-foreground"
               >
                 {link.name}
               </Link>
             ))}
             <button
               onClick={toggleTheme}
-              className="ml-2 p-2 rounded-full text-fg-secondary hover:text-foreground"
+              className="ml-2 p-2 text-fg-secondary hover:text-foreground"
               aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
             >
               {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}

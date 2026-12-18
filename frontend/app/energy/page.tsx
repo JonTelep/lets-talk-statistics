@@ -72,7 +72,8 @@ export default function EnergyPage() {
   return (
     <div className="page-wrap">
       <ChartDatasets charts={charts.filter((chart) => chart.id === 'electricity-generation-usa')} />
-      <h1>{title}</h1>
+      <p className="kicker">Generation and capacity</p>
+      <h1 className="mt-4">{title}</h1>
       <Freshness page="energy" />
       <p className="mt-4 max-w-3xl">
         U.S. electricity net generation and primary energy production from the EIA Monthly Energy Review.
@@ -82,7 +83,7 @@ export default function EnergyPage() {
 
       <EnergyAnalytics />
 
-      <section className="mt-16 sm:mt-24">
+      <section className="section-gap">
         <h2>Electricity generation by country</h2>
         <p className="mt-4 max-w-3xl">
           Generation is EIA international net generation. Kilowatthours per person use that generation and World Bank
@@ -98,7 +99,7 @@ export default function EnergyPage() {
         </div>
       </section>
 
-      <section className="mt-16 sm:mt-24">
+      <section className="section-gap">
         <h2>Sources for the country charts</h2>
         <ul className="mt-4 space-y-3 text-sm">
           {cited.map((source) => (

@@ -1,28 +1,22 @@
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <div className="px-4 sm:px-6 lg:px-8 pt-24 pb-20">
-      <div className="mx-auto max-w-4xl text-center">
-        <h1 className="text-5xl sm:text-6xl font-semibold tracking-tight text-foreground mb-6">
-          Government data,
-          <br />
-          <span className="text-surface-400">without the spin.</span>
-        </h1>
-        <p className="mx-auto max-w-2xl text-lg text-surface-500 mb-10">
-          No opinions. No narratives. Just objective data from the Treasury, BLS, Census Bureau,
-          and FEC. Explore the numbers and draw your own conclusions.
-        </p>
-        <div className="flex justify-center gap-4">
-          <Link href="/debt" className="btn-primary">
-            Start Exploring
-            <ArrowRight className="ml-2 h-4 w-4" />
-          </Link>
-          <Link href="/about" className="btn-secondary">
-            Learn More
-          </Link>
-        </div>
+    <div className="page-wrap">
+      <p className="kicker">Official sources</p>
+      <h1 className="mt-4 max-w-3xl text-[2.5rem] leading-[1.2] tracking-[-0.02em] sm:text-5xl">
+        Let&apos;s Talk Statistics
+      </h1>
+      <p className="mt-6 max-w-2xl text-base sm:text-lg">
+        U.S. statistics from official and primary sources. Every number on a data page links to the source it came from.
+      </p>
+      <div className="mt-8 flex gap-3">
+        <Link href="/energy" className="btn-primary">
+          Energy
+        </Link>
+        <Link href="/sources" className="btn-secondary">
+          Sources
+        </Link>
       </div>
     </div>
   );

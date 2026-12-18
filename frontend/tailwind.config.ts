@@ -45,24 +45,42 @@ const config: Config = {
           'system-ui',
           'sans-serif',
         ],
+        serif: [
+          'var(--font-serif)',
+          'Source Serif 4',
+          'Georgia',
+          'serif',
+        ],
         mono: [
           'var(--font-mono)',
           'ui-monospace',
           'monospace',
         ],
       },
+      borderRadius: {
+        sm: '2px',
+        DEFAULT: '2px',
+        md: '2px',
+        lg: '2px',
+      },
+      boxShadow: {
+        none: 'none',
+      },
+      maxWidth: {
+        page: '1200px',
+      },
       animation: {
-        shimmer: 'shimmer 1.5s ease-in-out infinite',
-        'fade-in': 'fade-in 0.4s ease-out',
+        'fade-in': 'fade-in 300ms ease-out forwards',
+        'bar-rise': 'bar-rise 600ms cubic-bezier(0.22, 1, 0.36, 1) forwards',
       },
       keyframes: {
-        shimmer: {
-          '0%': { backgroundPosition: '200% 0' },
-          '100%': { backgroundPosition: '-200% 0' },
-        },
         'fade-in': {
-          '0%': { opacity: '0', transform: 'translateY(8px)' },
+          '0%': { opacity: '0', transform: 'translateY(6px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        'bar-rise': {
+          '0%': { transform: 'scaleY(0)' },
+          '100%': { transform: 'scaleY(1)' },
         },
       },
     },
