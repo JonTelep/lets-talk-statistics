@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: monthly-data-refresh
@@ -44,9 +43,7 @@ jobs:
       - name: Render chart images
         run: python scripts/render_charts.py
 
-      - name: Open a pull request
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Push the refresh branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -58,9 +55,8 @@ jobs:
             exit 0
           fi
           git commit -m "Refresh official statistics"
-          git push --force-with-lease -u origin "$branch"
-          if gh pr view "$branch" >/dev/null 2>&1; then
-            echo "Updated the open data refresh pull request."
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            git push --force-with-lease -u origin "$branch"
           else
-            gh pr create --base main --head "$branch" --title "Monthly data refresh" --body "Refreshes the saved government files, chart JSON, and chart images. The integrity tests passed in this workflow."
+            git push -u origin "$branch"
           fi

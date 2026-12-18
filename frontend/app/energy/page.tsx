@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import ChartSection from '@/components/charts/ChartSection';
 import CountryEnergy from '@/components/energy/CountryEnergy';
 import EnergyAnalytics from '@/components/energy/Analytics';
 import Freshness from '@/components/layout/Freshness';
@@ -28,7 +27,6 @@ const SOURCE_IDS = ['eia_total_bulk', 'eia_intl_bulk', 'worldbank_sp_pop_totl'];
 
 export default function EnergyPage() {
   const charts = chartsFor('energy');
-  const shareCharts = charts.filter((chart) => chart.id === 'us-electricity-generation-shares');
   const byCode = new Map<
     string,
     {
@@ -73,7 +71,7 @@ export default function EnergyPage() {
 
   return (
     <div className="page-wrap">
-      <ChartDatasets charts={shareCharts} />
+      <ChartDatasets charts={charts.filter((chart) => chart.id === 'electricity-generation-usa')} />
       <h1>{title}</h1>
       <Freshness page="energy" />
       <p className="mt-4 max-w-3xl">
@@ -83,13 +81,6 @@ export default function EnergyPage() {
       </p>
 
       <EnergyAnalytics />
-
-      <section className="mt-16 sm:mt-24">
-        <h2>Share of net generation</h2>
-        <div className="mt-8">
-          <ChartSection charts={shareCharts} />
-        </div>
-      </section>
 
       <section className="mt-16 sm:mt-24">
         <h2>Electricity generation by country</h2>

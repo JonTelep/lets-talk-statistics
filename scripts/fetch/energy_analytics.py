@@ -19,7 +19,9 @@ from pathlib import Path
 import openpyxl
 
 from .common import RAW, download, rel, sha256_bytes, sha256_file, utc_now, write_bytes, write_json
-from .energy import US_LEVELS, _index_total, _us_series
+GEN_PAGE = "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T07.02A"
+PROD_PAGE = "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T01.01"
+SMALL_PAGE = "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T10.06"
 
 EIA = "U.S. Energy Information Administration"
 ROOT = Path(__file__).resolve().parents[2]
@@ -30,19 +32,21 @@ EIA860_DIR = RAW / "eia"
 EIA860_PAGE = "https://www.eia.gov/electricity/data/eia860m/"
 MER_HOME = "https://www.eia.gov/totalenergy/data/monthly/"
 TOTAL_URL = "https://www.eia.gov/opendata/bulk/TOTAL.zip"
-GEN_PAGE = "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T07.02A"
-PROD_PAGE = "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T01.01"
 PROD_ID = "TOTAL.TEPRBUS.A"
+TOTAL_ID = "TOTAL.ELETPUS.A"
+SMALL_ID = "TOTAL.SOT7PUS.A"
 
-LEVEL_IDS = (
-    ("eia_us_gen_coal", "Coal"),
-    ("eia_us_gen_natural_gas", "Natural gas"),
-    ("eia_us_gen_nuclear", "Nuclear"),
-    ("eia_us_gen_hydro", "Conventional hydroelectric"),
-    ("eia_us_gen_wind", "Wind"),
-    ("eia_us_gen_solar", "Solar"),
-    ("eia_us_gen_petroleum", "Petroleum"),
-    ("eia_us_gen_other", "Other"),
+# Published rows in Monthly Energy Review Table 7.2a. Solar is the utility-scale
+# line (TOTAL.SOETPUS), which is inside the published total. Small-scale solar
+# is Table 10.6 and is not part of this list.
+TABLE_72A = (
+    ("eia_us_gen_coal", "Coal", "TOTAL.CLETPUS.A", "Electricity Net Generation From Coal, All Sectors"),
+    ("eia_us_gen_natural_gas", "Natural gas", "TOTAL.NGETPUS.A", "Electricity Net Generation From Natural Gas, All Sectors"),
+    ("eia_us_gen_nuclear", "Nuclear", "TOTAL.NUETPUS.A", "Electricity Net Generation From Nuclear Electric Power, All Sectors"),
+    ("eia_us_gen_hydro", "Conventional hydroelectric", "TOTAL.HVETPUS.A", "Electricity Net Generation From Conventional Hydroelectric Power, All Sectors"),
+    ("eia_us_gen_wind", "Wind", "TOTAL.WYETPUS.A", "Electricity Net Generation From Wind, All Sectors"),
+    ("eia_us_gen_solar", "Solar", "TOTAL.SOETPUS.A", "Electricity Net Generation From Solar, All Sectors"),
+    ("eia_us_gen_petroleum", "Petroleum", "TOTAL.PAETPUS.A", "Electricity Net Generation From Petroleum, All Sectors"),
 )
 
 BANNED = ("\u2013", "\u2014", "\u2015")
@@ -407,36 +411,90 @@ def _parse_inventory(payload: bytes) -> dict:
     }
 
 
-def _points(series: dict) -> list[dict]:
-    return [{"date": point["date"], "value": point["value"]} for point in series["points"]]
+def _annual_points(obj: dict) -> list[dict]:
+    if obj.get("units") != "Million Kilowatthours":
+        raise RuntimeError(f"{obj.get('series_id')} units were {obj.get('units')}")
+    if obj.get("f") != "A":
+        raise RuntimeError(f"{obj.get('series_id')} is not annual")
+    points = []
+    for year, value in obj.get("data") or []:
+        if isinstance(value, bool) or value is None or isinstance(value, str):
+            continue
+        token = str(value) if isinstance(value, int) else format(value, "f")
+        points.append({"date": str(year), "value": token})
+    points.sort(key=lambda point: point["date"])
+    if not points:
+        raise RuntimeError(f"{obj.get('series_id')} has no numbers")
+    return points
 
 
-def _by_year(series: dict) -> dict[str, Decimal]:
-    return {point["date"]: Decimal(point["value"]) for point in series["points"]}
+def _value_map(points: list[dict]) -> dict[str, Decimal]:
+    return {point["date"]: Decimal(point["value"]) for point in points}
 
 
-def _generation_block(series_list: list[dict]) -> dict:
-    by_id = {item["id"]: item for item in series_list}
-    total = _by_year(by_id["eia_us_gen_total"])
+def _twh_points(values: dict[str, Decimal]) -> list[dict]:
+    return [{"date": year, "value": _q(values[year] / Decimal(1000), "0.001")} for year in sorted(values)]
+
+
+def _generation_block(series: dict[str, dict]) -> dict:
+    total_points = _annual_points(series[TOTAL_ID])
+    total = _value_map(total_points)
+    published = []
+    for series_id, label, eia_id, official_name in TABLE_72A:
+        obj = series[eia_id]
+        if official_name not in str(obj.get("name")):
+            raise RuntimeError(f"{eia_id} name was {obj.get('name')}")
+        points = _annual_points(obj)
+        values = _value_map(points)
+        published.append((series_id, label, eia_id, points, values))
+
     levels = []
-    for series_id, label in LEVEL_IDS:
-        values = _by_year(by_id[series_id])
+    for series_id, label, eia_id, points, values in published:
         share = []
-        twh = []
         for year in sorted(values):
-            twh.append({"date": year, "value": _q(values[year] / Decimal(1000), "0.001")})
             if year in total and total[year] != 0:
                 share.append({"date": year, "value": _q(values[year] / total[year] * Decimal(100), "0.001")})
         levels.append(
             {
                 "id": series_id,
                 "name": label,
-                "million_kwh": _points(by_id[series_id]),
-                "twh": twh,
+                "series_id": eia_id,
+                "table": "7.2a",
+                "published": True,
+                "million_kwh": points,
+                "twh": _twh_points(values),
                 "share_percent": share,
             }
         )
-    total_twh = [{"date": year, "value": _q(total[year] / Decimal(1000), "0.001")} for year in sorted(total)]
+
+    other_points = []
+    other_values: dict[str, Decimal] = {}
+    for year in sorted(total):
+        named = Decimal(0)
+        for _series_id, _label, _eia_id, _points, values in published:
+            if year in values:
+                named += values[year]
+        other = total[year] - named
+        other_values[year] = other
+        other_points.append({"date": year, "value": _q(other, "0.001")})
+    other_share = [
+        {"date": year, "value": _q(other_values[year] / total[year] * Decimal(100), "0.001")}
+        for year in sorted(other_values)
+        if total[year] != 0
+    ]
+    levels.append(
+        {
+            "id": "eia_us_gen_other",
+            "name": "Other",
+            "series_id": "",
+            "table": "7.2a",
+            "published": False,
+            "million_kwh": other_points,
+            "twh": _twh_points(other_values),
+            "share_percent": other_share,
+        }
+    )
+
     yoy = []
     years = sorted(total)
     for previous, year in zip(years, years[1:]):
@@ -451,14 +509,31 @@ def _generation_block(series_list: list[dict]) -> dict:
                 "percent": _q(percent, "0.001") if percent is not None else "",
             }
         )
-    latest = years[-1]
+
+    small_obj = series[SMALL_ID]
+    if "Small-Scale Solar Photovoltaic Generation" not in str(small_obj.get("name")):
+        raise RuntimeError(f"{SMALL_ID} name was {small_obj.get('name')}")
+    small_points = _annual_points(small_obj)
     return {
-        "latest_year": latest,
+        "table": "7.2a",
+        "table_url": GEN_PAGE,
+        "total_series_id": TOTAL_ID,
+        "latest_year": years[-1],
         "first_year": years[0],
-        "total_million_kwh": _points(by_id["eia_us_gen_total"]),
-        "total_twh": total_twh,
+        "total_million_kwh": total_points,
+        "total_twh": _twh_points(total),
         "sources": levels,
         "yoy": yoy,
+        "small_scale_solar": {
+            "series_id": SMALL_ID,
+            "name": "Small-scale solar photovoltaic generation",
+            "table": "10.6",
+            "table_url": SMALL_PAGE,
+            "published": True,
+            "included_in_total": False,
+            "million_kwh": small_points,
+            "twh": _twh_points(_value_map(small_points)),
+        },
     }
 
 
@@ -486,30 +561,32 @@ def _production_block(objects: dict[str, dict]) -> dict:
 
 
 def _generation_from_zip(path: Path) -> tuple[dict, dict]:
-    payload = path.read_bytes()
-    objects = _index_total(payload)
-    # Table 1.1 is in the same file and is not part of _index_total.
     import json
     import zipfile
 
-    wanted = PROD_ID
-    found = None
+    wanted = {eia_id for _sid, _label, eia_id, _name in TABLE_72A}
+    wanted.update({TOTAL_ID, SMALL_ID, PROD_ID})
+    found: dict[str, dict] = {}
+    payload = path.read_bytes()
     with zipfile.ZipFile(io.BytesIO(payload)) as archive:
         name = next(item for item in archive.namelist() if item.endswith("TOTAL.txt"))
         with archive.open(name) as handle:
             for raw in handle:
                 line = raw.decode("utf-8")
-                if wanted not in line:
+                if not line.startswith("{") or "TOTAL." not in line:
+                    continue
+                if not any(series_id in line for series_id in wanted):
                     continue
                 obj = json.loads(line, parse_float=Decimal)
-                if obj.get("series_id") == wanted:
-                    found = obj
+                series_id = obj.get("series_id")
+                if series_id in wanted:
+                    found[series_id] = obj
+                if wanted <= set(found):
                     break
-    if found is None:
-        raise RuntimeError(f"Monthly Energy Review bulk file is missing {wanted}")
-    objects[wanted] = found
-    series = _us_series({key: objects[key] for key in {row[2] for row in US_LEVELS}})
-    return _generation_block(series), _production_block(objects)
+    missing = sorted(wanted - set(found))
+    if missing:
+        raise RuntimeError("Monthly Energy Review bulk file is missing " + ", ".join(missing))
+    return _generation_block(found), _production_block(found)
 
 
 def _series_signature(path: Path) -> dict[str, dict[str, str]]:
@@ -536,6 +613,7 @@ def build_snapshot(
     total_checked_sha256: str,
     total_checked_at: str,
     series_match_committed_zip: bool,
+    skipped_newer_files: list[dict] | None = None,
 ) -> dict:
     fetched_at = utc_now()
     generation, production = _generation_from_zip(total_path)
@@ -560,6 +638,7 @@ def build_snapshot(
                 "url": TOTAL_URL,
                 "page_url": MER_HOME,
                 "generation_url": GEN_PAGE,
+                "small_scale_url": SMALL_PAGE,
                 "production_url": PROD_PAGE,
                 "release": mer_release,
                 "release_date": mer_release_date,
@@ -584,6 +663,7 @@ def build_snapshot(
                 "sha256": eia860_sha,
                 "retrieved_at": fetched_at,
                 "inventory_as_of": inventory["inventory_as_of"],
+                "skipped_newer_files": skipped_newer_files or [],
             },
         ],
         "generation": generation,
@@ -597,20 +677,21 @@ def build_snapshot(
     return document
 
 
-def _download_860m(html: str) -> tuple[str, bytes]:
-    errors = []
+def _download_860m(html: str) -> tuple[str, bytes, list[dict]]:
+    skipped = []
     for url in _xlsx_urls(html):
         payload = download(url, timeout=300)
         if _is_workbook(payload):
-            return url, payload
-        errors.append(f"{url} ({len(payload)} bytes)")
-    raise RuntimeError("No EIA-860M xlsx was a workbook. Tried " + "; ".join(errors[:6]))
+            return url, payload, skipped
+        skipped.append({"url": url, "bytes": len(payload)})
+    tried = ", ".join(item["url"] for item in skipped[:6])
+    raise RuntimeError("No EIA-860M xlsx was a workbook. Tried " + tried)
 
 
 def fetch() -> dict:
     eia_html = download(EIA860_PAGE, timeout=120).decode("utf-8", "replace")
     mer_html = download(MER_HOME, timeout=120).decode("utf-8", "replace")
-    eia860_url, eia860_payload = _download_860m(eia_html)
+    eia860_url, eia860_payload, skipped_newer_files = _download_860m(eia_html)
     filename = eia860_url.rstrip("/").split("/")[-1]
     eia860_path = EIA860_DIR / filename
     write_bytes(eia860_path, eia860_payload)
@@ -647,6 +728,7 @@ def fetch() -> dict:
         total_checked_sha256=remote_sha,
         total_checked_at=checked_at,
         series_match_committed_zip=match and total_path == TOTAL_PATH,
+        skipped_newer_files=skipped_newer_files,
     )
     write_json(ENERGY_JSON, document)
     inventory = document["inventory"]
@@ -686,6 +768,7 @@ def rebuild() -> dict:
         total_checked_sha256=mer["checked_sha256"],
         total_checked_at=mer["checked_at"],
         series_match_committed_zip=bool(mer["series_match_committed_zip"]),
+        skipped_newer_files=eia.get("skipped_newer_files") or [],
     )
     if total_path == TOTAL_PATH:
         document["sources"][0]["retrieved_at"] = mer["retrieved_at"]

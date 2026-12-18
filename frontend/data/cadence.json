@@ -151,7 +151,7 @@
     },
     "eia_total_bulk": {
       "page": "energy",
-      "use": "Monthly Energy Review electricity net generation (Table 7.2a) and total primary energy production (Table 1.1).",
+      "use": "Monthly Energy Review Table 7.2a net generation, Table 10.6 small-scale solar photovoltaic generation, and Table 1.1 total primary energy production.",
       "cadence": "EIA releases the Monthly Energy Review monthly. A completed calendar year stays in the annual series until EIA revises it."
     },
     "eia_intl_bulk": {

@@ -94,9 +94,10 @@ function ChartBlock({ chart, series, sources }: { chart: ChartSpec; series: Seri
 
 export default function EnergyAnalytics() {
   const generationUrl = mer && 'generation_url' in mer ? mer.generation_url : undefined;
+  const smallScaleUrl = mer && 'small_scale_url' in mer ? mer.small_scale_url : undefined;
   const productionUrl = mer && 'production_url' in mer ? mer.production_url : undefined;
   const inventoryPage = inventorySource && 'page_url' in inventorySource ? inventorySource.page_url : undefined;
-  if (!mer || !inventorySource || !generationUrl || !productionUrl || !inventoryPage) return null;
+  if (!mer || !inventorySource || !generationUrl || !smallScaleUrl || !productionUrl || !inventoryPage) return null;
   const generation = energy.generation;
   const production = energy.production;
   const inventory = energy.inventory;
@@ -132,10 +133,13 @@ export default function EnergyAnalytics() {
     inventorySource.sha256,
   );
   const checked = (mer.checked_at ?? mer.retrieved_at).slice(0, 10);
+  const skippedNewer = 'skipped_newer_files' in inventorySource ? inventorySource.skipped_newer_files ?? [] : [];
   const generationNote =
-    'Annual. Solar is TOTAL.SOTEPUS. The total is TOTAL.ELETPUS plus TOTAL.SOTEPUS minus TOTAL.SOETPUS. Other is that total minus coal, natural gas, nuclear, conventional hydroelectric, wind, solar, and petroleum. Terawatthours equal million kilowatthours divided by 1,000, rounded half up to 3 decimals.';
+    'Monthly Energy Review Table 7.2a, published annual values. Solar is TOTAL.SOETPUS, Electricity Net Generation From Solar, All Sectors. The total is TOTAL.ELETPUS. Small-scale solar is not included. Other is computed: the published total minus coal, natural gas, nuclear, conventional hydroelectric, wind, solar, and petroleum in years those series publish a number. Terawatthours equal million kilowatthours divided by 1,000, rounded half up to 3 decimals.';
   const yoyNote =
-    'Computed from the total net generation series. Not a series EIA publishes. Absolute change is this year minus the prior year. Percent is that change divided by the prior year, times 100. Rounded half up to 3 decimals.';
+    'Computed from the Table 7.2a published total, TOTAL.ELETPUS. Not a series EIA publishes. Absolute change is this year minus the prior year. Percent is that change divided by the prior year, times 100. Rounded half up to 3 decimals.';
+  const shareNote =
+    'Computed from Table 7.2a. Each published source divided by the published total, times 100. Other uses the computed remainder. Rounded half up to 3 decimals.';
   const levelSeries = generation.sources.map((item) =>
     lineSeries(item.id, item.name, 'Terawatthours', item.twh, generationSource.id, ''),
   );
@@ -211,14 +215,14 @@ export default function EnergyAnalytics() {
               <tr>
                 <th className="py-2 pr-4 font-medium">Source</th>
                 <th className="py-2 pr-4 text-right font-medium">Million kilowatthours</th>
-                <th className="py-2 pr-4 text-right font-medium">Terawatthours</th>
-                <th className="py-2 text-right font-medium">Percent</th>
+                <th className="py-2 pr-4 text-right font-medium">Terawatthours, computed</th>
+                <th className="py-2 text-right font-medium">Percent, computed</th>
               </tr>
             </thead>
             <tbody>
               {generation.sources.map((item) => (
                 <tr key={item.id} className="border-t border-border">
-                  <td className="py-3 pr-4">{item.name}</td>
+                  <td className="py-3 pr-4">{item.published ? item.name : `${item.name}, computed`}</td>
                   <td className="py-3 pr-4 text-right font-mono">{formatExact(at(item.million_kwh, latest))}</td>
                   <td className="py-3 pr-4 text-right font-mono">{formatExact(at(item.twh, latest))}</td>
                   <td className="py-3 text-right font-mono">{formatExact(at(item.share_percent, latest))}</td>
@@ -234,7 +238,7 @@ export default function EnergyAnalytics() {
           </table>
         </div>
         <SourceNote href={generationUrl}>
-          {`Source: U.S. Energy Information Administration, Monthly Energy Review Table 7.2a. Data vintage: ${merVintage}. Retrieved ${merRetrieved.slice(0, 10)}. Checked ${checked} against the bulk file then online. These annual series were unchanged.`}
+          {`Source: U.S. Energy Information Administration, Monthly Energy Review Table 7.2a. Coal, natural gas, nuclear, conventional hydroelectric, wind, solar, petroleum, and the total are the published series. Other, terawatthours, and percent are computed from those series. Data vintage: ${merVintage}. Retrieved ${merRetrieved.slice(0, 10)}. Checked ${checked} against the bulk file then online. These annual series were unchanged.`}
         </SourceNote>
         <ChartBlock
           chart={{
@@ -264,6 +268,74 @@ export default function EnergyAnalytics() {
           }}
           series={totalSeries}
           sources={[generationSource]}
+        />
+        <ChartBlock
+          chart={{
+            id: 'us-generation-shares-72a',
+            title: 'Share of Table 7.2a net generation',
+            page: 'energy',
+            frequency: 'annual',
+            shade: 'calendar',
+            type: 'stacked',
+            scale: 'percent',
+            series: generation.sources.map((item) => `${item.id}-share`),
+            notes: shareNote,
+          }}
+          series={generation.sources.map((item) =>
+            lineSeries(
+              `${item.id}-share`,
+              item.published ? item.name : 'Other, computed',
+              'Percent',
+              item.share_percent,
+              generationSource.id,
+              '',
+            ),
+          )}
+          sources={[generationSource]}
+        />
+      </section>
+
+      <section>
+        <h2>Small-scale solar photovoltaic generation</h2>
+        <p className="mt-4 max-w-3xl text-sm">
+          Published in Monthly Energy Review Table 10.6. This series is not included in the Table 7.2a total above.
+          {` ${generation.small_scale_solar.million_kwh[generation.small_scale_solar.million_kwh.length - 1].date}: ${formatExact(generation.small_scale_solar.million_kwh[generation.small_scale_solar.million_kwh.length - 1].value)} million kilowatthours.`}
+        </p>
+        <SourceNote href={smallScaleUrl}>
+          {`Source: U.S. Energy Information Administration, Monthly Energy Review Table 10.6, ${generation.small_scale_solar.series_id}. Data vintage: ${merVintage}. Retrieved ${merRetrieved.slice(0, 10)}.`}
+        </SourceNote>
+        <ChartBlock
+          chart={{
+            id: 'us-small-scale-solar',
+            title: 'Small-scale solar photovoltaic generation',
+            page: 'energy',
+            frequency: 'annual',
+            shade: 'calendar',
+            type: 'line',
+            series: ['eia_us_small_scale_solar'],
+            notes: 'TOTAL.SOT7PUS, Small-Scale Solar Photovoltaic Generation, Total (All Sectors). Table 10.6. Million kilowatthours. Not included in Table 7.2a.',
+          }}
+          series={[
+            lineSeries(
+              'eia_us_small_scale_solar',
+              generation.small_scale_solar.name,
+              'Million kilowatthours',
+              generation.small_scale_solar.million_kwh,
+              'eia_mer_small_scale',
+              '',
+            ),
+          ]}
+          sources={[
+            sourceRecord(
+              'eia_mer_small_scale',
+              'Monthly Energy Review, Table 10.6, small-scale solar photovoltaic generation',
+              mer.url,
+              smallScaleUrl,
+              merVintage,
+              merRetrieved,
+              mer.sha256,
+            ),
+          ]}
         />
       </section>
 
@@ -376,6 +448,9 @@ export default function EnergyAnalytics() {
           Generators that have retired are not on this sheet.
           {` ${inventory.inventory_year} is partial because the inventory is as of ${inventory.inventory_as_of}.`}
           {` Rows skipped for a missing nameplate or operating year: ${inventory.skipped_operating_rows}.`}
+          {skippedNewer.length > 0
+            ? ` EIA lists later monthly workbook links. Checked downloads that were not spreadsheets: ${skippedNewer.map((item) => item.url.split('/').pop()).join(', ')}. This page uses the ${inventorySource.release} workbook, the latest file that is a spreadsheet.`
+            : ''}
         </p>
         <CapacityTable
           rows={inventory.capacity_added.from_2001}

@@ -36,6 +36,9 @@ def test_snapshot_has_vintage_and_no_banned_dashes():
     assert mer["series_match_committed_zip"] is True
     assert eia["release"] == "October 2026"
     assert eia["release_date"] == "November 24, 2026"
+    skipped_urls = " ".join(item["url"] for item in eia["skipped_newer_files"])
+    assert "november_generator2026.xlsx" in skipped_urls
+    assert "december_generator2026.xlsx" in skipped_urls
     assert (ROOT / mer["path"]).is_file()
     assert (ROOT / eia["path"]).is_file()
 
@@ -46,13 +49,27 @@ def test_generation_and_production_match_the_bulk_file():
     generation, production = _generation_from_zip(ROOT / mer["path"])
     assert generation == doc["generation"]
     assert production == doc["production"]
-    site = json.loads(SITE.read_text(encoding="utf-8"))
-    site_total = {point["date"]: point["value"] for point in site["series"]["eia_us_gen_total"]["points"]}
     snap_total = {point["date"]: point["value"] for point in doc["generation"]["total_million_kwh"]}
-    assert snap_total == site_total
     latest = doc["generation"]["latest_year"]
     assert latest == "2025"
-    assert snap_total[latest] == "4522650.081"
+    assert snap_total[latest] == "4429501.604"
+    assert doc["generation"]["total_series_id"] == "TOTAL.ELETPUS.A"
+    solar = next(item for item in doc["generation"]["sources"] if item["id"] == "eia_us_gen_solar")
+    assert solar["series_id"] == "TOTAL.SOETPUS.A"
+    assert solar["published"] is True
+    assert solar["million_kwh"][-1]["value"] == "295671.383"
+    other = next(item for item in doc["generation"]["sources"] if item["id"] == "eia_us_gen_other")
+    assert other["published"] is False
+    small = doc["generation"]["small_scale_solar"]
+    assert small["series_id"] == "TOTAL.SOT7PUS.A"
+    assert small["table"] == "10.6"
+    assert small["included_in_total"] is False
+    assert small["million_kwh"][-1]["value"] == "93148.477"
+    named = sum(
+        (Decimal(item["million_kwh"][-1]["value"]) for item in doc["generation"]["sources"]),
+        Decimal(0),
+    )
+    assert named == Decimal(snap_total[latest])
     assert doc["production"]["points"][-1] == {"date": "2025", "value": "107162.83"}
     yoy = doc["generation"]["yoy"][-1]
     current = Decimal(snap_total["2025"])
