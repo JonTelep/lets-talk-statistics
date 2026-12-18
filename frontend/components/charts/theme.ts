@@ -1,29 +1,27 @@
-// Chart colors. Each light color is at least 4.5:1 on #fafaf9.
-// Each dark color is at least 4.5:1 on #1c1917.
+// Series colors. Light values are the muted Tableau 10 set.
+// Dark values are lighter hues of the same families so they stay readable on the ink canvas.
+// These colors name a series. They are not a good versus bad scale.
 
-export const LINE_COLORS_LIGHT = ['#1d4ed8', '#0f766e', '#9a3412', '#44403c', '#6b21a8', '#3f6212'];
-export const LINE_COLORS_DARK = ['#93c5fd', '#5eead4', '#fdba74', '#e7e5e4', '#c4b5fd', '#86efac'];
+export const LINE_COLORS_LIGHT = [
+  'var(--series-1)',
+  'var(--series-2)',
+  'var(--series-3)',
+  'var(--series-4)',
+  'var(--series-5)',
+  'var(--series-6)',
+  'var(--series-7)',
+  'var(--series-8)',
+];
 
 const SHARE_LIGHT: Record<string, string> = {
-  coal: '#44403c',
-  natural_gas: '#1d4ed8',
-  nuclear: '#1e3a8a',
-  hydro: '#0f766e',
-  wind: '#4338ca',
-  solar: '#b45309',
-  petroleum: '#9a3412',
-  other: '#57534e',
-};
-
-const SHARE_DARK: Record<string, string> = {
-  coal: '#e7e5e4',
-  natural_gas: '#93c5fd',
-  nuclear: '#bae6fd',
-  hydro: '#5eead4',
-  wind: '#c4b5fd',
-  solar: '#fcd34d',
-  petroleum: '#fdba74',
-  other: '#d6d3d1',
+  coal: 'var(--series-coal)',
+  natural_gas: 'var(--series-natural-gas)',
+  nuclear: 'var(--series-nuclear)',
+  hydro: 'var(--series-hydro)',
+  wind: 'var(--series-wind)',
+  solar: 'var(--series-solar)',
+  petroleum: 'var(--series-petroleum)',
+  other: 'var(--series-other)',
 };
 
 function family(id: string): string | undefined {
@@ -38,29 +36,43 @@ function family(id: string): string | undefined {
   return undefined;
 }
 
-export function seriesColor(id: string, index: number, isDark: boolean): string {
+export function seriesColor(id: string, index: number, _isDark: boolean): string {
   const key = family(id);
-  if (key) return (isDark ? SHARE_DARK : SHARE_LIGHT)[key];
-  const palette = isDark ? LINE_COLORS_DARK : LINE_COLORS_LIGHT;
+  if (key) return (SHARE_LIGHT)[key];
+  const palette = LINE_COLORS_LIGHT;
   return palette[index % palette.length];
 }
 
-export function getChartTheme(isDark: boolean) {
+export const axisTick = {
+  fill: 'var(--text-muted)',
+  fontSize: 11,
+  fontFamily: 'var(--font-mono), ui-monospace, monospace',
+};
+
+export function getChartTheme(_isDark: boolean) {
   return {
     tooltip: {
-      backgroundColor: isDark ? '#292524' : '#ffffff',
-      border: `1px solid ${isDark ? '#44403c' : '#e8e6e5'}`,
-      borderRadius: '10px',
-      color: isDark ? '#fafaf9' : '#0c0a09',
+      backgroundColor: 'var(--surface-900)',
+      border: '1px solid var(--border)',
+      borderRadius: '2px',
+      boxShadow: 'none',
+      color: 'var(--text-primary)',
       fontSize: 13,
+      fontFamily: 'var(--font-sans), Inter, system-ui, sans-serif',
     },
     axis: {
-      stroke: isDark ? '#a8a29e' : '#57534e',
+      stroke: 'var(--text-muted)',
       fontSize: 12,
     },
     grid: {
-      strokeDasharray: '3 3',
-      stroke: isDark ? '#44403c' : '#e8e6e5',
+      strokeDasharray: '1 4',
+      stroke: 'var(--grid)',
     },
+    baseline: {
+      stroke: 'var(--baseline)',
+      strokeWidth: 1.5,
+    },
+    hover: 'var(--accent)',
+    termRule: 'var(--term-rule)',
   };
 }

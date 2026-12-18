@@ -21,7 +21,7 @@ export function ChartSkeleton({ height = 300, className = '' }: ChartSkeletonPro
         <Skeleton className="h-3 w-32" />
       </div>
       <div 
-        className="relative bg-surface-800 rounded-lg"
+        className="relative bg-surface-100 rounded-[2px]"
         style={{ height: `${Math.max(200, height - 100)}px` }}
       >
         <div className="absolute inset-0 flex items-center justify-center">

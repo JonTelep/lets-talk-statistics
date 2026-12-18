@@ -112,7 +112,7 @@ export default function StatOfTheWeekForm({
             required
             maxLength={254}
             autoComplete="email"
-            className="mt-2 w-full rounded-md border border-border bg-surface-900 px-3 py-2 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-accent"
+            className="mt-2 w-full rounded-[2px] border border-border bg-surface-900 px-3 py-2 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-accent"
           />
         </div>
         <button type="submit" className="btn-primary" disabled={state === 'sending'}>

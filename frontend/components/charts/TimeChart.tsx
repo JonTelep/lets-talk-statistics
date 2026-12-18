@@ -1,39 +1,77 @@
 'use client';
 
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   CartesianGrid,
   Legend,
   Line,
   LineChart,
-  ReferenceArea,
+  ReferenceLine,
   ResponsiveContainer,
   Tooltip,
   XAxis,
   YAxis,
 } from 'recharts';
+import { ChartMotion } from '@/components/motion/InView';
 import { useShade } from '@/components/providers/ShadeProvider';
 import { useChartTheme } from '@/hooks/useChartTheme';
-import { seriesColor } from '@/components/charts/theme';
+import TermLabel from '@/components/charts/TermLabel';
+import { axisTick, seriesColor } from '@/components/charts/theme';
 import { formatCompact, formatDateLabel, formatExact, lineLabel } from '@/lib/format';
 import { markerPoints } from '@/lib/markers';
+import { termMarks, type Shade } from '@/lib/presidents';
 import type { Series, Term } from '@/lib/site';
 
-const PARTY_FILL: Record<Term['party'], string> = {
-  Democratic: 'rgba(37, 99, 235, 0.12)',
-  Republican: 'rgba(220, 38, 38, 0.12)',
-};
-
-function anchorDate(date: string, shade: 'month' | 'calendar' | 'fiscal' | 'none'): string {
-  if (shade === 'month') return `${date}-01`;
-  if (shade === 'calendar') return `${date}-07-01`;
-  const year = Number(date);
-  return `${year - 1}-10-01`;
+function useNarrowScreen() {
+  const [narrow, setNarrow] = useState(false);
+  useEffect(() => {
+    const query = window.matchMedia('(max-width: 639px)');
+    const apply = () => setNarrow(query.matches);
+    apply();
+    query.addEventListener('change', apply);
+    return () => query.removeEventListener('change', apply);
+  }, []);
+  return narrow;
 }
 
-function presidentOn(date: string, shade: 'month' | 'calendar' | 'fiscal' | 'none', terms: Term[]): Term | undefined {
-  const anchor = anchorDate(date, shade);
-  return terms.find((term) => term.start <= anchor && (term.end === null || anchor < term.end));
+function labelsFit(names: string[], lasts: Array<number | null>): boolean {
+  if (names.length === 0 || names.length > 3) return false;
+  if (names.some((name) => name.length > 28)) return false;
+  const values = lasts.filter((value): value is number => value != null);
+  if (values.length !== names.length) return false;
+  if (values.length < 2) return true;
+  const span = Math.max(...values) - Math.min(...values);
+  if (span === 0) return false;
+  const sorted = [...values].sort((a, b) => a - b);
+  for (let index = 1; index < sorted.length; index += 1) {
+    if ((sorted[index] - sorted[index - 1]) / span < 0.12) return false;
+  }
+  return true;
+}
+
+function EndLabel({
+  x,
+  y,
+  index,
+  value,
+  name,
+  lastIndex,
+  color,
+}: {
+  x?: number;
+  y?: number;
+  index?: number;
+  value?: number | string | null;
+  name: string;
+  lastIndex: number;
+  color: string;
+}) {
+  if (index !== lastIndex || x == null || y == null || value == null || value === '') return null;
+  return (
+    <text x={x + 8} y={y} fill={color} fontSize={11} dominantBaseline="middle" className="end-label">
+      {name}
+    </text>
+  );
 }
 
 export default function TimeChart({
@@ -44,19 +82,20 @@ export default function TimeChart({
   markers,
 }: {
   series: Series[];
-  shade: 'month' | 'calendar' | 'fiscal' | 'none';
+  shade: Shade;
   frequency: string;
   terms: Term[];
   markers?: 'peak_1970_latest';
 }) {
   const { enabled } = useShade();
-  const { isDark, tooltipStyle } = useChartTheme();
+  const { isDark, tooltipStyle, gridStyle, baseline } = useChartTheme();
+  const narrow = useNarrowScreen();
   const unit = series.every((item) => item.units === series[0]?.units) ? series[0]?.units : '';
   const markerByDate = useMemo(() => {
     if (markers !== 'peak_1970_latest' || series.length !== 1) return new Map<string, { value: string; date: string }>();
     return new Map(markerPoints(series[0].points).map((marker) => [marker.date, marker]));
   }, [markers, series]);
-  const { rows, bands } = useMemo(() => {
+  const { rows, marks } = useMemo(() => {
     const maps = series.map((item) => new Map(item.points.map((point) => [point.date, Number(point.value)])));
     const dates = Array.from(new Set(series.flatMap((item) => item.points.map((point) => point.date)))).sort();
     const nextRows = dates.map((date) => {
@@ -67,20 +106,23 @@ export default function TimeChart({
       });
       return row;
     });
-    const nextBands: { x1: string; x2: string; party: Term['party'] }[] = [];
-    dates.forEach((date) => {
-      if (shade === 'none') return;
-      const term = presidentOn(date, shade, terms);
-      if (!term) return;
-      const last = nextBands[nextBands.length - 1];
-      if (last && last.party === term.party) {
-        last.x2 = date;
-      } else {
-        nextBands.push({ x1: date, x2: date, party: term.party });
-      }
-    });
-    return { rows: nextRows, bands: nextBands };
+    return { rows: nextRows, marks: termMarks(dates, shade, terms) };
   }, [series, shade, terms]);
+
+  const names = series.map((item) => lineLabel(item.name, item.units, series));
+  const lastIndexes = series.map((item) => {
+    for (let index = rows.length - 1; index >= 0; index -= 1) {
+      if (typeof rows[index][item.id] === 'number') return index;
+    }
+    return -1;
+  });
+  const lasts = lastIndexes.map((index, seriesIndex) => {
+    if (index < 0) return null;
+    const value = rows[index][series[seriesIndex].id];
+    return typeof value === 'number' ? value : null;
+  });
+  const showEnd = !narrow && labelsFit(names, lasts);
+  const showMarkers = enabled && shade !== 'none';
 
   const renderDot = (props: { cx?: number; cy?: number; payload?: { date?: string } }) => {
     const date = props.payload?.date;
@@ -91,11 +133,11 @@ export default function TimeChart({
     const yearY = above ? props.cy - 6 : props.cy + 28;
     return (
       <g key={date}>
-        <circle cx={props.cx} cy={props.cy} r={3.5} fill="#3b82f6" />
-        <text x={props.cx} y={valueY} textAnchor="middle" fill="var(--text-primary)" fontSize={11}>
+        <circle cx={props.cx} cy={props.cy} r={3.5} fill="var(--accent)" />
+        <text x={props.cx} y={valueY} textAnchor="middle" fill="var(--text-primary)" fontSize={11} className="end-label">
           {`${formatExact(marker.value)} kWh`}
         </text>
-        <text x={props.cx} y={yearY} textAnchor="middle" fill="var(--text-muted)" fontSize={11}>
+        <text x={props.cx} y={yearY} textAnchor="middle" fill="var(--text-muted)" fontSize={11} className="end-label">
           {marker.date}
         </text>
       </g>
@@ -103,67 +145,86 @@ export default function TimeChart({
   };
 
   const tickEvery = Math.max(1, Math.ceil(rows.length / 6));
+  const top = markers === 'peak_1970_latest' ? 36 : showMarkers ? 28 : 8;
 
   return (
-    <div>
-      {unit ? <p className="mb-2 text-xs text-fg-muted">Unit: {unit}</p> : null}
-      <div className="h-72 sm:h-96 w-full">
-      <ResponsiveContainer key={enabled ? 'shade-on' : 'shade-off'} width="100%" height="100%">
-        <LineChart data={rows} margin={{ top: markers === 'peak_1970_latest' ? 36 : 8, right: 12, left: 0, bottom: 0 }}>
-          <CartesianGrid stroke="var(--border)" vertical={false} />
-          {enabled &&
-            bands.map((band) => (
-              <ReferenceArea
-                key={`${band.x1}-${band.x2}-${band.party}`}
-                x1={band.x1}
-                x2={band.x2}
-                fill={PARTY_FILL[band.party]}
-                strokeOpacity={0}
-                ifOverflow="hidden"
+    <ChartMotion>
+      {unit ? <p className="chart-meta mb-2">Unit: {unit}</p> : null}
+      <div className="h-72 w-full sm:h-96">
+        <ResponsiveContainer key={enabled ? 'shade-on' : 'shade-off'} width="100%" height="100%">
+          <LineChart data={rows} margin={{ top, right: showEnd ? 112 : 12, left: 0, bottom: 0 }}>
+            <CartesianGrid vertical={false} stroke={gridStyle.stroke} strokeDasharray={gridStyle.strokeDasharray} />
+            {showMarkers &&
+              marks.map((mark) => (
+                <ReferenceLine
+                  key={`${mark.x}-${mark.name}`}
+                  x={mark.x}
+                  stroke="var(--term-rule)"
+                  strokeWidth={1}
+                  ifOverflow="extendDomain"
+                  label={mark.showLabel && !narrow ? {
+                    value: mark.name,
+                    content: (props) => (
+                      <TermLabel viewBox={props.viewBox as { x?: number } | undefined} value={mark.name} />
+                    ),
+                  } : undefined}
+                />
+              ))}
+            <XAxis
+              dataKey="date"
+              tick={axisTick}
+              tickFormatter={(value) => formatDateLabel(String(value), frequency)}
+              interval={tickEvery - 1}
+              axisLine={baseline}
+              tickLine={false}
+            />
+            <YAxis
+              tick={axisTick}
+              tickFormatter={(value) => formatCompact(Number(value))}
+              axisLine={false}
+              tickLine={false}
+              width={52}
+            />
+            <Tooltip
+              contentStyle={tooltipStyle}
+              cursor={{ stroke: 'var(--accent)', strokeWidth: 1 }}
+              labelFormatter={(value) => formatDateLabel(String(value), frequency)}
+              formatter={(value, name, item) => {
+                const id = String(item?.dataKey ?? '');
+                const match = series.find((entry) => entry.id === id);
+                const units = match?.units ? ` ${match.units}` : '';
+                return [`${formatExact(String(value ?? ''))}${units}`, String(name)];
+              }}
+            />
+            {!showEnd && <Legend wrapperStyle={{ fontSize: 12, fontFamily: 'var(--font-sans), Inter, sans-serif' }} />}
+            {series.map((item, index) => (
+              <Line
+                key={item.id}
+                type="monotone"
+                dataKey={item.id}
+                name={names[index]}
+                stroke={seriesColor(item.id, index, isDark)}
+                dot={markers === 'peak_1970_latest' ? renderDot : false}
+                activeDot={{ r: 4, fill: 'var(--accent)', stroke: 'var(--surface-900)', strokeWidth: 1 }}
+                strokeWidth={1.5}
+                connectNulls
+                isAnimationActive={false}
+                label={showEnd ? (props) => (
+                  <EndLabel
+                    x={typeof props.x === 'number' ? props.x : undefined}
+                    y={typeof props.y === 'number' ? props.y : undefined}
+                    index={typeof props.index === 'number' ? props.index : undefined}
+                    value={props.value as number | string | null | undefined}
+                    name={names[index]}
+                    lastIndex={lastIndexes[index]}
+                    color={seriesColor(item.id, index, isDark)}
+                  />
+                ) : undefined}
               />
             ))}
-          <XAxis
-            dataKey="date"
-            tick={{ fill: 'var(--text-muted)', fontSize: 11 }}
-            tickFormatter={(value) => formatDateLabel(String(value), frequency)}
-            interval={tickEvery - 1}
-            axisLine={{ stroke: 'var(--border)' }}
-            tickLine={false}
-          />
-          <YAxis
-            tick={{ fill: 'var(--text-muted)', fontSize: 11 }}
-            tickFormatter={(value) => formatCompact(Number(value))}
-            axisLine={false}
-            tickLine={false}
-            width={52}
-          />
-          <Tooltip
-            contentStyle={tooltipStyle}
-            labelFormatter={(value) => formatDateLabel(String(value), frequency)}
-            formatter={(value, name, item) => {
-              const id = String(item?.dataKey ?? '');
-              const match = series.find((entry) => entry.id === id);
-              const units = match?.units ? ` ${match.units}` : '';
-              return [`${formatExact(String(value ?? ''))}${units}`, String(name)];
-            }}
-          />
-          <Legend wrapperStyle={{ fontSize: 12 }} />
-          {series.map((item, index) => (
-            <Line
-              key={item.id}
-              type="monotone"
-              dataKey={item.id}
-              name={lineLabel(item.name, item.units, series)}
-              stroke={seriesColor(item.id, index, isDark)}
-              dot={markers === 'peak_1970_latest' ? renderDot : false}
-              strokeWidth={1.8}
-              connectNulls
-              isAnimationActive={false}
-            />
-          ))}
-        </LineChart>
-      </ResponsiveContainer>
+          </LineChart>
+        </ResponsiveContainer>
       </div>
-    </div>
+    </ChartMotion>
   );
 }

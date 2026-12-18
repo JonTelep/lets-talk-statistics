@@ -25,16 +25,16 @@ export default function Select({
   return (
     <div className={`${widthClass} ${className}`}>
       {label && (
-        <label className="block text-sm font-medium text-surface-400 mb-1">
+        <label className="kicker mb-2 block">
           {label}
         </label>
       )}
       <select
         className={`
           ${widthClass}
-          block rounded-md bg-surface-900 border-border text-foreground
+          block rounded-[2px] border bg-surface-900 px-3 py-2 text-sm text-foreground
           focus:border-accent focus:ring-accent
-          disabled:bg-surface-800 disabled:cursor-not-allowed
+          disabled:cursor-not-allowed disabled:bg-surface-800
           ${error ? 'border-red-500' : 'border-border'}
         `}
         {...props}

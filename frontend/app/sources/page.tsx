@@ -36,14 +36,20 @@ export default function SourcesPage() {
 
   return (
     <div className="page-wrap">
-      <h1>{title}</h1>
+      <p className="kicker">Publishers and files</p>
+      <h1 className="mt-4">{title}</h1>
       <Freshness page="sources" />
       <div className="mt-4 max-w-3xl space-y-4">
         <p>
           Each file below was downloaded by scripts/fetch, saved under data/raw, and checked against the numbers on the page.
           This build was generated at {site.generated_at}.
         </p>
-        <p>{site.presidents.note}</p>
+        <p>
+          {site.presidents.note.replace(
+            'Background bands mark who was president.',
+            'Vertical rules mark the president in office.',
+          )}
+        </p>
         <p>
           President dates: {site.presidents.source_name}.{' '}
           <a className="text-accent hover:underline" href={site.presidents.source_url}>
@@ -56,7 +62,7 @@ export default function SourcesPage() {
         const meta = cadence.pages[page];
         const rows = byPage.get(page) ?? [];
         return (
-          <section key={page} className="mt-16 sm:mt-24">
+          <section key={page} className="section-gap">
             <h2>{meta.title}</h2>
             {page === 'crime' && rows.length === 0 ? (
               <p className="mt-4 max-w-3xl text-sm">
@@ -120,7 +126,7 @@ export default function SourcesPage() {
         );
       })}
 
-      <section className="mt-16 sm:mt-24">
+      <section className="section-gap">
         <h2>Known gaps</h2>
         <ul className="mt-4 max-w-3xl space-y-3">
           {GAPS.map((gap) => (
@@ -129,7 +135,7 @@ export default function SourcesPage() {
         </ul>
       </section>
 
-      <section className="mt-16 sm:mt-24">
+      <section className="section-gap">
         <h2>Omitted in this build</h2>
         <div className="mt-4 space-y-4">
           {site.todos.map((item) => (

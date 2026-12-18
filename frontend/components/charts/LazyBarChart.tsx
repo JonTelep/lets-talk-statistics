@@ -2,6 +2,7 @@
 'use client';
 
 import { lazy, Suspense } from 'react';
+import { ChartMotion } from '@/components/motion/InView';
 import { ChartSkeleton } from '../ui/ChartSkeleton';
 
 // Lazy load the BarChart component
@@ -49,7 +50,7 @@ interface LazyBarChartProps {
 export function LazyBarChart({ data, height = 300, margin, children, ...props }: LazyBarChartProps) {
   return (
     <Suspense fallback={<ChartSkeleton height={height} />}>
-      <div className="w-full">
+      <ChartMotion className="w-full">
         <BarChartComponent 
           data={data} 
           margin={margin} 
@@ -60,7 +61,7 @@ export function LazyBarChart({ data, height = 300, margin, children, ...props }:
             {children}
           </Suspense>
         </BarChartComponent>
-      </div>
+      </ChartMotion>
     </Suspense>
   );
 }

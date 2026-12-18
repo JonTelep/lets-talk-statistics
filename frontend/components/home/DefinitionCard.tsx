@@ -21,7 +21,7 @@ export default function DefinitionCard({
     <div className="card p-8">
       <div className="flex items-center mb-4">
         <div className="mr-4 text-surface-400">{icon}</div>
-        <h3 className="text-xl font-semibold text-foreground">{term}</h3>
+        <h3 className="text-xl text-foreground">{term}</h3>
       </div>
 
       <div className="space-y-4 text-surface-400">
@@ -41,7 +41,7 @@ export default function DefinitionCard({
         </div>
 
         {example && (
-          <div className="bg-surface-800 rounded-md p-4 mt-4 border border-border">
+          <div className="bg-surface-100 rounded-[2px] p-4 mt-4 border border-border">
             <h4 className="font-medium text-surface-300 mb-2">Example:</h4>
             <p className="text-sm text-surface-400 leading-relaxed">{example}</p>
           </div>

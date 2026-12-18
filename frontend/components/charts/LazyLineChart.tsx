@@ -2,6 +2,7 @@
 'use client';
 
 import { lazy, Suspense } from 'react';
+import { ChartMotion } from '@/components/motion/InView';
 import { ChartSkeleton } from '../ui/ChartSkeleton';
 
 // Lazy load the LineChart component
@@ -33,7 +34,7 @@ interface LazyLineChartProps {
 export function LazyLineChart({ data, height = 300, margin, children, ...props }: LazyLineChartProps) {
   return (
     <Suspense fallback={<ChartSkeleton height={height} />}>
-      <div className="w-full">
+      <ChartMotion className="w-full">
         <LineChartComponent 
           data={data} 
           margin={margin} 
@@ -44,7 +45,7 @@ export function LazyLineChart({ data, height = 300, margin, children, ...props }
             {children}
           </Suspense>
         </LineChartComponent>
-      </div>
+      </ChartMotion>
     </Suspense>
   );
 }

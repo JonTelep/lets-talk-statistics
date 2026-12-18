@@ -12,7 +12,7 @@ export default function Footer() {
       <div className="shell py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-sm font-medium text-foreground mb-4">Publishers</h3>
+            <h3 className="kicker mb-4">Publishers</h3>
             <ul className="space-y-2 text-sm text-surface-500">
               <li><a href="https://www.bls.gov" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">Bureau of Labor Statistics</a></li>
               <li><a href="https://fiscaldata.treasury.gov" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">Treasury Fiscal Data</a></li>
@@ -27,7 +27,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-medium text-foreground mb-4">Pages</h3>
+            <h3 className="kicker mb-4">Pages</h3>
             <ul className="space-y-2 text-sm text-surface-500">
               <li><Link href="/prices" className="hover:text-foreground transition-colors">Prices and inflation</Link></li>
               <li><Link href="/budget" className="hover:text-foreground transition-colors">Federal budget and debt</Link></li>
@@ -41,7 +41,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-medium text-foreground mb-4">Files</h3>
+            <h3 className="kicker mb-4">Files</h3>
             <p className="text-sm text-surface-500 mb-4">
               Every chart value is produced by a script in this repository from a saved government file.
             </p>
@@ -59,7 +59,7 @@ export default function Footer() {
 
         <div className="mt-10 grid gap-6 border-t border-border pt-8 md:grid-cols-[minmax(0,16rem)_1fr] md:items-end">
           <div>
-            <h3 className="text-sm font-medium text-foreground">Stat of the week</h3>
+            <h3 className="font-serif text-xl tracking-[-0.02em] text-foreground">Stat of the week</h3>
             <p className="mt-2 text-sm text-fg-secondary">
               One official figure and the government source it comes from, once a week.
             </p>
