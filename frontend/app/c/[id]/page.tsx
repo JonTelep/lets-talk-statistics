@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ChartCard from '@/components/charts/ChartCard';
+import Freshness from '@/components/layout/Freshness';
 import ChartDatasets from '@/components/seo/ChartDatasets';
 import { seriesFor, site } from '@/lib/site';
 
@@ -50,9 +51,10 @@ export default async function ChartPage({ params }: { params: Promise<{ id: stri
   const parent = PAGE_NAME[chart.page] ? `/${chart.page}` : '/';
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+    <div className="page-wrap">
       <ChartDatasets charts={[chart]} />
-      <p className="mb-6 text-sm">
+      <Freshness page={chart.page} series={series} />
+      <p className="mb-6 mt-4 text-sm">
         <Link href={parent} className="text-accent hover:underline">
           {PAGE_NAME[chart.page] ?? 'Home'}
         </Link>

@@ -13,19 +13,10 @@ import {
   YAxis,
 } from 'recharts';
 import { useShade } from '@/components/providers/ShadeProvider';
-import { formatDateLabel, formatExact, lineLabel } from '@/lib/format';
+import { useChartTheme } from '@/hooks/useChartTheme';
+import { seriesColor } from '@/components/charts/theme';
+import { formatCompact, formatDateLabel, formatExact, lineLabel } from '@/lib/format';
 import type { Series, Term } from '@/lib/site';
-
-const SHARE_COLORS: Record<string, string> = {
-  eia_us_share_coal: '#525252',
-  eia_us_share_natural_gas: '#3b82f6',
-  eia_us_share_nuclear: '#1e3a8a',
-  eia_us_share_hydro: '#60a5fa',
-  eia_us_share_wind: '#94a3b8',
-  eia_us_share_solar: '#f59e0b',
-  eia_us_share_petroleum: '#78716c',
-  eia_us_share_other: '#d4d4d4',
-};
 
 const PARTY_FILL: Record<Term['party'], string> = {
   Democratic: 'rgba(37, 99, 235, 0.12)',
@@ -50,13 +41,17 @@ export default function StackedShareChart({
   shade,
   frequency,
   terms,
+  scale = 'percent',
 }: {
   series: Series[];
   shade: 'month' | 'calendar' | 'fiscal' | 'none';
   frequency: string;
   terms: Term[];
+  scale?: 'percent' | 'absolute';
 }) {
   const { enabled } = useShade();
+  const { isDark, tooltipStyle } = useChartTheme();
+  const unit = scale === 'percent' ? 'Percent' : series.every((item) => item.units === series[0]?.units) ? series[0]?.units ?? '' : '';
   const published = useMemo(() => {
     const lookup = new Map<string, Map<string, string>>();
     series.forEach((item) => {
@@ -91,7 +86,9 @@ export default function StackedShareChart({
   const tickEvery = Math.max(1, Math.ceil(rows.length / 6));
 
   return (
-    <div className="h-72 sm:h-96 w-full">
+    <div>
+      {unit ? <p className="mb-2 text-xs text-fg-muted">Unit: {unit}</p> : null}
+      <div className="h-72 sm:h-96 w-full">
       <ResponsiveContainer key={enabled ? 'shade-on' : 'shade-off'} width="100%" height="100%">
         <AreaChart data={rows} margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
           <CartesianGrid stroke="var(--border)" vertical={false} />
@@ -116,26 +113,22 @@ export default function StackedShareChart({
           />
           <YAxis
             tick={{ fill: 'var(--text-muted)', fontSize: 11 }}
-            tickFormatter={(value) => `${Number(value).toFixed(0)}`}
+            tickFormatter={(value) => (scale === 'percent' ? `${Number(value).toFixed(0)}` : formatCompact(Number(value)))}
             axisLine={false}
             tickLine={false}
-            width={40}
-            domain={[0, 100]}
+            width={scale === 'percent' ? 40 : 52}
+            domain={scale === 'percent' ? [0, 100] : ['auto', 'auto']}
           />
           <Tooltip
-            contentStyle={{
-              background: 'var(--surface-900)',
-              border: '1px solid var(--border)',
-              borderRadius: 8,
-              fontSize: 12,
-            }}
+            contentStyle={tooltipStyle}
             labelFormatter={(value) => formatDateLabel(String(value), frequency)}
             formatter={(value, name, item) => {
               const date = String(item?.payload?.date ?? '');
               const seriesId = String(item?.dataKey ?? '');
               const stored = published.get(seriesId)?.get(date);
               if (stored === undefined) return [null, null];
-              return [`${formatExact(stored)} percent`, String(name)];
+              const suffix = scale === 'percent' ? ' percent' : unit ? ` ${unit}` : '';
+              return [`${formatExact(stored)}${suffix}`, String(name)];
             }}
           />
           <Legend wrapperStyle={{ fontSize: 12 }} />
@@ -146,8 +139,8 @@ export default function StackedShareChart({
               dataKey={item.id}
               name={lineLabel(item.name, item.units, series)}
               stackId="share"
-              stroke={SHARE_COLORS[item.id] ?? '#a3a3a3'}
-              fill={SHARE_COLORS[item.id] ?? '#a3a3a3'}
+              stroke={seriesColor(item.id, series.indexOf(item), isDark)}
+              fill={seriesColor(item.id, series.indexOf(item), isDark)}
               fillOpacity={0.85}
               connectNulls={false}
               isAnimationActive={false}
@@ -155,6 +148,7 @@ export default function StackedShareChart({
           ))}
         </AreaChart>
       </ResponsiveContainer>
+      </div>
     </div>
   );
 }

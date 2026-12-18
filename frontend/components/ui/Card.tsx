@@ -22,7 +22,7 @@ export default function Card({
 
   const variantClasses = {
     default: 'card',
-    accent: 'card border-accent/30',
+    accent: 'card border-accent',
     'border-only': 'bg-transparent border border-border',
   };
 

@@ -24,9 +24,9 @@ const config: Config = {
           950: 'var(--surface-950)',
         },
         accent: {
-          DEFAULT: '#3b82f6',
-          muted: '#2563eb',
-          dim: '#1d4ed8',
+          DEFAULT: 'var(--accent)',
+          muted: 'var(--accent-muted)',
+          dim: 'var(--accent)',
         },
         border: {
           DEFAULT: 'var(--border)',
@@ -40,17 +40,14 @@ const config: Config = {
       },
       fontFamily: {
         sans: [
+          'var(--font-sans)',
           'Inter',
           'system-ui',
-          '-apple-system',
-          'BlinkMacSystemFont',
-          'Segoe UI',
           'sans-serif',
         ],
         mono: [
-          'JetBrains Mono',
-          'Fira Code',
-          'Consolas',
+          'var(--font-mono)',
+          'ui-monospace',
           'monospace',
         ],
       },

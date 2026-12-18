@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import ChartSection from '@/components/charts/ChartSection';
+import Freshness from '@/components/layout/Freshness';
 import ChartDatasets from '@/components/seo/ChartDatasets';
 import { chartsFor } from '@/lib/site';
 
@@ -22,9 +23,10 @@ export const metadata: Metadata = {
 export default function PricesPage() {
   const charts = chartsFor('prices');
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+    <div className="page-wrap">
       <ChartDatasets charts={charts} />
       <h1>{title}</h1>
+      <Freshness page="prices" />
       <p className="mt-4 max-w-3xl">
         Index values and prices published by the Bureau of Labor Statistics and the Census Bureau. Adjusted series state the price index and base year in the chart notes.
       </p>

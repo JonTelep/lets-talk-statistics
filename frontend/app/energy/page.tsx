@@ -1,13 +1,14 @@
 import type { Metadata } from 'next';
-import ChartSection from '@/components/charts/ChartSection';
 import CountryEnergy from '@/components/energy/CountryEnergy';
-import UsGenerationTable from '@/components/energy/UsGenerationTable';
+import EnergyAnalytics from '@/components/energy/Analytics';
+import Freshness from '@/components/layout/Freshness';
 import ChartDatasets from '@/components/seo/ChartDatasets';
 import { formatRetrieved } from '@/lib/format';
 import { chartsFor, seriesFor, site } from '@/lib/site';
 
 const title = 'Energy';
-const description = 'U.S. electricity net generation by source, and electricity net generation by country, from EIA and the World Bank.';
+const description =
+  'U.S. electricity net generation, primary energy production, capacity added, retirements, and planned generators from EIA.';
 
 export const metadata: Metadata = {
   title,
@@ -26,7 +27,6 @@ const SOURCE_IDS = ['eia_total_bulk', 'eia_intl_bulk', 'worldbank_sp_pop_totl'];
 
 export default function EnergyPage() {
   const charts = chartsFor('energy');
-  const shareCharts = charts.filter((chart) => chart.id === 'us-electricity-generation-shares');
   const byCode = new Map<
     string,
     {
@@ -70,22 +70,19 @@ export default function EnergyPage() {
   });
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
-      <ChartDatasets charts={shareCharts} />
+    <div className="page-wrap">
+      <ChartDatasets charts={charts.filter((chart) => chart.id === 'electricity-generation-usa')} />
       <h1>{title}</h1>
+      <Freshness page="energy" />
       <p className="mt-4 max-w-3xl">
-        Electricity net generation for the United States by source, and electricity net generation by country.
-        Each chart lists the publisher, the series, and the retrieval date.
+        U.S. electricity net generation and primary energy production from the EIA Monthly Energy Review.
+        Generating capacity and planned generators from the EIA-860M inventory.
+        Country generation is the EIA international series. Each table and chart links to the EIA page it comes from.
       </p>
 
-      <section className="mt-10">
-        <UsGenerationTable />
-        <div className="mt-8">
-          <ChartSection charts={shareCharts} />
-        </div>
-      </section>
+      <EnergyAnalytics />
 
-      <section className="mt-12">
+      <section className="mt-16 sm:mt-24">
         <h2>Electricity generation by country</h2>
         <p className="mt-4 max-w-3xl">
           Generation is EIA international net generation. Kilowatthours per person use that generation and World Bank
@@ -101,12 +98,12 @@ export default function EnergyPage() {
         </div>
       </section>
 
-      <section className="mt-12">
-        <h2>Sources</h2>
+      <section className="mt-16 sm:mt-24">
+        <h2>Sources for the country charts</h2>
         <ul className="mt-4 space-y-3 text-sm">
           {cited.map((source) => (
             <li key={source.id}>
-              {source.publisher}, {source.title}. Retrieved {formatRetrieved(source.retrieved_at)}.{' '}
+              {source.publisher}, {source.title}. Data vintage: retrieved {formatRetrieved(source.retrieved_at)}.{' '}
               <a className="text-accent hover:underline" href={source.series_url || source.url}>
                 {(source.series_url || source.url).replace(/^https?:\/\//, '')}
               </a>

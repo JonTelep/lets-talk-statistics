@@ -9,7 +9,7 @@ export default function Footer() {
 
   return (
     <footer className="border-t border-border">
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div className="shell py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
             <h3 className="text-sm font-medium text-foreground mb-4">Publishers</h3>
@@ -35,7 +35,8 @@ export default function Footer() {
               <li><Link href="/energy" className="hover:text-foreground transition-colors">Energy</Link></li>
               <li><Link href="/crime" className="hover:text-foreground transition-colors">Crime</Link></li>
               <li><Link href="/immigration" className="hover:text-foreground transition-colors">Immigration</Link></li>
-              <li><Link href="/sources" className="hover:text-foreground transition-colors">Sources and methodology</Link></li>
+              <li><Link href="/sources" className="hover:text-foreground transition-colors">Sources</Link></li>
+              <li><Link href="/updates" className="hover:text-foreground transition-colors">Updates</Link></li>
             </ul>
           </div>
 
@@ -56,12 +57,14 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 border-t border-border pt-8">
-          <h3 className="mb-2 text-sm font-medium text-foreground">Stat of the week</h3>
-          <p className="mb-4 max-w-xl text-sm text-surface-500">
-            One official figure and the government source it comes from, once a week.
-          </p>
-          <StatOfTheWeekForm />
+        <div className="mt-10 grid gap-6 border-t border-border pt-8 md:grid-cols-[minmax(0,16rem)_1fr] md:items-end">
+          <div>
+            <h3 className="text-sm font-medium text-foreground">Stat of the week</h3>
+            <p className="mt-2 text-sm text-fg-secondary">
+              One official figure and the government source it comes from, once a week.
+            </p>
+          </div>
+          <StatOfTheWeekForm idPrefix="footer" placement="footer" />
         </div>
 
         <div className="mt-8 flex flex-col gap-2 border-t border-border pt-8 sm:flex-row sm:items-center sm:justify-between">

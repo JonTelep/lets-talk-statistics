@@ -40,6 +40,7 @@ export type ChartSpec = {
   series: string[];
   notes: string;
   type?: 'line' | 'stacked';
+  scale?: 'percent' | 'absolute';
   markers?: 'peak_1970_latest';
   country_code?: string;
   country_name?: string;
@@ -53,6 +54,7 @@ export type SourceRecord = {
   retrieved_at: string;
   sha256: string;
   series_url?: string;
+  vintage?: string;
 };
 
 export type Term = {

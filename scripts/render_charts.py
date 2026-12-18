@@ -20,16 +20,16 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE_PATH = ROOT / "frontend" / "data" / "site.json"
 CHART_DIR = ROOT / "frontend" / "public" / "charts"
 
-LINE_COLORS = ["#3b82f6", "#d4d4d4", "#60a5fa", "#a3a3a3", "#93c5fd", "#737373"]
+LINE_COLORS = ["#1d4ed8", "#0f766e", "#9a3412", "#44403c", "#6b21a8", "#3f6212"]
 SHARE_COLORS = {
-    "eia_us_share_coal": "#525252",
-    "eia_us_share_natural_gas": "#3b82f6",
+    "eia_us_share_coal": "#44403c",
+    "eia_us_share_natural_gas": "#1d4ed8",
     "eia_us_share_nuclear": "#1e3a8a",
-    "eia_us_share_hydro": "#60a5fa",
-    "eia_us_share_wind": "#94a3b8",
-    "eia_us_share_solar": "#f59e0b",
-    "eia_us_share_petroleum": "#78716c",
-    "eia_us_share_other": "#d4d4d4",
+    "eia_us_share_hydro": "#0f766e",
+    "eia_us_share_wind": "#4338ca",
+    "eia_us_share_solar": "#b45309",
+    "eia_us_share_petroleum": "#9a3412",
+    "eia_us_share_other": "#57534e",
 }
 PARTY_COLORS = {
     "Democratic": (37 / 255, 99 / 255, 235 / 255, 0.12),
