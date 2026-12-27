@@ -133,6 +133,10 @@ export default function EnergyAnalytics() {
     inventorySource.sha256,
   );
   const checked = (mer.checked_at ?? mer.retrieved_at).slice(0, 10);
+  const seriesCheckNote =
+    'series_match_committed_zip' in mer && mer.series_match_committed_zip
+      ? ' These annual series were unchanged.'
+      : ' This page uses the annual series in the checked bulk file.';
   const skippedNewer = 'skipped_newer_files' in inventorySource ? inventorySource.skipped_newer_files ?? [] : [];
   const generationNote =
     'Monthly Energy Review Table 7.2a, published annual values. Solar is TOTAL.SOETPUS, Electricity Net Generation From Solar, All Sectors. The total is TOTAL.ELETPUS. Small-scale solar is not included. Other is computed: the published total minus coal, natural gas, nuclear, conventional hydroelectric, wind, solar, and petroleum in years those series publish a number. Terawatthours equal million kilowatthours divided by 1,000, rounded half up to 3 decimals.';
@@ -238,7 +242,7 @@ export default function EnergyAnalytics() {
           </table>
         </div>
         <SourceNote href={generationUrl}>
-          {`Source: U.S. Energy Information Administration, Monthly Energy Review Table 7.2a. Coal, natural gas, nuclear, conventional hydroelectric, wind, solar, petroleum, and the total are the published series. Other, terawatthours, and percent are computed from those series. Data vintage: ${merVintage}. Retrieved ${merRetrieved.slice(0, 10)}. Checked ${checked} against the bulk file then online. These annual series were unchanged.`}
+          {`Source: U.S. Energy Information Administration, Monthly Energy Review Table 7.2a. Coal, natural gas, nuclear, conventional hydroelectric, wind, solar, petroleum, and the total are the published series. Other, terawatthours, and percent are computed from those series. Data vintage: ${merVintage}. Retrieved ${merRetrieved.slice(0, 10)}. Checked ${checked} against the bulk file then online.${seriesCheckNote}`}
         </SourceNote>
         <ChartBlock
           chart={{

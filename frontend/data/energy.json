@@ -1,8 +1,8 @@
 {
   "snapshot": {
-    "fetched_at": "2026-12-18T03:02:06Z",
-    "last_updated": "2026-12-18",
-    "next_update": "December 23, 2026 for the EIA-860M inventory. The Monthly Energy Review next release is December 2026"
+    "fetched_at": "2026-12-27T14:59:23Z",
+    "last_updated": "2026-12-27",
+    "next_update": "January 25, 2027 for the EIA-860M inventory. The Monthly Energy Review next release is Spring 2027"
   },
   "sources": [
     {
@@ -14,37 +14,33 @@
       "generation_url": "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T07.02A",
       "small_scale_url": "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T10.06",
       "production_url": "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T01.01",
-      "release": "November 2026",
-      "release_date": "November 24, 2026",
-      "next_release": "December 2026",
-      "path": "data/raw/eia/TOTAL.zip",
-      "sha256": "2417c35bbc7b9e311026b4773a153679f9eb4101202614f57dbedd824f123b1b",
-      "retrieved_at": "2026-10-24T04:49:05Z",
-      "checked_at": "2026-12-18T03:02:06Z",
-      "checked_sha256": "87d4d02ee9012537908afee0d772f81411483892a9b41cdecea07b342682174c",
-      "series_match_committed_zip": true
+      "release": "December 2026",
+      "release_date": "December 22, 2026",
+      "next_release": "Spring 2027",
+      "path": "data/raw/eia/TOTAL_mer.zip",
+      "sha256": "d72689fc300539f3e4e0992c8140a17c9e4f512802febc04d43e7ae1cb66b4c3",
+      "retrieved_at": "2026-12-27T14:59:23Z",
+      "checked_at": "2026-12-27T14:59:23Z",
+      "checked_sha256": "d72689fc300539f3e4e0992c8140a17c9e4f512802febc04d43e7ae1cb66b4c3",
+      "series_match_committed_zip": false
     },
     {
       "id": "eia_860m",
       "publisher": "U.S. Energy Information Administration",
-      "title": "Preliminary Monthly Electric Generator Inventory, October 2026",
-      "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "title": "Preliminary Monthly Electric Generator Inventory, November 2026",
+      "url": "https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx",
       "page_url": "https://www.eia.gov/electricity/data/eia860m/",
-      "release": "October 2026",
-      "release_date": "November 24, 2026",
-      "next_release": "December 23, 2026",
-      "path": "data/raw/eia/october_generator2026.xlsx",
-      "sha256": "18b37ac0aeb9e78da6fb0733dc857df2ed5c8f33dc506872fac7cdd61ab98a2c",
-      "retrieved_at": "2026-12-18T03:02:06Z",
-      "inventory_as_of": "October 2026",
+      "release": "November 2026",
+      "release_date": "December 22, 2026",
+      "next_release": "January 25, 2027",
+      "path": "data/raw/eia/november_generator2026.xlsx",
+      "sha256": "e2664fc5924c5d2600fe8ef52e9b0f59c1a4d65f7db347c94b80b1778a637fc5",
+      "retrieved_at": "2026-12-27T14:59:23Z",
+      "inventory_as_of": "November 2026",
       "skipped_newer_files": [
         {
           "url": "https://www.eia.gov/electricity/data/eia860m/xls/december_generator2026.xlsx",
-          "bytes": 55945
-        },
-        {
-          "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/november_generator2026.xlsx",
-          "bytes": 55945
+          "bytes": 55956
         }
       ]
     }
@@ -362,7 +358,7 @@
       },
       {
         "date": "2025",
-        "value": "4429501.604"
+        "value": "4425028.526"
       }
     ],
     "total_twh": [
@@ -672,7 +668,7 @@
       },
       {
         "date": "2025",
-        "value": "4429.502"
+        "value": "4425.029"
       }
     ],
     "sources": [
@@ -989,7 +985,7 @@
           },
           {
             "date": "2025",
-            "value": "737150.711"
+            "value": "734928.492"
           }
         ],
         "twh": [
@@ -1299,7 +1295,7 @@
           },
           {
             "date": "2025",
-            "value": "737.151"
+            "value": "734.928"
           }
         ],
         "share_percent": [
@@ -1609,7 +1605,7 @@
           },
           {
             "date": "2025",
-            "value": "16.642"
+            "value": "16.608"
           }
         ]
       },
@@ -1926,7 +1922,7 @@
           },
           {
             "date": "2025",
-            "value": "1807338.288"
+            "value": "1811003.58"
           }
         ],
         "twh": [
@@ -2236,7 +2232,7 @@
           },
           {
             "date": "2025",
-            "value": "1807.338"
+            "value": "1811.004"
           }
         ],
         "share_percent": [
@@ -2546,7 +2542,7 @@
           },
           {
             "date": "2025",
-            "value": "40.802"
+            "value": "40.926"
           }
         ]
       },
@@ -2863,7 +2859,7 @@
           },
           {
             "date": "2025",
-            "value": "784780.718"
+            "value": "785304.392"
           }
         ],
         "twh": [
@@ -3173,7 +3169,7 @@
           },
           {
             "date": "2025",
-            "value": "784.781"
+            "value": "785.304"
           }
         ],
         "share_percent": [
@@ -3483,7 +3479,7 @@
           },
           {
             "date": "2025",
-            "value": "17.717"
+            "value": "17.747"
           }
         ]
       },
@@ -3800,7 +3796,7 @@
           },
           {
             "date": "2025",
-            "value": "247023.21"
+            "value": "241302.576"
           }
         ],
         "twh": [
@@ -4110,7 +4106,7 @@
           },
           {
             "date": "2025",
-            "value": "247.023"
+            "value": "241.303"
           }
         ],
         "share_percent": [
@@ -4420,7 +4416,7 @@
           },
           {
             "date": "2025",
-            "value": "5.577"
+            "value": "5.453"
           }
         ]
       },
@@ -4601,7 +4597,7 @@
           },
           {
             "date": "2025",
-            "value": "464390.61"
+            "value": "461576.632"
           }
         ],
         "twh": [
@@ -4775,7 +4771,7 @@
           },
           {
             "date": "2025",
-            "value": "464.391"
+            "value": "461.577"
           }
         ],
         "share_percent": [
@@ -4949,7 +4945,7 @@
           },
           {
             "date": "2025",
-            "value": "10.484"
+            "value": "10.431"
           }
         ]
       },
@@ -5126,7 +5122,7 @@
           },
           {
             "date": "2025",
-            "value": "295671.383"
+            "value": "300302.859"
           }
         ],
         "twh": [
@@ -5296,7 +5292,7 @@
           },
           {
             "date": "2025",
-            "value": "295.671"
+            "value": "300.303"
           }
         ],
         "share_percent": [
@@ -5466,7 +5462,7 @@
           },
           {
             "date": "2025",
-            "value": "6.675"
+            "value": "6.786"
           }
         ]
       },
@@ -5783,7 +5779,7 @@
           },
           {
             "date": "2025",
-            "value": "19259.558"
+            "value": "19244.771"
           }
         ],
         "twh": [
@@ -6093,7 +6089,7 @@
           },
           {
             "date": "2025",
-            "value": "19.260"
+            "value": "19.245"
           }
         ],
         "share_percent": [
@@ -6720,7 +6716,7 @@
           },
           {
             "date": "2025",
-            "value": "73887.126"
+            "value": "71365.224"
           }
         ],
         "twh": [
@@ -7030,7 +7026,7 @@
           },
           {
             "date": "2025",
-            "value": "73.887"
+            "value": "71.365"
           }
         ],
         "share_percent": [
@@ -7340,7 +7336,7 @@
           },
           {
             "date": "2025",
-            "value": "1.668"
+            "value": "1.613"
           }
         ]
       }
@@ -7874,9 +7870,9 @@
       {
         "year": "2025",
         "prior_year": "2024",
-        "absolute_million_kwh": "120867.306",
-        "absolute_twh": "120.867",
-        "percent": "2.805"
+        "absolute_million_kwh": "116394.228",
+        "absolute_twh": "116.394",
+        "percent": "2.701"
       }
     ],
     "small_scale_solar": {
@@ -8033,7 +8029,7 @@
         },
         {
           "date": "2025",
-          "value": "93148.477"
+          "value": "93040.546"
         }
       ],
       "twh": [
@@ -8183,7 +8179,7 @@
         },
         {
           "date": "2025",
-          "value": "93.148"
+          "value": "93.041"
         }
       ]
     }
@@ -8497,28 +8493,28 @@
       },
       {
         "date": "2024",
-        "value": "103642.043"
+        "value": "103626.467"
       },
       {
         "date": "2025",
-        "value": "107162.83"
+        "value": "107427.676"
       }
     ]
   },
   "inventory": {
-    "inventory_as_of": "October 2026",
-    "inventory_month": "October",
+    "inventory_as_of": "November 2026",
+    "inventory_month": "November",
     "inventory_year": "2026",
     "partial_years": [
       "2026"
     ],
     "latest_complete_capacity_year": "2025",
-    "operating_title": "Inventory of Operating Generators as of October 2026",
-    "planned_title": "Inventory of Planned Generators as of October 2026",
-    "retired_title": "Inventory of Retired Generators as of October 2026",
-    "operating_generators": 28552,
-    "retired_generators": 7326,
-    "planned_generators": 2325,
+    "operating_title": "Inventory of Operating Generators as of November 2026",
+    "planned_title": "Inventory of Planned Generators as of November 2026",
+    "retired_title": "Inventory of Retired Generators as of November 2026",
+    "operating_generators": 28699,
+    "retired_generators": 7329,
+    "planned_generators": 2396,
     "skipped_operating_rows": 1,
     "skipped_retired_rows": 1,
     "skipped_planned_rows": 1,
@@ -9322,7 +9318,7 @@
         },
         {
           "year": "1973",
-          "total_mw": "29597.3",
+          "total_mw": "29432.4",
           "by_technology": {
             "Conventional Hydroelectric": "1300.6",
             "Conventional Steam Coal": "11705.1",
@@ -9332,7 +9328,7 @@
             "Natural Gas Internal Combustion Engine": "46.7",
             "Natural Gas Steam Turbine": "5995.4",
             "Nuclear": "2611.4",
-            "Petroleum Liquids": "1981.6"
+            "Petroleum Liquids": "1816.7"
           }
         },
         {
@@ -9369,7 +9365,7 @@
         },
         {
           "year": "1976",
-          "total_mw": "13707.4",
+          "total_mw": "13715.8",
           "by_technology": {
             "All Other": "5",
             "Conventional Hydroelectric": "1615.3",
@@ -9380,7 +9376,7 @@
             "Natural Gas Internal Combustion Engine": "51.7",
             "Natural Gas Steam Turbine": "2712.7",
             "Nuclear": "2886.7",
-            "Petroleum Liquids": "1269.8",
+            "Petroleum Liquids": "1278.2",
             "Wood/Wood Waste Biomass": "230.2"
           }
         },
@@ -9591,7 +9587,7 @@
         },
         {
           "year": "1987",
-          "total_mw": "14082.6",
+          "total_mw": "14107.9",
           "by_technology": {
             "All Other": "22",
             "Conventional Hydroelectric": "278",
@@ -9608,7 +9604,7 @@
             "Onshore Wind Turbine": "27.1",
             "Other Gases": "87.1",
             "Other Waste Biomass": "1.1",
-            "Petroleum Liquids": "50.4",
+            "Petroleum Liquids": "75.7",
             "Wood/Wood Waste Biomass": "382.9"
           }
         },
@@ -9867,14 +9863,14 @@
         },
         {
           "year": "2001",
-          "total_mw": "45142.9",
+          "total_mw": "45300.2",
           "by_technology": {
             "All Other": "8.5",
             "Conventional Hydroelectric": "140.2",
             "Conventional Steam Coal": "513.7",
             "Landfill Gas": "53.6",
             "Municipal Solid Waste": "4.3",
-            "Natural Gas Fired Combined Cycle": "19803.6",
+            "Natural Gas Fired Combined Cycle": "19960.9",
             "Natural Gas Fired Combustion Turbine": "22117",
             "Natural Gas Internal Combustion Engine": "165.8",
             "Natural Gas Steam Turbine": "17.5",
@@ -10056,7 +10052,7 @@
         },
         {
           "year": "2010",
-          "total_mw": "18934.5",
+          "total_mw": "18935.9",
           "by_technology": {
             "All Other": "90.5",
             "Conventional Hydroelectric": "20.9",
@@ -10073,14 +10069,14 @@
             "Other Natural Gas": "1.1",
             "Other Waste Biomass": "3.9",
             "Petroleum Coke": "703.8",
-            "Petroleum Liquids": "426",
+            "Petroleum Liquids": "427.4",
             "Solar Photovoltaic": "242.6",
             "Wood/Wood Waste Biomass": "87.3"
           }
         },
         {
           "year": "2011",
-          "total_mw": "23480.5",
+          "total_mw": "23465.7",
           "by_technology": {
             "All Other": "21.9",
             "Batteries": "0.8",
@@ -10091,7 +10087,7 @@
             "Natural Gas Fired Combined Cycle": "8738.6",
             "Natural Gas Fired Combustion Turbine": "1933.2",
             "Natural Gas Internal Combustion Engine": "254.4",
-            "Onshore Wind Turbine": "6668.9",
+            "Onshore Wind Turbine": "6654.1",
             "Other Gases": "67",
             "Other Natural Gas": "1.1",
             "Other Waste Biomass": "13.4",
@@ -10198,7 +10194,7 @@
         },
         {
           "year": "2016",
-          "total_mw": "28293",
+          "total_mw": "28297.1",
           "by_technology": {
             "All Other": "24.5",
             "Batteries": "169.9",
@@ -10213,13 +10209,13 @@
             "Other Natural Gas": "23.5",
             "Other Waste Biomass": "16.9",
             "Petroleum Liquids": "87",
-            "Solar Photovoltaic": "8105.8",
+            "Solar Photovoltaic": "8109.9",
             "Wood/Wood Waste Biomass": "8.5"
           }
         },
         {
           "year": "2017",
-          "total_mw": "23285.8",
+          "total_mw": "23291.5",
           "by_technology": {
             "Batteries": "117.6",
             "Conventional Hydroelectric": "207.6",
@@ -10233,13 +10229,13 @@
             "Other Natural Gas": "39.6",
             "Other Waste Biomass": "46.2",
             "Petroleum Liquids": "74.7",
-            "Solar Photovoltaic": "5253.2",
+            "Solar Photovoltaic": "5258.9",
             "Wood/Wood Waste Biomass": "129.5"
           }
         },
         {
           "year": "2018",
-          "total_mw": "34430.7",
+          "total_mw": "34431.7",
           "by_technology": {
             "All Other": "1.8",
             "Batteries": "220.4",
@@ -10254,7 +10250,7 @@
             "Other Natural Gas": "44.9",
             "Other Waste Biomass": "53.4",
             "Petroleum Liquids": "53.1",
-            "Solar Photovoltaic": "4952.4",
+            "Solar Photovoltaic": "4953.4",
             "Wood/Wood Waste Biomass": "58.1"
           }
         },
@@ -10281,7 +10277,7 @@
         },
         {
           "year": "2020",
-          "total_mw": "33643.2",
+          "total_mw": "33647.4",
           "by_technology": {
             "Batteries": "585",
             "Conventional Hydroelectric": "154.6",
@@ -10296,35 +10292,35 @@
             "Other Natural Gas": "45.1",
             "Other Waste Biomass": "6.2",
             "Petroleum Liquids": "93.7",
-            "Solar Photovoltaic": "10650.7",
+            "Solar Photovoltaic": "10654.9",
             "Wood/Wood Waste Biomass": "44"
           }
         },
         {
           "year": "2021",
-          "total_mw": "38281.8",
+          "total_mw": "38301.5",
           "by_technology": {
-            "Batteries": "3131.8",
+            "Batteries": "3133",
             "Conventional Hydroelectric": "77.5",
             "Geothermal": "24.8",
             "Landfill Gas": "6.9",
             "Natural Gas Fired Combined Cycle": "4547.9",
             "Natural Gas Fired Combustion Turbine": "2587.8",
             "Natural Gas Internal Combustion Engine": "187.3",
-            "Natural Gas Steam Turbine": "9.7",
+            "Natural Gas Steam Turbine": "12.5",
             "Offshore Wind Turbine": "12",
             "Onshore Wind Turbine": "13836.2",
             "Other Natural Gas": "28.1",
             "Other Waste Biomass": "4.7",
             "Petroleum Liquids": "45.9",
-            "Solar Photovoltaic": "13774.7",
+            "Solar Photovoltaic": "13790.4",
             "Solar Thermal without Energy Storage": "1.5",
             "Wood/Wood Waste Biomass": "5"
           }
         },
         {
           "year": "2022",
-          "total_mw": "32441",
+          "total_mw": "32462.2",
           "by_technology": {
             "Batteries": "4307",
             "Conventional Hydroelectric": "18.7",
@@ -10338,17 +10334,17 @@
             "Other Gases": "70",
             "Other Natural Gas": "34.2",
             "Other Waste Biomass": "6.2",
-            "Petroleum Liquids": "57.8",
-            "Solar Photovoltaic": "11301.5",
+            "Petroleum Liquids": "60.2",
+            "Solar Photovoltaic": "11320.3",
             "Wood/Wood Waste Biomass": "12.6"
           }
         },
         {
           "year": "2023",
-          "total_mw": "44911.7",
+          "total_mw": "44932.4",
           "by_technology": {
             "All Other": "31",
-            "Batteries": "7234.5",
+            "Batteries": "7239.4",
             "Conventional Hydroelectric": "24.4",
             "Geothermal": "116.5",
             "Landfill Gas": "2.9",
@@ -10359,16 +10355,16 @@
             "Nuclear": "1114",
             "Onshore Wind Turbine": "6635.2",
             "Other Natural Gas": "5.9",
-            "Other Waste Biomass": "2.8",
+            "Other Waste Biomass": "7.6",
             "Petroleum Liquids": "59.1",
-            "Solar Photovoltaic": "19819.8"
+            "Solar Photovoltaic": "19830.8"
           }
         },
         {
           "year": "2024",
-          "total_mw": "51067.2",
+          "total_mw": "51089.2",
           "by_technology": {
-            "Batteries": "11064.8",
+            "Batteries": "11066.8",
             "Conventional Hydroelectric": "1",
             "Geothermal": "29.2",
             "Landfill Gas": "4.8",
@@ -10382,16 +10378,16 @@
             "Other Natural Gas": "14",
             "Other Waste Biomass": "3.2",
             "Petroleum Liquids": "48.4",
-            "Solar Photovoltaic": "31167.9",
+            "Solar Photovoltaic": "31187.9",
             "Wood/Wood Waste Biomass": "40"
           }
         },
         {
           "year": "2025",
-          "total_mw": "57801.8",
+          "total_mw": "58647.8",
           "by_technology": {
             "All Other": "73.2",
-            "Batteries": "16377.4",
+            "Batteries": "17198.9",
             "Conventional Hydroelectric": "3.5",
             "Conventional Steam Coal": "10",
             "Geothermal": "23",
@@ -10403,40 +10399,40 @@
             "Onshore Wind Turbine": "6272.2",
             "Other Waste Biomass": "6",
             "Petroleum Liquids": "62.2",
-            "Solar Photovoltaic": "29709.2",
+            "Solar Photovoltaic": "29733.7",
             "Wood/Wood Waste Biomass": "3.6"
           }
         },
         {
           "year": "2026",
-          "total_mw": "47026.1",
+          "total_mw": "50667.6",
           "by_technology": {
-            "Batteries": "13099",
+            "Batteries": "13535.5",
             "Conventional Hydroelectric": "4.4",
             "Geothermal": "43",
             "Natural Gas Fired Combined Cycle": "2283.4",
-            "Natural Gas Fired Combustion Turbine": "2447.2",
-            "Natural Gas Internal Combustion Engine": "297.3",
+            "Natural Gas Fired Combustion Turbine": "2895.2",
+            "Natural Gas Internal Combustion Engine": "307.2",
             "Offshore Wind Turbine": "1515",
-            "Onshore Wind Turbine": "6761",
+            "Onshore Wind Turbine": "6911",
             "Other Natural Gas": "3",
             "Other Waste Biomass": "4.8",
             "Petroleum Liquids": "29.3",
-            "Solar Photovoltaic": "20538.7"
+            "Solar Photovoltaic": "23135.8"
           }
         }
       ],
       "from_2001": [
         {
           "year": "2001",
-          "total_mw": "45142.9",
+          "total_mw": "45300.2",
           "by_technology": {
             "All Other": "8.5",
             "Conventional Hydroelectric": "140.2",
             "Conventional Steam Coal": "513.7",
             "Landfill Gas": "53.6",
             "Municipal Solid Waste": "4.3",
-            "Natural Gas Fired Combined Cycle": "19803.6",
+            "Natural Gas Fired Combined Cycle": "19960.9",
             "Natural Gas Fired Combustion Turbine": "22117",
             "Natural Gas Internal Combustion Engine": "165.8",
             "Natural Gas Steam Turbine": "17.5",
@@ -10618,7 +10614,7 @@
         },
         {
           "year": "2010",
-          "total_mw": "18934.5",
+          "total_mw": "18935.9",
           "by_technology": {
             "All Other": "90.5",
             "Conventional Hydroelectric": "20.9",
@@ -10635,14 +10631,14 @@
             "Other Natural Gas": "1.1",
             "Other Waste Biomass": "3.9",
             "Petroleum Coke": "703.8",
-            "Petroleum Liquids": "426",
+            "Petroleum Liquids": "427.4",
             "Solar Photovoltaic": "242.6",
             "Wood/Wood Waste Biomass": "87.3"
           }
         },
         {
           "year": "2011",
-          "total_mw": "23480.5",
+          "total_mw": "23465.7",
           "by_technology": {
             "All Other": "21.9",
             "Batteries": "0.8",
@@ -10653,7 +10649,7 @@
             "Natural Gas Fired Combined Cycle": "8738.6",
             "Natural Gas Fired Combustion Turbine": "1933.2",
             "Natural Gas Internal Combustion Engine": "254.4",
-            "Onshore Wind Turbine": "6668.9",
+            "Onshore Wind Turbine": "6654.1",
             "Other Gases": "67",
             "Other Natural Gas": "1.1",
             "Other Waste Biomass": "13.4",
@@ -10760,7 +10756,7 @@
         },
         {
           "year": "2016",
-          "total_mw": "28293",
+          "total_mw": "28297.1",
           "by_technology": {
             "All Other": "24.5",
             "Batteries": "169.9",
@@ -10775,13 +10771,13 @@
             "Other Natural Gas": "23.5",
             "Other Waste Biomass": "16.9",
             "Petroleum Liquids": "87",
-            "Solar Photovoltaic": "8105.8",
+            "Solar Photovoltaic": "8109.9",
             "Wood/Wood Waste Biomass": "8.5"
           }
         },
         {
           "year": "2017",
-          "total_mw": "23285.8",
+          "total_mw": "23291.5",
           "by_technology": {
             "Batteries": "117.6",
             "Conventional Hydroelectric": "207.6",
@@ -10795,13 +10791,13 @@
             "Other Natural Gas": "39.6",
             "Other Waste Biomass": "46.2",
             "Petroleum Liquids": "74.7",
-            "Solar Photovoltaic": "5253.2",
+            "Solar Photovoltaic": "5258.9",
             "Wood/Wood Waste Biomass": "129.5"
           }
         },
         {
           "year": "2018",
-          "total_mw": "34430.7",
+          "total_mw": "34431.7",
           "by_technology": {
             "All Other": "1.8",
             "Batteries": "220.4",
@@ -10816,7 +10812,7 @@
             "Other Natural Gas": "44.9",
             "Other Waste Biomass": "53.4",
             "Petroleum Liquids": "53.1",
-            "Solar Photovoltaic": "4952.4",
+            "Solar Photovoltaic": "4953.4",
             "Wood/Wood Waste Biomass": "58.1"
           }
         },
@@ -10843,7 +10839,7 @@
         },
         {
           "year": "2020",
-          "total_mw": "33643.2",
+          "total_mw": "33647.4",
           "by_technology": {
             "Batteries": "585",
             "Conventional Hydroelectric": "154.6",
@@ -10858,35 +10854,35 @@
             "Other Natural Gas": "45.1",
             "Other Waste Biomass": "6.2",
             "Petroleum Liquids": "93.7",
-            "Solar Photovoltaic": "10650.7",
+            "Solar Photovoltaic": "10654.9",
             "Wood/Wood Waste Biomass": "44"
           }
         },
         {
           "year": "2021",
-          "total_mw": "38281.8",
+          "total_mw": "38301.5",
           "by_technology": {
-            "Batteries": "3131.8",
+            "Batteries": "3133",
             "Conventional Hydroelectric": "77.5",
             "Geothermal": "24.8",
             "Landfill Gas": "6.9",
             "Natural Gas Fired Combined Cycle": "4547.9",
             "Natural Gas Fired Combustion Turbine": "2587.8",
             "Natural Gas Internal Combustion Engine": "187.3",
-            "Natural Gas Steam Turbine": "9.7",
+            "Natural Gas Steam Turbine": "12.5",
             "Offshore Wind Turbine": "12",
             "Onshore Wind Turbine": "13836.2",
             "Other Natural Gas": "28.1",
             "Other Waste Biomass": "4.7",
             "Petroleum Liquids": "45.9",
-            "Solar Photovoltaic": "13774.7",
+            "Solar Photovoltaic": "13790.4",
             "Solar Thermal without Energy Storage": "1.5",
             "Wood/Wood Waste Biomass": "5"
           }
         },
         {
           "year": "2022",
-          "total_mw": "32441",
+          "total_mw": "32462.2",
           "by_technology": {
             "Batteries": "4307",
             "Conventional Hydroelectric": "18.7",
@@ -10900,17 +10896,17 @@
             "Other Gases": "70",
             "Other Natural Gas": "34.2",
             "Other Waste Biomass": "6.2",
-            "Petroleum Liquids": "57.8",
-            "Solar Photovoltaic": "11301.5",
+            "Petroleum Liquids": "60.2",
+            "Solar Photovoltaic": "11320.3",
             "Wood/Wood Waste Biomass": "12.6"
           }
         },
         {
           "year": "2023",
-          "total_mw": "44911.7",
+          "total_mw": "44932.4",
           "by_technology": {
             "All Other": "31",
-            "Batteries": "7234.5",
+            "Batteries": "7239.4",
             "Conventional Hydroelectric": "24.4",
             "Geothermal": "116.5",
             "Landfill Gas": "2.9",
@@ -10921,16 +10917,16 @@
             "Nuclear": "1114",
             "Onshore Wind Turbine": "6635.2",
             "Other Natural Gas": "5.9",
-            "Other Waste Biomass": "2.8",
+            "Other Waste Biomass": "7.6",
             "Petroleum Liquids": "59.1",
-            "Solar Photovoltaic": "19819.8"
+            "Solar Photovoltaic": "19830.8"
           }
         },
         {
           "year": "2024",
-          "total_mw": "51067.2",
+          "total_mw": "51089.2",
           "by_technology": {
-            "Batteries": "11064.8",
+            "Batteries": "11066.8",
             "Conventional Hydroelectric": "1",
             "Geothermal": "29.2",
             "Landfill Gas": "4.8",
@@ -10944,16 +10940,16 @@
             "Other Natural Gas": "14",
             "Other Waste Biomass": "3.2",
             "Petroleum Liquids": "48.4",
-            "Solar Photovoltaic": "31167.9",
+            "Solar Photovoltaic": "31187.9",
             "Wood/Wood Waste Biomass": "40"
           }
         },
         {
           "year": "2025",
-          "total_mw": "57801.8",
+          "total_mw": "58647.8",
           "by_technology": {
             "All Other": "73.2",
-            "Batteries": "16377.4",
+            "Batteries": "17198.9",
             "Conventional Hydroelectric": "3.5",
             "Conventional Steam Coal": "10",
             "Geothermal": "23",
@@ -10965,26 +10961,26 @@
             "Onshore Wind Turbine": "6272.2",
             "Other Waste Biomass": "6",
             "Petroleum Liquids": "62.2",
-            "Solar Photovoltaic": "29709.2",
+            "Solar Photovoltaic": "29733.7",
             "Wood/Wood Waste Biomass": "3.6"
           }
         },
         {
           "year": "2026",
-          "total_mw": "47026.1",
+          "total_mw": "50667.6",
           "by_technology": {
-            "Batteries": "13099",
+            "Batteries": "13535.5",
             "Conventional Hydroelectric": "4.4",
             "Geothermal": "43",
             "Natural Gas Fired Combined Cycle": "2283.4",
-            "Natural Gas Fired Combustion Turbine": "2447.2",
-            "Natural Gas Internal Combustion Engine": "297.3",
+            "Natural Gas Fired Combustion Turbine": "2895.2",
+            "Natural Gas Internal Combustion Engine": "307.2",
             "Offshore Wind Turbine": "1515",
-            "Onshore Wind Turbine": "6761",
+            "Onshore Wind Turbine": "6911",
             "Other Natural Gas": "3",
             "Other Waste Biomass": "4.8",
             "Petroleum Liquids": "29.3",
-            "Solar Photovoltaic": "20538.7"
+            "Solar Photovoltaic": "23135.8"
           }
         }
       ],
@@ -11027,7 +11023,7 @@
             "points": [
               {
                 "date": "2001",
-                "value": "19803.6"
+                "value": "19960.9"
               },
               {
                 "date": "2002",
@@ -11197,15 +11193,15 @@
               },
               {
                 "date": "2016",
-                "value": "8105.8"
+                "value": "8109.9"
               },
               {
                 "date": "2017",
-                "value": "5253.2"
+                "value": "5258.9"
               },
               {
                 "date": "2018",
-                "value": "4952.4"
+                "value": "4953.4"
               },
               {
                 "date": "2019",
@@ -11213,31 +11209,31 @@
               },
               {
                 "date": "2020",
-                "value": "10650.7"
+                "value": "10654.9"
               },
               {
                 "date": "2021",
-                "value": "13774.7"
+                "value": "13790.4"
               },
               {
                 "date": "2022",
-                "value": "11301.5"
+                "value": "11320.3"
               },
               {
                 "date": "2023",
-                "value": "19819.8"
+                "value": "19830.8"
               },
               {
                 "date": "2024",
-                "value": "31167.9"
+                "value": "31187.9"
               },
               {
                 "date": "2025",
-                "value": "29709.2"
+                "value": "29733.7"
               },
               {
                 "date": "2026",
-                "value": "20538.7"
+                "value": "23135.8"
               }
             ]
           },
@@ -11287,7 +11283,7 @@
               },
               {
                 "date": "2011",
-                "value": "6668.9"
+                "value": "6654.1"
               },
               {
                 "date": "2012",
@@ -11347,7 +11343,7 @@
               },
               {
                 "date": "2026",
-                "value": "6761"
+                "value": "6911"
               }
             ]
           },
@@ -11457,7 +11453,7 @@
               },
               {
                 "date": "2026",
-                "value": "2447.2"
+                "value": "2895.2"
               }
             ]
           },
@@ -11547,7 +11543,7 @@
               },
               {
                 "date": "2021",
-                "value": "3131.8"
+                "value": "3133"
               },
               {
                 "date": "2022",
@@ -11555,19 +11551,19 @@
               },
               {
                 "date": "2023",
-                "value": "7234.5"
+                "value": "7239.4"
               },
               {
                 "date": "2024",
-                "value": "11064.8"
+                "value": "11066.8"
               },
               {
                 "date": "2025",
-                "value": "16377.4"
+                "value": "17198.9"
               },
               {
                 "date": "2026",
-                "value": "13099"
+                "value": "13535.5"
               }
             ]
           },
@@ -11787,7 +11783,7 @@
               },
               {
                 "date": "2026",
-                "value": "297.3"
+                "value": "307.2"
               }
             ]
           },
@@ -11856,7 +11852,7 @@
               },
               {
                 "date": "2010",
-                "value": "1514.1"
+                "value": "1515.5"
               },
               {
                 "date": "2011",
@@ -11900,15 +11896,15 @@
               },
               {
                 "date": "2021",
-                "value": "216.1"
+                "value": "218.9"
               },
               {
                 "date": "2022",
-                "value": "351.7"
+                "value": "354.1"
               },
               {
                 "date": "2023",
-                "value": "1399"
+                "value": "1403.8"
               },
               {
                 "date": "2024",
@@ -11928,7 +11924,7 @@
         "total": [
           {
             "date": "2001",
-            "value": "45142.9"
+            "value": "45300.2"
           },
           {
             "date": "2002",
@@ -11964,11 +11960,11 @@
           },
           {
             "date": "2010",
-            "value": "18934.5"
+            "value": "18935.9"
           },
           {
             "date": "2011",
-            "value": "23480.5"
+            "value": "23465.7"
           },
           {
             "date": "2012",
@@ -11988,15 +11984,15 @@
           },
           {
             "date": "2016",
-            "value": "28293"
+            "value": "28297.1"
           },
           {
             "date": "2017",
-            "value": "23285.8"
+            "value": "23291.5"
           },
           {
             "date": "2018",
-            "value": "34430.7"
+            "value": "34431.7"
           },
           {
             "date": "2019",
@@ -12004,31 +12000,31 @@
           },
           {
             "date": "2020",
-            "value": "33643.2"
+            "value": "33647.4"
           },
           {
             "date": "2021",
-            "value": "38281.8"
+            "value": "38301.5"
           },
           {
             "date": "2022",
-            "value": "32441"
+            "value": "32462.2"
           },
           {
             "date": "2023",
-            "value": "44911.7"
+            "value": "44932.4"
           },
           {
             "date": "2024",
-            "value": "51067.2"
+            "value": "51089.2"
           },
           {
             "date": "2025",
-            "value": "57801.8"
+            "value": "58647.8"
           },
           {
             "date": "2026",
-            "value": "47026.1"
+            "value": "50667.6"
           }
         ]
       }
@@ -12570,7 +12566,7 @@
         },
         {
           "year": "2026",
-          "total_mw": "2233.8",
+          "total_mw": "2403.9",
           "by_technology": {
             "All Other": "5.3",
             "Batteries": "10",
@@ -12582,7 +12578,7 @@
             "Onshore Wind Turbine": "1.5",
             "Other Gases": "1",
             "Other Waste Biomass": "1.5",
-            "Petroleum Liquids": "5.7",
+            "Petroleum Liquids": "175.8",
             "Solar Photovoltaic": "3.2",
             "Wood/Wood Waste Biomass": "5"
           }
@@ -13123,7 +13119,7 @@
         },
         {
           "year": "2026",
-          "total_mw": "2233.8",
+          "total_mw": "2403.9",
           "by_technology": {
             "All Other": "5.3",
             "Batteries": "10",
@@ -13135,7 +13131,7 @@
             "Onshore Wind Turbine": "1.5",
             "Other Gases": "1",
             "Other Waste Biomass": "1.5",
-            "Petroleum Liquids": "5.7",
+            "Petroleum Liquids": "175.8",
             "Solar Photovoltaic": "3.2",
             "Wood/Wood Waste Biomass": "5"
           }
@@ -13484,7 +13480,7 @@
               },
               {
                 "date": "2026",
-                "value": "5.7"
+                "value": "175.8"
               }
             ]
           },
@@ -14137,7 +14133,7 @@
           },
           {
             "date": "2026",
-            "value": "2233.8"
+            "value": "2403.9"
           }
         ]
       }
@@ -14322,7 +14318,7 @@
           "nameplate_mw": "924",
           "planned_operation_month": "10",
           "planned_operation_year": "2027",
-          "status": "(U) Under construction, less than or equal to 50 percent complete"
+          "status": "(V) Under construction, more than 50 percent complete"
         },
         {
           "entity_name": "BrightNight Power",
@@ -14386,6 +14382,18 @@
         },
         {
           "entity_name": "Evergy Kansas Central, Inc",
+          "plant_name": "Chisholm Trail Generating Station",
+          "plant_id": "68294",
+          "generator_id": "VIO1",
+          "state": "KS",
+          "technology": "Natural Gas Fired Combined Cycle",
+          "nameplate_mw": "765",
+          "planned_operation_month": "1",
+          "planned_operation_year": "2029",
+          "status": "(T) Regulatory approvals received. Not under construction"
+        },
+        {
+          "entity_name": "Evergy Kansas Central, Inc",
           "plant_name": "McNew Generating Station",
           "plant_id": "68295",
           "generator_id": "MCN1",
@@ -14394,18 +14402,6 @@
           "nameplate_mw": "765",
           "planned_operation_month": "1",
           "planned_operation_year": "2030",
-          "status": "(T) Regulatory approvals received. Not under construction"
-        },
-        {
-          "entity_name": "Evergy Kansas Central, Inc",
-          "plant_name": "Viola Generating Station",
-          "plant_id": "68294",
-          "generator_id": "VIO1",
-          "state": "KS",
-          "technology": "Natural Gas Fired Combined Cycle",
-          "nameplate_mw": "765",
-          "planned_operation_month": "1",
-          "planned_operation_year": "2029",
           "status": "(T) Regulatory approvals received. Not under construction"
         },
         {
@@ -14461,23 +14457,23 @@
       "by_technology": [
         {
           "technology": "Solar Photovoltaic",
-          "nameplate_mw": "122214.2"
+          "nameplate_mw": "123318.9"
         },
         {
           "technology": "Batteries",
-          "nameplate_mw": "64666.8"
+          "nameplate_mw": "66618.5"
         },
         {
           "technology": "Natural Gas Fired Combined Cycle",
-          "nameplate_mw": "45840.2"
+          "nameplate_mw": "46632.2"
         },
         {
           "technology": "Natural Gas Fired Combustion Turbine",
-          "nameplate_mw": "23001.1"
+          "nameplate_mw": "23482.8"
         },
         {
           "technology": "Onshore Wind Turbine",
-          "nameplate_mw": "18090.6"
+          "nameplate_mw": "19367.6"
         },
         {
           "technology": "Nuclear",
@@ -14493,7 +14489,11 @@
         },
         {
           "technology": "Natural Gas Internal Combustion Engine",
-          "nameplate_mw": "952"
+          "nameplate_mw": "939.5"
+        },
+        {
+          "technology": "Other Natural Gas",
+          "nameplate_mw": "806.2"
         },
         {
           "technology": "Not reported",
@@ -14509,7 +14509,7 @@
         },
         {
           "technology": "Petroleum Liquids",
-          "nameplate_mw": "173.8"
+          "nameplate_mw": "199.2"
         },
         {
           "technology": "Other Waste Biomass",
@@ -14524,8 +14524,12 @@
           "nameplate_mw": "114.3"
         },
         {
+          "technology": "Wood/Wood Waste Biomass",
+          "nameplate_mw": "70"
+        },
+        {
           "technology": "Landfill Gas",
-          "nameplate_mw": "26"
+          "nameplate_mw": "24.4"
         },
         {
           "technology": "Municipal Solid Waste",
@@ -14539,27 +14543,27 @@
       "by_year": [
         {
           "year": "2026",
-          "nameplate_mw": "31807.1"
+          "nameplate_mw": "23247.4"
         },
         {
           "year": "2027",
-          "nameplate_mw": "94280.9"
+          "nameplate_mw": "104197.2"
         },
         {
           "year": "2028",
-          "nameplate_mw": "76123.5"
+          "nameplate_mw": "78841"
         },
         {
           "year": "2029",
-          "nameplate_mw": "44065.8"
+          "nameplate_mw": "44843.3"
         },
         {
           "year": "2030",
-          "nameplate_mw": "26599.4"
+          "nameplate_mw": "27450.4"
         },
         {
           "year": "2031",
-          "nameplate_mw": "9718.3"
+          "nameplate_mw": "10510.3"
         },
         {
           "year": "2032",
