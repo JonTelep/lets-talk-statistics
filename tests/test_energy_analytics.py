@@ -27,17 +27,16 @@ def test_snapshot_has_vintage_and_no_banned_dashes():
         assert char not in text
     doc = json.loads(text)
     assert doc["snapshot"]["last_updated"]
-    assert "December 23, 2026" in doc["snapshot"]["next_update"]
-    assert "December 2026" in doc["snapshot"]["next_update"]
+    assert "January 25, 2027" in doc["snapshot"]["next_update"]
+    assert "Spring 2027" in doc["snapshot"]["next_update"]
     mer = next(item for item in doc["sources"] if item["id"] == "eia_mer_total")
     eia = next(item for item in doc["sources"] if item["id"] == "eia_860m")
-    assert mer["release"] == "November 2026"
-    assert mer["release_date"] == "November 24, 2026"
-    assert mer["series_match_committed_zip"] is True
-    assert eia["release"] == "October 2026"
-    assert eia["release_date"] == "November 24, 2026"
+    assert mer["release"] == "December 2026"
+    assert mer["release_date"] == "December 22, 2026"
+    assert mer["series_match_committed_zip"] is False
+    assert eia["release"] == "November 2026"
+    assert eia["release_date"] == "December 22, 2026"
     skipped_urls = " ".join(item["url"] for item in eia["skipped_newer_files"])
-    assert "november_generator2026.xlsx" in skipped_urls
     assert "december_generator2026.xlsx" in skipped_urls
     assert (ROOT / mer["path"]).is_file()
     assert (ROOT / eia["path"]).is_file()
@@ -52,25 +51,25 @@ def test_generation_and_production_match_the_bulk_file():
     snap_total = {point["date"]: point["value"] for point in doc["generation"]["total_million_kwh"]}
     latest = doc["generation"]["latest_year"]
     assert latest == "2025"
-    assert snap_total[latest] == "4429501.604"
+    assert snap_total[latest] == "4425028.526"
     assert doc["generation"]["total_series_id"] == "TOTAL.ELETPUS.A"
     solar = next(item for item in doc["generation"]["sources"] if item["id"] == "eia_us_gen_solar")
     assert solar["series_id"] == "TOTAL.SOETPUS.A"
     assert solar["published"] is True
-    assert solar["million_kwh"][-1]["value"] == "295671.383"
+    assert solar["million_kwh"][-1]["value"] == "300302.859"
     other = next(item for item in doc["generation"]["sources"] if item["id"] == "eia_us_gen_other")
     assert other["published"] is False
     small = doc["generation"]["small_scale_solar"]
     assert small["series_id"] == "TOTAL.SOT7PUS.A"
     assert small["table"] == "10.6"
     assert small["included_in_total"] is False
-    assert small["million_kwh"][-1]["value"] == "93148.477"
+    assert small["million_kwh"][-1]["value"] == "93040.546"
     named = sum(
         (Decimal(item["million_kwh"][-1]["value"]) for item in doc["generation"]["sources"]),
         Decimal(0),
     )
     assert named == Decimal(snap_total[latest])
-    assert doc["production"]["points"][-1] == {"date": "2025", "value": "107162.83"}
+    assert doc["production"]["points"][-1] == {"date": "2025", "value": "107427.676"}
     yoy = doc["generation"]["yoy"][-1]
     current = Decimal(snap_total["2025"])
     prior = Decimal(snap_total["2024"])
@@ -84,7 +83,7 @@ def test_inventory_matches_the_workbook():
     eia = next(item for item in doc["sources"] if item["id"] == "eia_860m")
     parsed = _parse_inventory((ROOT / eia["path"]).read_bytes())
     assert parsed == doc["inventory"]
-    assert parsed["inventory_as_of"] == "October 2026"
+    assert parsed["inventory_as_of"] == "November 2026"
     assert parsed["retirement_year_min"] == "2002"
     assert parsed["planned"]["top"][0]["plant_name"] == "Coastal Virginia Offshore Wind (CVOW) Commercial Project"
     assert parsed["planned"]["top"][0]["nameplate_mw"] == "2640"
