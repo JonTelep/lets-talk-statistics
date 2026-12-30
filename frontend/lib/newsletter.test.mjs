@@ -61,6 +61,7 @@ test('other sites keep telep.io and drop this site', () => {
     'telep.io memes',
     'white.telep.io, filming light and camera test',
     'AskMentions, see if AI answers mention you',
+    'Free RFPs, government bids with plain-English summaries',
   ]);
   assert.equal(links.some((site) => site.host === 'letstalkstatistics.com' || site.href.includes('letstalkstatistics.com')), false);
   assert.equal(links[0].href, 'https://telep.io/');
