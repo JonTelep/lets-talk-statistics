@@ -12,6 +12,7 @@ export const OTHER_SITES = [
   { host: 'memes.telep.io', href: 'https://memes.telep.io/', label: 'telep.io memes' },
   { host: 'white.telep.io', href: 'https://white.telep.io/', label: 'white.telep.io, filming light and camera test' },
   { host: 'seo.telep.io', href: 'https://seo.telep.io/', label: 'AskMentions, see if AI answers mention you' },
+  { host: 'rfps.telep.io', href: 'https://rfps.telep.io/', label: 'Free RFPs, government bids with plain-English summaries' },
 ];
 
 export function otherSiteLinks(self = THIS_SITE) {
